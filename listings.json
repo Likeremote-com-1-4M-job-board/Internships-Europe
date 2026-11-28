@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-11-28T07:58:30.693Z",
-		"hash": "8a9b565500cf782d23983dedf0032c7e09ee221e3700188e444b2500e2dfa51a",
-		"open_total": 12340,
+		"generated_at": "2026-11-28T20:15:53.478Z",
+		"hash": "7728072b4b1f0f1b5cd08825b21bfe7475ee517789ec4145cd3b15d51fad7b74",
+		"open_total": 12296,
 		"regions": {
 			"uk": {
-				"feed_count": 787,
-				"listed": 787,
+				"feed_count": 786,
+				"listed": 786,
 				"closed": 182
 			},
 			"de": {
-				"feed_count": 2783,
+				"feed_count": 2772,
 				"listed": 1000,
 				"closed": 155
 			},
 			"eu": {
-				"feed_count": 8770,
+				"feed_count": 8738,
 				"listed": 1000,
 				"closed": 134
 			}
@@ -8669,17 +8669,6 @@
 					"work_mode": "On-site",
 					"salary": "49,592 – 68,993",
 					"posted": "2026-09-30",
-					"category": "other"
-				},
-				{
-					"slug": "emea-talent-acquisition-intern-talent-acquisition-2027-start-4a6b2d9f",
-					"company": "TikTok",
-					"title": "EMEA Talent Acquisition Intern (Talent Acquisition) - 2027 Start",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-09-29",
 					"category": "other"
 				}
 			],
