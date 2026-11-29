@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-11-28T20:15:53.478Z",
-		"hash": "7728072b4b1f0f1b5cd08825b21bfe7475ee517789ec4145cd3b15d51fad7b74",
-		"open_total": 12296,
+		"generated_at": "2026-11-29T07:38:38.697Z",
+		"hash": "5c3106294e2850fc128491a74224e23b5f3c1fee70aff8c5ab4a86ec8fdff7be",
+		"open_total": 12202,
 		"regions": {
 			"uk": {
-				"feed_count": 786,
-				"listed": 786,
-				"closed": 182
+				"feed_count": 780,
+				"listed": 780,
+				"closed": 183
 			},
 			"de": {
-				"feed_count": 2772,
+				"feed_count": 2764,
 				"listed": 1000,
-				"closed": 155
+				"closed": 157
 			},
 			"eu": {
-				"feed_count": 8738,
+				"feed_count": 8658,
 				"listed": 1000,
 				"closed": 134
 			}
@@ -25,6 +25,17 @@
 	"regions": {
 		"uk": {
 			"open": [
+				{
+					"slug": "job-site-solutions-12-month-placement-scheme-66609de6",
+					"company": "Cat",
+					"title": "Job Site Solutions - 12 Month Placement Scheme",
+					"city": "Solihull, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
 				{
 					"slug": "2027-operations-intern-london-6671ce40",
 					"company": "Uber",
@@ -5482,17 +5493,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "2027-uk-corporate-banking-summer-internship-0de6485e",
-					"company": "Scotiabank",
-					"title": "2027 UK Corporate Banking Summer Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "finance"
-				},
-				{
 					"slug": "research-development-summer-internship-2027-00c7a846",
 					"company": "Gillette U.K. Limited",
 					"title": "Research & Development Summer Internship 2027",
@@ -8604,75 +8604,21 @@
 					"salary": null,
 					"posted": "2026-09-30",
 					"category": "finance"
-				},
-				{
-					"slug": "2027-internship-60e4772a",
-					"company": "Delaware Electric Cooperative",
-					"title": "2027 Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-09-30",
-					"category": "other"
-				},
-				{
-					"slug": "whs-intern-67b6e81a",
-					"company": "Amazon",
-					"title": "WHS Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-09-30",
-					"category": "other"
-				},
-				{
-					"slug": "business-analyst-intern-3-6-and-12-months-2027-a97d82c7",
-					"company": "Amazon",
-					"title": "Business Analyst Intern (6 and 12 months) - 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-09-30",
-					"category": "other"
-				},
-				{
-					"slug": "industrial-engineering-intern-summer-2027-3681067f",
-					"company": "BAE Systems",
-					"title": "Industrial Engineering Intern, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-09-30",
-					"category": "other"
-				},
-				{
-					"slug": "electrical-engineering-intern-summer-2027-54895d94",
-					"company": "BAE Systems",
-					"title": "Electrical Engineering Intern, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-09-30",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "supplier-quality-engineering-intern-summer-2027-461e1dcc",
-					"company": "BAE Systems",
-					"title": "Supplier Quality Engineering Intern, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-09-30",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "2027-uk-corporate-banking-summer-internship-0de6485e",
+					"company": "Scotiabank",
+					"title": "2027 UK Corporate Banking Summer Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
 				{
 					"slug": "cnn-london-digital-programming-intern-8fb5462d",
 					"company": "WarnerMedia Services, LLC",
@@ -12347,6 +12293,17 @@
 					"category": "operations"
 				},
 				{
+					"slug": "werkstudent-im-hr-front-office-w-m-d-fbcb84b0",
+					"company": "Hitachi Vantara",
+					"title": "Werkstudent im HR Front Office (w/m/d)",
+					"city": "Mannheim, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "other"
+				},
+				{
 					"slug": "loss-and-prevention-intern-edb1f916",
 					"company": "Amazon",
 					"title": "Loss and Prevention Intern",
@@ -13214,6 +13171,17 @@
 					"salary": null,
 					"posted": "2026-11-25",
 					"category": "other"
+				},
+				{
+					"slug": "pflichtpraktikum-elektrotechnik-w-m-d-9e6be42c",
+					"company": "Hitachi Vantara",
+					"title": "Pflichtpraktikum Elektrotechnik (w/m/d)",
+					"city": "Mannheim, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "hardware-engineering"
 				},
 				{
 					"slug": "werkstudent-m-w-d-ai-in-vertriebsprozessen-im-mittelstand-71253e70",
@@ -15240,17 +15208,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "working-student-go-to-market-gtm-29b12a07",
-					"company": "Clera",
-					"title": "Working Student, Go-to-Market (GTM)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-21",
-					"category": "other"
-				},
-				{
 					"slug": "praktikant-all-genders-3-6-monate-im-creative-content-team-db3a4e6c",
 					"company": "Valuenet Group",
 					"title": "Praktikant (all genders) 3-6 Monate im Creative Content Team",
@@ -16679,17 +16636,6 @@
 					"salary": null,
 					"posted": "2026-11-19",
 					"category": "other"
-				},
-				{
-					"slug": "working-student-project-controlling-f-m-d-23797a2e",
-					"company": "Infineon",
-					"title": "Working Student - Project Controlling (f/m/d)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-19",
-					"category": "finance"
 				},
 				{
 					"slug": "werkstudent-in-im-bereich-marketing-58216b07",
@@ -21864,6 +21810,30 @@
 			],
 			"closed": [
 				{
+					"slug": "working-student-go-to-market-gtm-29b12a07",
+					"company": "Clera",
+					"title": "Working Student, Go-to-Market (GTM)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-21",
+					"category": "other",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "working-student-project-controlling-f-m-d-23797a2e",
+					"company": "Infineon",
+					"title": "Working Student - Project Controlling (f/m/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-19",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
 					"slug": "praktikum-im-bereich-arbeits-und-umweltschutz-environment-db5b3bec",
 					"company": "Bosch Group",
 					"title": "Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)",
@@ -23728,6 +23698,17 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "founder-s-associate-engineering-product-operations-02f9cd37",
+					"company": "Bitstack",
+					"title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-28",
+					"category": "operations"
+				},
+				{
 					"slug": "stage-pfe-performance-et-amelioration-continue-pilotage-0ca40880",
 					"company": "RTE",
 					"title": "Stage PFE - Performance et amélioration continue pilotage projets techniques F/H",
@@ -24751,6 +24732,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "hr-talent-acquisition-intern-3fbe84e1",
+					"company": "Heritage Holdings",
+					"title": "HR & Talent Acquisition Intern",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other"
+				},
+				{
 					"slug": "accounting-internship-geely-1e9b570e",
 					"company": "Zeekr EU",
 					"title": "Accounting Internship - Geely",
@@ -25098,6 +25090,105 @@
 					"city": "Lisbon, Lisbon",
 					"country_code": "PT",
 					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other"
+				},
+				{
+					"slug": "master-s-thesis-impedance-and-interaction-based-stability-2ce3f8fb",
+					"company": "Hitachi Vantara",
+					"title": "Master’s Thesis: Impedance and Interaction-Based Stability - Method Benchmark and Application Framework",
+					"city": "Västerås, Västmanland",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other"
+				},
+				{
+					"slug": "stage-ouvrier-gestion-materiel-informatique-h-f-020e189a",
+					"company": "Hitachi Vantara",
+					"title": "Stage ouvrier - Gestion matériel informatique H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "stage-ingenieur-ia-computer-vision-generation-de-donnees-964acc67",
+					"company": "Hitachi Vantara",
+					"title": "STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "stage-ingenieur-computer-vision-h-f-b26ef15f",
+					"company": "Hitachi Vantara",
+					"title": "STAGE – Ingénieur Computer Vision H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "stage-ingenieur-data-scientist-et-simulation-h-f-00f3029c",
+					"company": "Hitachi Vantara",
+					"title": "STAGE – Ingénieur Data Scientist et Simulation H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other"
+				},
+				{
+					"slug": "stage-ingenieur-agentic-ai-optimisation-trafic-ferroviaire-h-99865f84",
+					"company": "Hitachi Vantara",
+					"title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "internship-procurement-with-english-886ef18a",
+					"company": "Hitachi Vantara",
+					"title": "Internship - Procurement with English",
+					"city": "Kraków, Lesser Poland",
+					"country_code": "PL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "operations"
+				},
+				{
+					"slug": "stage-ingenieur-data-scientist-agentic-ai-h-f-564143cc",
+					"company": "Hitachi Vantara",
+					"title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+					"city": "Vélizy-Villacoublay, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "master-thesis-work-7f6400f9",
+					"company": "Hitachi Vantara",
+					"title": "Master Thesis Work",
+					"city": "Ludvika, Dalarna",
+					"country_code": "SE",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-11-27",
 					"category": "other"
@@ -27617,6 +27708,17 @@
 					"city": "Paris, Île-de-France",
 					"country_code": "FR",
 					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "other"
+				},
+				{
+					"slug": "staz-tester-automatyzujacy-f8dd38b7",
+					"company": "Hitachi Vantara",
+					"title": "Staż – Tester Automatyzujący",
+					"city": "Łódź, Łódź",
+					"country_code": "PL",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "other"
@@ -30779,6 +30881,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "hr-intern-meewerkstage-31c97376",
+					"company": "Hitachi Vantara",
+					"title": "HR Intern - Meewerkstage",
+					"city": "Rotterdam, South Holland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "other"
+				},
+				{
 					"slug": "assistant-etudes-marketing-f-h-stage-ceb4ed0e",
 					"company": "MAISONS DU MONDE ITALIE",
 					"title": "Assistant études marketing (F/H) - STAGE",
@@ -32577,17 +32690,6 @@
 					"title": "STAGE HSE (H/F)",
 					"city": "Toulouse, Occitanie",
 					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "master-thesis-dsu-and-restore-state-28708916",
-					"company": "Ericsson",
-					"title": "Master Thesis: DSU and Restore State",
-					"city": "Linköping, Östergötland",
-					"country_code": "SE",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-24",
@@ -34594,138 +34696,6 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-methodes-logistique-f-h-147bfb81",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur Méthodes Logistique - F/H",
-					"city": "Châtellerault, New Aquitaine",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "operations"
-				},
-				{
-					"slug": "internship-business-finance-4dad127b",
-					"company": "Jj",
-					"title": "Internship Business Finance",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "finance"
-				},
-				{
-					"slug": "intern-s-lger-313d6694",
-					"company": "C0Carrier Corporation",
-					"title": "Intern Sælger",
-					"city": "Hedehusene, Capital",
-					"country_code": "DK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "stage-stage-ingenieur-referent-ia-digital-design-center-h-f-836c857f",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur Référent IA & Digital Design Center H/F",
-					"city": "Bordeaux, New Aquitaine",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-ingenieur-simulation-pilote-automatique-f-h-9d882946",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur simulation pilote automatique – F/H",
-					"city": "Toulouse, Occitanie",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "intern-people-culture-840b548f",
-					"company": "Fourseasons",
-					"title": "Intern – People & Culture",
-					"city": null,
-					"country_code": "GR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "ssy-stage-ingnieur-dveloppement-logiciel-java-f-h-r0341159-1-ea7832d7",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur développement logiciel Java / Java Swing - F/H",
-					"city": "Massy, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "ssy-stage-ingnieur-dveloppement-logiciel-java-f-h-r0341153-1-521546f1",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur développement logiciel Java / Java Swing - F/H",
-					"city": "Massy, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "ccounting-audit-tax-finance-academic-year-2026-2027-763358wd-0403aa29",
-					"company": "PwC",
-					"title": "School Internship - Accounting, Audit, Tax & Finance (Academic Year 2026-2027)",
-					"city": "Brussels, Brussels Capital",
-					"country_code": "BE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "finance"
-				},
-				{
-					"slug": "prcticas-en-el-rea-de-mantenimiento-ingeniera-req2026081272-e5792693",
-					"company": "US0VALEO NORTH AMERICA",
-					"title": "Prácticas en el área de Mantenimiento (Ingeniería)",
-					"city": "Zaragoza, Aragon",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "yenne-stage-pfe-ingnieur-e-matriaux-r-d-bton-f-h-jr2026-4937-daf3a1fb",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
-					"title": "Stage PFE Ingénieur(e) Matériaux / R&D Béton (F/H)",
-					"city": null,
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "ac-5-stage-ingnieur-adas-software-tester-h-f-jobreq-50279280-1d605e9c",
-					"company": "Renault Argentina S.A.",
-					"title": "CS27 Bac+5 - Stage Ingénieur ADAS Software Tester (H/F)",
-					"city": "Valbonne, Provence-Alpes-Côte d'Azur",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "software-engineering"
 				}
 			],
 			"closed": [
