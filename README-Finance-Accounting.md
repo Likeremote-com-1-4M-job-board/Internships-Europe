@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-200 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+199 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -94,7 +94,6 @@
 | **Diversified Energy** | 2027 Summer Intern- Finance | 🇬🇧 United Kingdom | — | On-site | Oct 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-intern-finance-b75b581b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Diversified Energy** | 2027 Summer Intern- Accounting | 🇬🇧 United Kingdom | — | On-site | Oct 2 | 🔒 |
 | **Citibank, N.A.<br>United Kingdom** | Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027 | 🇬🇧 United Kingdom | — | Hybrid | Oct 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/al-estate-summer-analyst-london-united-kingdom-2027-26998422-3b3a4621?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Capstone<br>Investment<br>Advisors** | Summer 2027 - Quant Internship | 🇬🇧 United Kingdom | — | On-site | Sep 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rds-greenhouse-io-capstoneinvestmentadvisors-jobs-8859054002-855f4fb5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇩🇪 Germany
 

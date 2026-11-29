@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-11-29T07:38:38.697Z",
-		"hash": "5c3106294e2850fc128491a74224e23b5f3c1fee70aff8c5ab4a86ec8fdff7be",
-		"open_total": 12202,
+		"generated_at": "2026-11-29T20:39:46.936Z",
+		"hash": "fe7cae1cd973c0ccdad60a9f69adce4e2c3f41af2ff15f36cc25c4f03ca870be",
+		"open_total": 12151,
 		"regions": {
 			"uk": {
-				"feed_count": 780,
-				"listed": 780,
+				"feed_count": 779,
+				"listed": 779,
 				"closed": 183
 			},
 			"de": {
-				"feed_count": 2764,
+				"feed_count": 2751,
 				"listed": 1000,
 				"closed": 157
 			},
 			"eu": {
-				"feed_count": 8658,
+				"feed_count": 8621,
 				"listed": 1000,
 				"closed": 134
 			}
@@ -8593,17 +8593,6 @@
 					"salary": null,
 					"posted": "2026-10-01",
 					"category": "other"
-				},
-				{
-					"slug": "rds-greenhouse-io-capstoneinvestmentadvisors-jobs-8859054002-855f4fb5",
-					"company": "Capstone Investment Advisors",
-					"title": "Summer 2027 - Quant Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-09-30",
-					"category": "finance"
 				}
 			],
 			"closed": [
