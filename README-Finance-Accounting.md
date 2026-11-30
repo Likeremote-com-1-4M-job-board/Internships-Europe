@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-199 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+197 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -16,7 +16,7 @@
 | **Bosch Group** | Undergraduate Placement Year 2027 – Finance &amp; Controlling Intern | 🇬🇧 Worcester, England | — | On-site | Nov 25 | 🔒 |
 | **Matillion** | Finance Systems and Operations - Industrial Student Placement | 🇬🇧 Manchester, England | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-systems-and-operations-industrial-student-placement-9bd84836?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Schroders** | 2027 Wealth Management (Transformation) Internship Programme | 🇬🇧 London, England | — | On-site | Nov 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-wealth-management-transformation-internship-programme-9cc9e155?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **AIG** | 2027 Underwriting Summer Internship - Lex London US Casualty Construction | 🇬🇧 London, England | — | On-site | Nov 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-underwriting-summer-internship-lex-london-us-casualty-685c97c5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **AIG** | 2027 Underwriting Summer Internship - Lex London US Casualty Construction | 🇬🇧 London, England | — | On-site | Nov 23 | 🔒 |
 | **Electrosonic** | Finance Intern - ERP Support (Temporary \| Part Time) | 🇬🇧 Remote | — | Remote | Nov 23 | 🔒 |
 | **Ardian** | Corporate Finance Intern - January 2027 \| London | 🇬🇧 United Kingdom | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/corporate-finance-intern-january-2027-london-8ec35e8f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Schonfeld** | 2027 PhD Quantitative Research Intern | 🇬🇧 United Kingdom | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-phd-quantitative-research-intern-8717271e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -93,7 +93,6 @@
 | **Capstone<br>Investment<br>Advisors** | Summer 2027 - Risk Tech Internship | 🇬🇧 United Kingdom | — | On-site | Oct 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-risk-tech-internship-53e21426?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Diversified Energy** | 2027 Summer Intern- Finance | 🇬🇧 United Kingdom | — | On-site | Oct 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-intern-finance-b75b581b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Diversified Energy** | 2027 Summer Intern- Accounting | 🇬🇧 United Kingdom | — | On-site | Oct 2 | 🔒 |
-| **Citibank, N.A.<br>United Kingdom** | Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027 | 🇬🇧 United Kingdom | — | Hybrid | Oct 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/al-estate-summer-analyst-london-united-kingdom-2027-26998422-3b3a4621?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇩🇪 Germany
 

@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-11-29T20:39:46.936Z",
-		"hash": "fe7cae1cd973c0ccdad60a9f69adce4e2c3f41af2ff15f36cc25c4f03ca870be",
-		"open_total": 12151,
+		"generated_at": "2026-11-30T08:37:55.556Z",
+		"hash": "88e258ed62680e0d6c32e78749a18ab523b3762f270471d2285c235a54acda9c",
+		"open_total": 11957,
 		"regions": {
 			"uk": {
-				"feed_count": 779,
-				"listed": 779,
-				"closed": 183
+				"feed_count": 769,
+				"listed": 769,
+				"closed": 188
 			},
 			"de": {
-				"feed_count": 2751,
+				"feed_count": 2728,
 				"listed": 1000,
-				"closed": 157
+				"closed": 161
 			},
 			"eu": {
-				"feed_count": 8621,
+				"feed_count": 8460,
 				"listed": 1000,
-				"closed": 134
+				"closed": 136
 			}
 		}
 	},
@@ -937,28 +937,6 @@
 					"salary": "£42,000",
 					"posted": "2026-11-23",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "2027-underwriting-summer-internship-lex-london-us-casualty-685c97c5",
-					"company": "AIG",
-					"title": "2027 Underwriting Summer Internship - Lex London US Casualty Construction",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-23",
-					"category": "finance"
-				},
-				{
-					"slug": "technology-summer-internship-416050f8",
-					"company": "Capital One",
-					"title": "Technology Summer Internship",
-					"city": "Nottingham, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-23",
-					"category": "other"
 				},
 				{
 					"slug": "laboratory-technician-industrial-placement-48e795d4",
@@ -4591,17 +4569,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "client-technology-intern-dca96593",
-					"company": "Janus Henderson Investors",
-					"title": "Client Technology Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
 					"slug": "software-engineering-intern-summer-2027-9aefe6c3",
 					"company": "STERIS",
 					"title": "Software Engineering Intern - Summer 2027",
@@ -4938,17 +4905,6 @@
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "technology-governance-intern-65ed30b3",
-					"company": "Janus Henderson Investors",
-					"title": "Technology Governance Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-10-27",
 					"category": "other"
@@ -6613,17 +6569,6 @@
 					"salary": null,
 					"posted": "2026-10-15",
 					"category": "marketing"
-				},
-				{
-					"slug": "junior-software-developer-student-intern-1e4dc734",
-					"company": "Certara",
-					"title": "Junior Software Developer (Student Intern)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-14",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "summer-2027-risk-internship-17bd52b8",
@@ -8419,6 +8364,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "junior-software-developer-student-intern-cc6b3744",
+					"company": "Certara",
+					"title": "Junior Software Developer (Student Intern)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-01",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "rf-systems-engineering-internship-telecommunications-2027-a268f32f",
 					"company": "Cambridge Consultants",
 					"title": "RF Systems Engineering Internship, Telecommunications (2027 start)",
@@ -8527,75 +8483,69 @@
 					"salary": null,
 					"posted": "2026-10-01",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "industrial-design-internship-2027-start-17a84092",
-					"company": "Cambridge Consultants",
-					"title": "Industrial Design Internship (2027 start)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-01",
-					"category": "other"
-				},
-				{
-					"slug": "product-design-engineering-internship-6-or-12-months-2027-884d9326",
-					"company": "Cambridge Consultants",
-					"title": "Product Design Engineering Internship - 6 or 12 months (2027 start)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-01",
-					"category": "other"
-				},
-				{
-					"slug": "crop-scout-student-internship-winchester-il-af6efbb8",
-					"company": "Prairieland FS",
-					"title": "Crop Scout Student Internship - Winchester, IL",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "16 – 18 / hour",
-					"posted": "2026-10-01",
-					"category": "other"
-				},
-				{
-					"slug": "group-fig-summer-analyst-london-united-kingdom-2027-26998415-3c774f49",
-					"company": "Citibank, N.A. United Kingdom",
-					"title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-01",
-					"category": "other"
-				},
-				{
-					"slug": "al-estate-summer-analyst-london-united-kingdom-2027-26998422-3b3a4621",
-					"company": "Citibank, N.A. United Kingdom",
-					"title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-01",
-					"category": "finance"
-				},
-				{
-					"slug": "on-uk-emerging-technology-industrial-placements-req-00038712-a72841ed",
-					"company": "Liberty Global Technology Services BV",
-					"title": "UK Emerging Technology Industrial Placements",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-01",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "2027-underwriting-summer-internship-lex-london-us-casualty-685c97c5",
+					"company": "AIG",
+					"title": "2027 Underwriting Summer Internship - Lex London US Casualty Construction",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "finance",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "technology-summer-internship-416050f8",
+					"company": "Capital One",
+					"title": "Technology Summer Internship",
+					"city": "Nottingham, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "client-technology-intern-dca96593",
+					"company": "Janus Henderson Investors",
+					"title": "Client Technology Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-10-29",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "technology-governance-intern-65ed30b3",
+					"company": "Janus Henderson Investors",
+					"title": "Technology Governance Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-10-27",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "junior-software-developer-student-intern-1e4dc734",
+					"company": "Certara",
+					"title": "Junior Software Developer (Student Intern)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-14",
+					"category": "software-engineering",
+					"closed_at": "2026-11-30"
+				},
 				{
 					"slug": "2027-uk-corporate-banking-summer-internship-0de6485e",
 					"company": "Scotiabank",
@@ -10797,6 +10747,50 @@
 		"de": {
 			"open": [
 				{
+					"slug": "eder-germany-schlerpraktikum-metall-elektro-m-w-d-30195974-1-2837f352",
+					"company": "C0Carrier Corporation",
+					"title": "Schülerpraktikum Metall & Elektro (m/w/d)",
+					"city": "Allendorf, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "werkstudent-lagermitarbeiter-m-w-d-teilzeit-20h-38f51da3",
+					"company": "montamo GmbH",
+					"title": "Werkstudent Lagermitarbeiter (m/w/d) - Teilzeit (20h)",
+					"city": "Erftstadt, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "operations"
+				},
+				{
+					"slug": "werkstudent-m-w-d-it-digitalisierung-ki-5b94333b",
+					"company": "HR Dpt.",
+					"title": "Werkstudent (m/w/d) IT, Digitalisierung & KI",
+					"city": "Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "working-student-gtm-9ac74c9c",
+					"company": "Clera",
+					"title": "Working Student GTM",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
 					"slug": "tum-venture-labs-working-student-m-f-d-operations-56e5fbb3",
 					"company": "Unternehmertum",
 					"title": "TUM Venture Labs: Working Student (m/f/d) Operations & Projectmanagement Cybersecurity",
@@ -11917,17 +11911,6 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-m-w-d-it-digitalisierung-ki-3949e8bb",
-					"company": "HR Dpt.",
-					"title": "Werkstudent (m/w/d) IT, Digitalisierung & KI",
-					"city": "Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-26",
-					"category": "other"
 				},
 				{
 					"slug": "werkstudent-int-people-financial-wage-tax-management-all-2374ae68",
@@ -15150,28 +15133,6 @@
 					"work_mode": null,
 					"salary": null,
 					"posted": "2026-11-23",
-					"category": "other"
-				},
-				{
-					"slug": "founder-s-associate-intern-gtm-2df28481",
-					"company": "Clera",
-					"title": "Founder's Associate Intern (GTM)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-22",
-					"category": "other"
-				},
-				{
-					"slug": "founders-associate-intern-c2ad24a6",
-					"company": "Clera",
-					"title": "Founders Associate Intern",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€28,800",
-					"posted": "2026-11-22",
 					"category": "other"
 				},
 				{
@@ -19146,17 +19107,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "working-student-photovoltaics-system-design-cad-09fb379e",
-					"company": "Vattenfall",
-					"title": "Working Student Photovoltaics System Design CAD",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-16",
-					"category": "other"
-				},
-				{
 					"slug": "pflichtpraktikum-im-produktmanagement-shopfloor-solutions-be820ddc",
 					"company": "Bosch Group",
 					"title": "Pflichtpraktikum im Produktmanagement Shopfloor Solutions",
@@ -21799,6 +21749,54 @@
 			],
 			"closed": [
 				{
+					"slug": "werkstudent-m-w-d-it-digitalisierung-ki-3949e8bb",
+					"company": "HR Dpt.",
+					"title": "Werkstudent (m/w/d) IT, Digitalisierung & KI",
+					"city": "Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "founder-s-associate-intern-gtm-2df28481",
+					"company": "Clera",
+					"title": "Founder's Associate Intern (GTM)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-22",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "founders-associate-intern-c2ad24a6",
+					"company": "Clera",
+					"title": "Founders Associate Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€28,800",
+					"posted": "2026-11-22",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "working-student-photovoltaics-system-design-cad-09fb379e",
+					"company": "Vattenfall",
+					"title": "Working Student Photovoltaics System Design CAD",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
 					"slug": "working-student-go-to-market-gtm-29b12a07",
 					"company": "Clera",
 					"title": "Working Student, Go-to-Market (GTM)",
@@ -23687,6 +23685,50 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "2027-summer-internship-programme-nicosia-limassol-1609b9d0",
+					"company": "PwC",
+					"title": "2027 Summer Internship Programme (Nicosia & Limassol)",
+					"city": "Nicosia, Nicosia",
+					"country_code": "CY",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "other"
+				},
+				{
+					"slug": "tech-internship-program-they-she-he-172c3c8b",
+					"company": "Delivery Hero",
+					"title": "Tech Internship Program (They/She/He)",
+					"city": "Barcelona, Catalonia",
+					"country_code": "ES",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "stage-01-2027-stagiaire-planning-industrialisation-48733a83",
+					"company": "Richemont",
+					"title": "Stage 01/2027 - Stagiaire Planning Industrialisation",
+					"city": "Brussels, Brussels Capital",
+					"country_code": "BE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "software-development-intern-eac71f48",
+					"company": "Life Technologies SAS",
+					"title": "Software Development Intern",
+					"city": "Brno, South Moravian",
+					"country_code": "CZ",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "founder-s-associate-engineering-product-operations-02f9cd37",
 					"company": "Bitstack",
 					"title": "Founder's Associate (Engineering, Product & Operations) - Internship",
@@ -25023,17 +25065,6 @@
 					"title": "Internship: Innovation Data and Knowledge Intern (6 months, full time) - Office of Innovation, Stockholm, Sweden (In-person)",
 					"city": null,
 					"country_code": "SE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-27",
-					"category": "other"
-				},
-				{
-					"slug": "praktikplads-i-ncc-asfalt-forar-2027-7f47579f",
-					"company": "NCC",
-					"title": "Praktikplads i NCC, Asfalt, Forår 2027",
-					"city": "Kolding, South Denmark",
-					"country_code": "DK",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-27",
@@ -26765,6 +26796,17 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "customer-success-project-intern-gbs-2027-start-44a71778",
+					"company": "TikTok",
+					"title": "Customer Success Project Intern (GBS) - 2027 Start",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "other"
 				},
 				{
 					"slug": "technical-support-specialist-intern-french-speaking-b3467799",
@@ -29262,17 +29304,6 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "other"
-				},
-				{
-					"slug": "digital-marketing-intern-web-content-f34f4981",
-					"company": "Kenvue",
-					"title": "Digital Marketing Intern, Web & Content",
-					"city": null,
-					"country_code": "ES",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-26",
-					"category": "marketing"
 				},
 				{
 					"slug": "stage-6-mois-chef-de-produits-crm-issy-les-moulineaux-h-f-5008348b",
@@ -32509,17 +32540,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "agentic-workflows-intern-1838af72",
-					"company": "Mendo.ai",
-					"title": "Agentic Workflows Intern",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": "€12",
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
 					"slug": "working-student-test-automation-3c26bd5b",
 					"company": "Nokia",
 					"title": "Working Student/Test Automation",
@@ -32790,17 +32810,6 @@
 					"city": "Issy-les-Moulineaux, Île-de-France",
 					"country_code": "FR",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "customer-success-project-intern-gbs-2027-start-3652fb06",
-					"company": "TikTok",
-					"title": "Customer Success Project Intern (GBS) - 2027 Start",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
@@ -34674,20 +34683,33 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieure-ingenieur-en-gestion-de-production-e7dc36cb",
-					"company": "ArianeGroup SAS",
-					"title": "STAGE – Ingénieure / Ingénieur en Gestion de Production",
-					"city": "Saint-Médard-en-Jalles, New Aquitaine",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "praktikplads-i-ncc-asfalt-forar-2027-7f47579f",
+					"company": "NCC",
+					"title": "Praktikplads i NCC, Asfalt, Forår 2027",
+					"city": "Kolding, South Denmark",
+					"country_code": "DK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "digital-marketing-intern-web-content-f34f4981",
+					"company": "Kenvue",
+					"title": "Digital Marketing Intern, Web & Content",
+					"city": null,
+					"country_code": "ES",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "marketing",
+					"closed_at": "2026-11-30"
+				},
 				{
 					"slug": "stage-developpeur-se-java-augmente-e-par-l-ia-energy-telecom-b4f0f4fa",
 					"company": "Sopra Steria",

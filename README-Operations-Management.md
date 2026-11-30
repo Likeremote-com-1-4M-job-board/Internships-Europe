@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-147 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+148 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -66,6 +66,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **montamo GmbH** | 🆕 Werkstudent Lagermitarbeiter (m/w/d) - Teilzeit (20h) | 🇩🇪 Erftstadt, North Rhine-Westphalia | — | On-site | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-lagermitarbeiter-m-w-d-teilzeit-20h-38f51da3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Ackerherz** | Werkstudent:in Supply Chain &amp; Logistics Operations (m/w/d) | 🇩🇪 Mitte, Berlin | — | Hybrid | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-supply-chain-logistics-operations-m-w-d-088c1289?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ABOUT YOU SE &amp; Co.<br>KG** | Praktikant\*in - Styling/Logistic Assistant (all genders) | 🇩🇪 Hamburg, Hamburg | — | Hybrid | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-in-styling-logistic-assistant-all-genders-06c554ef?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ABOUT YOU SE &amp; Co.<br>KG** | Intern Styling/Logistic Assistant (all genders) | 🇩🇪 Hamburg, Hamburg | — | Hybrid | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-styling-logistic-assistant-all-genders-afedeb64?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -124,7 +125,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Bitstack** | 🆕 Founder's Associate (Engineering, Product &amp; Operations) - Internship | 🇫🇷 Paris, Île-de-France | — | Hybrid | Nov 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/founder-s-associate-engineering-product-operations-02f9cd37?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Bitstack** | Founder's Associate (Engineering, Product &amp; Operations) - Internship | 🇫🇷 Paris, Île-de-France | — | Hybrid | Nov 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/founder-s-associate-engineering-product-operations-02f9cd37?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Horse Powertrain** | Beca TFG/TFM \| Smart Logistic: Construyendo la fábrica del futuro | 🇪🇸 Valladolid, Castille and León | €600 | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/beca-tfg-tfm-smart-logistic-construyendo-la-fabrica-del-f4f65bac?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ALTEREA** | Stagiaire Ingénieur/e Exploitation | 🇫🇷 Paris, Île-de-France | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-ingenieur-e-exploitation-c5592171?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Emerson Electric** | Stagiaire Assistant(e) Achats | 🇫🇷 Cernay, Grand Est | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-assistant-e-achats-48715bf8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-138 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+139 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -77,6 +77,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **C0Carrier<br>Corporation** | 🆕 Schülerpraktikum Metall &amp; Elektro (m/w/d) | 🇩🇪 Allendorf, Hesse | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/eder-germany-schlerpraktikum-metall-elektro-m-w-d-30195974-1-2837f352?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Pflichtpraktikum im Bereich Fertigungsplanung Stanztechnik | 🇩🇪 Waiblingen, Baden-Wurttemberg | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/pflichtpraktikum-im-bereich-fertigungsplanung-stanztechnik-2251fdaa?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Pflichtpraktikum Projektmanagement – Neuanlauf &amp; Fertigung von Steuergeräten | 🇩🇪 Salzgitter, Lower Saxony | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/pflichtpraktikum-projektmanagement-neuanlauf-fertigung-von-9d0dbfe0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Apple** | RF/Analog IC design (Internship or Working Student) | 🇩🇪 Munich, Bavaria | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rf-analog-ic-design-internship-or-working-student-e4dde343?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

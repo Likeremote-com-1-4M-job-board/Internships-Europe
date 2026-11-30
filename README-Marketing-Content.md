@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-183 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+182 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -185,7 +185,7 @@
 | **US0VALEO NORTH<br>AMERICA** | Stage Ingénieur System, Communication par Satellites (F/H) | 🇫🇷 Créteil, Île-de-France | — | — | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-ingenieur-system-communication-par-satellites-f-h-561adde5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Thales** | STAGE - Communication Interne - F/H | 🇫🇷 Meudon, Île-de-France | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-communication-interne-f-h-5de6533f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Thales** | Stage – Community Manager – (H/F) | 🇫🇷 Cannes, Provence-Alpes-Côte d'Azur | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-community-manager-h-f-d7a8808c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Kenvue** | Digital Marketing Intern, Web &amp; Content | 🇪🇸 Spain | — | Hybrid | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/digital-marketing-intern-web-content-f34f4981?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Kenvue** | Digital Marketing Intern, Web &amp; Content | 🇪🇸 Spain | — | Hybrid | Nov 26 | 🔒 |
 | **Sanoma** | Stagiaire contentontwikkelaar | 🇳🇱 's-Hertogenbosch, North Brabant | — | — | Nov 26 | 🔒 |
 | **Le Collectionist** | Content &amp; Social Media Assistant (H/F/X) - Internship - Paris | 🇫🇷 Paris, Île-de-France | — | On-site | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/content-social-media-assistant-h-f-x-internship-paris-70428396?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **BIP** | Marketing, Digital CRM &amp; CEX Intern | 🇮🇹 Milano, Lombardy | €800 | On-site | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-digital-crm-cex-intern-863ffca0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
