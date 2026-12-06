@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-05T20:39:32.184Z",
-		"hash": "6bbc52da9bef51f09d7cd65a776c5245ef05104242402ae97e941e0d7d7507d5",
-		"open_total": 11477,
+		"generated_at": "2026-12-06T07:45:27.523Z",
+		"hash": "9d77efb507e4b489ee87b8a28f6bdcdd6233a561aa7146b3415227a2ccd85b10",
+		"open_total": 11371,
 		"regions": {
 			"uk": {
-				"feed_count": 677,
-				"listed": 677,
-				"closed": 300
+				"feed_count": 667,
+				"listed": 667,
+				"closed": 301
 			},
 			"de": {
-				"feed_count": 2760,
+				"feed_count": 2739,
 				"listed": 1000,
-				"closed": 283
+				"closed": 286
 			},
 			"eu": {
-				"feed_count": 8040,
+				"feed_count": 7965,
 				"listed": 1000,
-				"closed": 213
+				"closed": 219
 			}
 		}
 	},
@@ -3511,17 +3511,6 @@
 					"salary": null,
 					"posted": "2026-11-09",
 					"category": "operations"
-				},
-				{
-					"slug": "ad-sales-sales-sales-support-internships-summer-2027-ea4d7332",
-					"company": "NBCUniversal",
-					"title": "Ad Sales Sales & Sales Support Internships – Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$19",
-					"posted": "2026-11-09",
-					"category": "other"
 				},
 				{
 					"slug": "short-term-research-intern-b5fcea60",
@@ -7372,108 +7361,21 @@
 					"salary": null,
 					"posted": "2026-10-07",
 					"category": "other"
-				},
-				{
-					"slug": "placement-year-end-user-sales-intern-glasgow-3885dd6c",
-					"company": "Hewlett Packard",
-					"title": "Placement Year - End User Sales Intern (Glasgow)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "placement-year-channel-sales-intern-bdeb5931",
-					"company": "Hewlett Packard",
-					"title": "Placement Year - Channel Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "placement-year-channel-sales-intern-1459bdff",
-					"company": "Hewlett Packard",
-					"title": "Placement Year - Channel Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "chief-operating-office-summer-analyst-uk-belfast-2027-482dd66a",
-					"company": "Citibank, N.A. United Kingdom",
-					"title": "Chief Operating Office - Summer Analyst, UK - Belfast, 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "process-improvement-specialist-intern-2027-eucf-learning-776389db",
-					"company": "Amazon",
-					"title": "Process Improvement Specialist Intern - 2027, EUCF Learning",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "ow-city-united-kingdom-placement-year-sales-intern-uni4888-1-ba3728d1",
-					"company": "HP",
-					"title": "Placement Year - End User Sales Intern (Glasgow)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "kingdom-placement-year-uk-i-pc-channel-sales-intern-uni4889-9171e041",
-					"company": "HP",
-					"title": "Placement Year - Channel Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "ement-year-commercial-channel-sales-support-intern-uni4892-1-5d860886",
-					"company": "HP",
-					"title": "Placement Year - Channel Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				},
-				{
-					"slug": "worksite-wellness-fitness-internship-27b2e428",
-					"company": "HealthSource Solutions",
-					"title": "Worksite Wellness/Fitness Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-06",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "ad-sales-sales-sales-support-internships-summer-2027-ea4d7332",
+					"company": "NBCUniversal",
+					"title": "Ad Sales Sales & Sales Support Internships – Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$19",
+					"posted": "2026-11-09",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "2027-blackstone-real-estate-acquisitions-summer-analyst-a4391ce8",
 					"company": "63000 Blackstone Administrative Services Partnership",
@@ -11078,6 +10980,28 @@
 		},
 		"de": {
 			"open": [
+				{
+					"slug": "werkstudent-data-analytics-ai-m-w-x-bertelsmann-jobs-3bee00cb",
+					"company": "Bertelsmann-Jobs",
+					"title": "Werkstudent Data Analytics & AI (m/w/x)",
+					"city": "Marienfeld, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "italian-sales-intern-clera-c81d403e",
+					"company": "Clera",
+					"title": "Italian Sales Intern",
+					"city": "Kiel, Schleswig-Holstein",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€24,000 – €26,000",
+					"posted": "2026-12-05",
+					"category": "other"
+				},
 				{
 					"slug": "internship-international-category-ed6b477c",
 					"company": "Red Bull",
@@ -15358,17 +15282,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "working-student-portfolio-management-support-for-data-b0ec73b5",
-					"company": "Infineon",
-					"title": "Working Student - Portfolio Management Support for Data Analytics (f/m/div)",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
 					"slug": "intern-software-development-engineer-8a2c9715",
 					"company": "Apple",
 					"title": "Internship - Software Development Engineer",
@@ -16280,17 +16193,6 @@
 					"salary": null,
 					"posted": "2026-11-29",
 					"category": "operations"
-				},
-				{
-					"slug": "working-student-gtm-9ac74c9c",
-					"company": "Clera",
-					"title": "Working Student GTM",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-29",
-					"category": "other"
 				},
 				{
 					"slug": "tum-venture-labs-working-student-m-f-d-operations-56e5fbb3",
@@ -21551,17 +21453,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "internship-corporate-strategy-f-m-div-d4224e40",
-					"company": "Infineon",
-					"title": "Internship - Corporate Strategy (f/m/div)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-19",
-					"category": "other"
-				},
-				{
 					"slug": "pflichtpraktikum-nachhaltigkeitsmanagement-sustainability-2ce1eebf",
 					"company": "Aumovio",
 					"title": "Pflichtpraktikum - Nachhaltigkeitsmanagement / Sustainability",
@@ -22077,9 +21968,56 @@
 					"salary": "€2,220 / month",
 					"posted": "2026-11-18",
 					"category": "other"
+				},
+				{
+					"slug": "intern-corporate-planning-3e320074",
+					"company": "INNOCEAN Worldwide Europe GmbH",
+					"title": "Intern Corporate Planning",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-18",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "working-student-portfolio-management-support-for-data-b0ec73b5",
+					"company": "Infineon",
+					"title": "Working Student - Portfolio Management Support for Data Analytics (f/m/div)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "working-student-gtm-9ac74c9c",
+					"company": "Clera",
+					"title": "Working Student GTM",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "internship-corporate-strategy-f-m-div-d4224e40",
+					"company": "Infineon",
+					"title": "Internship - Corporate Strategy (f/m/div)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-19",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "werkstudent-autovermietung-m-w-d-9a886e6d",
 					"company": "SIXT",
@@ -25481,6 +25419,83 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "beca-administracion-y-finanzas-sscc-ferroviarias-sacyr-bbb6d71d",
+					"company": "SACYR",
+					"title": "Beca Administración y Finanzas - SSCC Ferroviarias",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "finance"
+				},
+				{
+					"slug": "retail-experience-admin-praktikum-richemont-b1a8395d",
+					"company": "Richemont",
+					"title": "Retail Experience & Admin Praktikum",
+					"city": "Vienna, Vienna",
+					"country_code": "AT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "stage-sales-associate-full-time-usa-pvh-retail-stores-llc-0c7bf8ac",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE SALES ASSOCIATE FULL TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "stage-sales-associate-part-time-usa-pvh-retail-stores-llc-4a88a8a5",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE SALES ASSOCIATE PART TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "stage-stock-specialist-full-time-usa-pvh-retail-stores-llc-3fb433ed",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE STOCK SPECIALIST FULL TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "stage-stock-specialist-part-time-usa-pvh-retail-stores-llc-8be0f1fa",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE STOCK SPECIALIST PART TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "business-controller-intern-calvin-klein-tommy-hilfiger-f5ec1885",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "Business Controller Intern - Calvin Klein & Tommy Hilfiger",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "finance"
+				},
+				{
 					"slug": "internship-international-category-ed6b477c",
 					"company": "Red Bull",
 					"title": "Internship International Category",
@@ -26211,17 +26226,6 @@
 					"company": "ALTAREA",
 					"title": "STAGE - Assistant(e) Responsable Développement - F/H - Janvier 2027",
 					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-commis-room-service-h-f-d1d707a0",
-					"company": "Barrière",
-					"title": "Stagiaire Commis Room-Service(H/F)",
-					"city": "COURCHEVEL, Auvergne-Rhône-Alpes",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
@@ -29375,28 +29379,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "internship-supply-chain-4558aa9c",
-					"company": "Abbott",
-					"title": "Internship Supply Chain",
-					"city": null,
-					"country_code": "IE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "operations"
-				},
-				{
-					"slug": "internship-science-70f4eb56",
-					"company": "Abbott",
-					"title": "Internship Science",
-					"city": null,
-					"country_code": "IE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
 					"slug": "summer-intern-statistics-decision-sciences-7cbe27c3",
 					"company": "Jj",
 					"title": "Summer Intern - Statistics & Decision Sciences",
@@ -29853,39 +29835,6 @@
 					"title": "Stage - Assistant Concepts Créatifs Maquillage - PARFUMS BEAUTE - H/F/X",
 					"city": "Neuilly-sur-Seine, Île-de-France",
 					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "stage-stock-specialist-part-time-15760b0e",
-					"company": "USA-PVH RETAIL STORES LLC",
-					"title": "STAGE STOCK SPECIALIST PART TIME",
-					"city": null,
-					"country_code": "IT",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "stage-sales-associate-full-time-26b5c88c",
-					"company": "USA-PVH RETAIL STORES LLC",
-					"title": "STAGE SALES ASSOCIATE FULL TIME",
-					"city": null,
-					"country_code": "IT",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "stage-stock-specialist-full-time-fbc59c7a",
-					"company": "USA-PVH RETAIL STORES LLC",
-					"title": "STAGE STOCK SPECIALIST FULL TIME",
-					"city": null,
-					"country_code": "IT",
 					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-03",
@@ -34160,6 +34109,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "financial-planning-analysis-intern-papernest-81ceb9a2",
+					"company": "papernest",
+					"title": "Financial Planning & Analysis Intern",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-01",
+					"category": "finance"
+				},
+				{
 					"slug": "stagiaire-marketing-finance-active-47bf2c1f",
 					"company": "Altus Group U.S. Inc.",
 					"title": "Stagiaire Marketing (Finance Active)",
@@ -36457,31 +36417,81 @@
 					"salary": null,
 					"posted": "2026-11-30",
 					"category": "other"
-				},
-				{
-					"slug": "stageplaats-hbo-wo-finance-control-d3ff2128",
-					"company": "Antea Group",
-					"title": "Stageplaats HBO / WO Finance & Control",
-					"city": "Heerenveen, Friesland",
-					"country_code": "NL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "finance"
-				},
-				{
-					"slug": "extracurricular-internship-embedded-data-engineer-intern-ai-5f752db9",
-					"company": "Bosch Group",
-					"title": "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
-					"city": "Ovar, Aveiro",
-					"country_code": "PT",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "stagiaire-commis-room-service-h-f-d1d707a0",
+					"company": "Barrière",
+					"title": "Stagiaire Commis Room-Service(H/F)",
+					"city": "COURCHEVEL, Auvergne-Rhône-Alpes",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "internship-supply-chain-4558aa9c",
+					"company": "Abbott",
+					"title": "Internship Supply Chain",
+					"city": null,
+					"country_code": "IE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "operations",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "internship-science-70f4eb56",
+					"company": "Abbott",
+					"title": "Internship Science",
+					"city": null,
+					"country_code": "IE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "stage-stock-specialist-part-time-15760b0e",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE STOCK SPECIALIST PART TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "stage-sales-associate-full-time-26b5c88c",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE SALES ASSOCIATE FULL TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "stage-stock-specialist-full-time-fbc59c7a",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "STAGE STOCK SPECIALIST FULL TIME",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "intern-account-manager-regions-spain-914b0a78",
 					"company": "Delivery Hero",
