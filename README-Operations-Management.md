@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-149 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+148 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -36,8 +36,8 @@
 | **Apple** | Internship - Framebuffer Driver Engineer | 🇬🇧 United Kingdom | — | On-site | Nov 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-framebuffer-driver-engineer-9d4922c6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Amazon** | Technical Program Manager Intern 2027 | 🇬🇧 London, England | — | On-site | Nov 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/technical-program-manager-intern-2027-cb2b4501?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Verisk** | 2027 Summer Internship Program - Project Management Operations Intern | 🇬🇧 United Kingdom | — | Hybrid | Nov 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-internship-program-project-management-operations-c47e1b24?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Attain Sports** | Aberdeen IronBirds Event Operations Intern | 🇬🇧 United Kingdom | — | On-site | Nov 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/aberdeen-ironbirds-event-operations-intern-1b12c1f0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cat** | Procurement and Supply Chain (12 Month Placement Scheme) | 🇬🇧 United Kingdom | — | On-site | Nov 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/procurement-and-supply-chain-12-month-placement-scheme-31ad75bf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Attain Sports** | Aberdeen IronBirds Event Operations Intern | 🇬🇧 United Kingdom | — | On-site | Nov 9 | 🔒 |
 | **Scotiabank** | 2027 UK Global Wholesale Operations Summer Internship | 🇬🇧 United Kingdom | — | On-site | Nov 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-uk-global-wholesale-operations-summer-internship-69b89e10?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Boeing** | Facilities Management Intern - Summer 2027 | 🇬🇧 United Kingdom | — | Hybrid | Nov 6 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 Fleet &amp; Field Administrator (Internship) | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |

@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-06T07:45:27.523Z",
-		"hash": "9d77efb507e4b489ee87b8a28f6bdcdd6233a561aa7146b3415227a2ccd85b10",
-		"open_total": 11371,
+		"generated_at": "2026-12-06T20:40:15.402Z",
+		"hash": "f71faedde8a00967706babeb65980b6709db00af19d3851971403874176e68ff",
+		"open_total": 11220,
 		"regions": {
 			"uk": {
-				"feed_count": 667,
-				"listed": 667,
-				"closed": 301
+				"feed_count": 596,
+				"listed": 596,
+				"closed": 366
 			},
 			"de": {
-				"feed_count": 2739,
+				"feed_count": 2732,
 				"listed": 1000,
 				"closed": 286
 			},
 			"eu": {
-				"feed_count": 7965,
+				"feed_count": 7892,
 				"listed": 1000,
-				"closed": 219
+				"closed": 220
 			}
 		}
 	},
@@ -126,7 +126,7 @@
 				},
 				{
 					"slug": "coca-cola-ignite-intern-people-culture-1e9d5e06",
-					"company": "010Coca-Cola North America",
+					"company": "The Coca-Cola Company",
 					"title": "Coca-Cola Ignite Intern, People & Culture",
 					"city": "London, England",
 					"country_code": "UK",
@@ -1204,7 +1204,7 @@
 				},
 				{
 					"slug": "product-engineer-internship-university-placement-year-2027-38a21f96",
-					"company": "Semtech_Corporation",
+					"company": "Semtech",
 					"title": "Product Engineer Internship (University Placement Year 2027)",
 					"city": "Bristol, England",
 					"country_code": "UK",
@@ -1215,7 +1215,7 @@
 				},
 				{
 					"slug": "test-engineer-internship-university-placement-year-2027-258d9d89",
-					"company": "Semtech_Corporation",
+					"company": "Semtech",
 					"title": "Test Engineer Internship (University Placement Year 2027)",
 					"city": "Bristol, England",
 					"country_code": "UK",
@@ -1720,17 +1720,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "thermal-engineering-intern-phd-summer-2027-455d1aee",
-					"company": "Google",
-					"title": "Thermal Engineering Intern, PhD, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
 					"slug": "sr-market-development-intern-biosciences-market-development-2cca4de0",
 					"company": "Life Technologies SAS",
 					"title": "Sr. Market Development Intern; Biosciences Market Development",
@@ -2116,17 +2105,6 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "wellness-intern-efd4ac89",
-					"company": "YMCA of Lincoln",
-					"title": "Wellness - Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-20",
-					"category": "other"
-				},
-				{
 					"slug": "research-intern-kg-agentic-ai-ml-3f617a5f",
 					"company": "Thomsonreuters",
 					"title": "Research Intern - KG / Agentic AI / ML",
@@ -2213,17 +2191,6 @@
 					"salary": null,
 					"posted": "2026-11-19",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "2027-manufacturing-intern-dundee-toledo-0e17ff70",
-					"company": "Stellantis",
-					"title": "2027 Manufacturing Intern - Dundee/Toledo",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-19",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "manufacturing-engineering-intern-m-f-d-3a0de7ba",
@@ -2512,28 +2479,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "sales-intern-208db9bd",
-					"company": "Bosch Group",
-					"title": "Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-17",
-					"category": "other"
-				},
-				{
-					"slug": "summer-2027-internship-9ccf1eca",
-					"company": "Thorlabs",
-					"title": "Summer 2027 Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-17",
-					"category": "other"
-				},
-				{
 					"slug": "health-safety-wellbeing-industrial-placement-tees-valley-4c6aa67c",
 					"company": "Kanadevia Inova",
 					"title": "Health, Safety & Wellbeing Industrial Placement - Tees Valley",
@@ -2776,17 +2721,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "intern-mechanical-engineer-4db7d9a4",
-					"company": "General Atomics",
-					"title": "Intern - Mechanical Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "42,000 – 62,250",
-					"posted": "2026-11-17",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "sales-engineering-intern-london-summer-2027-c4dffe44",
 					"company": "Rubrik",
 					"title": "Sales Engineering Intern (London), Summer 2027",
@@ -2807,28 +2741,6 @@
 					"salary": "$30 – $40",
 					"posted": "2026-11-16",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "vendor-sales-intern-4387b556",
-					"company": "Bottomline Technologies",
-					"title": "Vendor Sales Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-16",
-					"category": "other"
-				},
-				{
-					"slug": "2027-internship-finance-controlling-hoosier-racing-tire-51fd1821",
-					"company": "Continental",
-					"title": "2027 Internship - Finance & Controlling (Hoosier Racing Tire)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-16",
-					"category": "finance"
 				},
 				{
 					"slug": "electronical-engineer-intern-ce613055",
@@ -2867,17 +2779,6 @@
 					"slug": "engineering-12-month-placement-scheme-4930e28a",
 					"company": "Cat",
 					"title": "Engineering - 12 Month Placement Scheme",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-16",
-					"category": "other"
-				},
-				{
-					"slug": "real-estate-management-intern-durham-nc-20daaf14",
-					"company": "Trinity Property Consultants",
-					"title": "Real Estate Management Intern - Durham, NC",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
@@ -2927,61 +2828,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-14",
-					"category": "other"
-				},
-				{
-					"slug": "street-medicine-internship-spring-2027-40d0ea9b",
-					"company": "Access Services",
-					"title": "Street Medicine Internship (Spring 2027)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
-					"category": "other"
-				},
-				{
-					"slug": "peer-support-teen-talk-line-internship-spring-summer-2027-65f2b405",
-					"company": "Access Services",
-					"title": "Peer Support/Teen Talk Line Internship: Spring-Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
-					"category": "other"
-				},
-				{
-					"slug": "spring-2027-sustainable-design-passive-house-internship-65f3687b",
-					"company": "Sustainable Comfort Inc",
-					"title": "[Spring 2027] Sustainable Design & Passive House Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
-					"category": "other"
-				},
-				{
-					"slug": "spring-2027-energy-rater-internship-worcester-0299648f",
-					"company": "Sustainable Comfort Inc",
-					"title": "[Spring 2027] Energy Rater Internship - Worcester",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
-					"category": "other"
-				},
-				{
-					"slug": "mobile-crisis-internship-spring-summer-2027-4a369569",
-					"company": "Access Services",
-					"title": "Mobile Crisis Internship-Spring - Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
 					"category": "other"
 				},
 				{
@@ -3081,17 +2927,6 @@
 					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-11-13",
-					"category": "other"
-				},
-				{
-					"slug": "gray-media-future-focus-internship-spring-summer-27-sports-0d0323fd",
-					"company": "Gray Local Media",
-					"title": "GRAY MEDIA FUTURE FOCUS INTERNSHIP SPRING/SUMMER '27 (SPORTS) - KOLN",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$15",
-					"posted": "2026-11-12",
 					"category": "other"
 				},
 				{
@@ -3236,17 +3071,6 @@
 					"salary": null,
 					"posted": "2026-11-11",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "human-resources-intern-winter-2027-eccb8d79",
-					"company": "Bosch Group",
-					"title": "Human Resources Intern (Winter 2027)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$25 – $28",
-					"posted": "2026-11-11",
-					"category": "other"
 				},
 				{
 					"slug": "internship-fa6289f1",
@@ -3489,28 +3313,6 @@
 					"salary": null,
 					"posted": "2026-11-10",
 					"category": "other"
-				},
-				{
-					"slug": "embedded-software-engineer-intern-a4291a9c",
-					"company": "Keysight Technologies",
-					"title": "Embedded Software Engineer Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$33.60 – $36.18",
-					"posted": "2026-11-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "aberdeen-ironbirds-event-operations-intern-1b12c1f0",
-					"company": "Attain Sports",
-					"title": "Aberdeen IronBirds Event Operations Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-09",
-					"category": "operations"
 				},
 				{
 					"slug": "short-term-research-intern-b5fcea60",
@@ -3799,17 +3601,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-internship-human-resources-hoosier-racing-tire-000adc4b",
-					"company": "Continental",
-					"title": "2027 Internship - Human Resources (Hoosier Racing Tire)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-06",
-					"category": "other"
-				},
-				{
 					"slug": "placement-student-data-analytics-9389102f",
 					"company": "Cummins",
 					"title": "Placement Student - Data Analytics",
@@ -3832,28 +3623,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "intern-mobile-solutions-92fdc603",
-					"company": "STERIS",
-					"title": "Intern, Mobile Solutions",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$22",
-					"posted": "2026-11-06",
-					"category": "other"
-				},
-				{
-					"slug": "intern-asset-management-706388c0",
-					"company": "STERIS",
-					"title": "Intern, Asset Management",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$22",
-					"posted": "2026-11-06",
-					"category": "finance"
-				},
-				{
 					"slug": "software-engineering-internship-3ccc2e9a",
 					"company": "G-Research",
 					"title": "Software Engineering Internship",
@@ -3863,17 +3632,6 @@
 					"salary": null,
 					"posted": "2026-11-06",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "machine-learning-co-op-74d49012",
-					"company": "bioMérieux",
-					"title": "Machine Learning Co-Op",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-06",
-					"category": "other"
 				},
 				{
 					"slug": "manufacturing-engineering-12-month-placement-scheme-30430dc2",
@@ -4063,17 +3821,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "mechanical-engineer-intern-phd-summer-2027-211f452f",
-					"company": "Google",
-					"title": "Mechanical Engineer Intern, PhD, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-05",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "applied-science-intern-phd-2027-london-d42841d8",
 					"company": "Expedia Group",
 					"title": "Applied Science Intern - PhD - 2027 - London",
@@ -4138,17 +3885,6 @@
 					"salary": null,
 					"posted": "2026-11-05",
 					"category": "other"
-				},
-				{
-					"slug": "technical-intern-industrial-engineer-systems-focus-a610c496",
-					"company": "BAE Systems",
-					"title": "Technical Intern - Industrial Engineer - Systems Focus",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-11-05",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "growth-marketing-intern-discovery-remote-450b6dd3",
@@ -4217,39 +3953,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "project-management-test-engineering-intern-18c60394",
-					"company": "Bosch Group",
-					"title": "Project Management / Test Engineering Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-04",
-					"category": "other"
-				},
-				{
-					"slug": "silicon-manufacturing-intern-2027-83ed19a2",
-					"company": "Google",
-					"title": "Silicon Manufacturing Intern, 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-04",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "chemistry-intern-summer-2027-3f56ecf0",
-					"company": "STERIS",
-					"title": "Chemistry Intern - Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$20 – $25",
-					"posted": "2026-11-04",
-					"category": "other"
-				},
-				{
 					"slug": "social-media-and-marketing-intern-c4cc0360",
 					"company": "Pixi Beauty",
 					"title": "Social Media and Marketing Intern",
@@ -4259,28 +3962,6 @@
 					"salary": null,
 					"posted": "2026-11-04",
 					"category": "marketing"
-				},
-				{
-					"slug": "construction-management-intern-7701b84f",
-					"company": "Loureiro Engineering Associates, Inc.",
-					"title": "Construction Management Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$25 – $27",
-					"posted": "2026-11-03",
-					"category": "other"
-				},
-				{
-					"slug": "relationship-manager-sales-corporate-internship-3c305873",
-					"company": "First Citizens BancShares",
-					"title": "Relationship Manager (Sales) - Corporate Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-03",
-					"category": "other"
 				},
 				{
 					"slug": "intern-channel-excellence-analyst-c0e31b4b",
@@ -4954,17 +4635,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "software-engineering-intern-summer-2027-9aefe6c3",
-					"company": "STERIS",
-					"title": "Software Engineering Intern - Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$22 – $26",
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "hr-placement-year-fb40e3d1",
 					"company": "G-Research",
 					"title": "HR Placement Year",
@@ -5042,31 +4712,9 @@
 					"category": "other"
 				},
 				{
-					"slug": "r-d-intern-summer-2027-50f8c9d0",
-					"company": "JonnyPops",
-					"title": "R&D Intern (Summer 2027)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$20",
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
 					"slug": "intern-infrastructure-major-projects-team-8e57f1b6",
 					"company": "Gardiner and Theobald LLP",
 					"title": "Intern - Infrastructure & Major Projects Team",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "dod-skillbridge-fellowship-social-and-community-specialist-12461a85",
-					"company": "Nutanix",
-					"title": "DoD SkillBridge Fellowship - Social and Community Specialist, People Brand",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
@@ -5084,17 +4732,6 @@
 					"salary": null,
 					"posted": "2026-10-28",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "2027-power-plant-engineering-intern-granite-ridge-e6d43e42",
-					"company": "Constellation Energy",
-					"title": "2027 Power Plant Engineering Intern - Granite Ridge",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
 				},
 				{
 					"slug": "member-of-technical-staff-intern-27dbe641",
@@ -5126,28 +4763,6 @@
 					"country_code": "UK",
 					"work_mode": "Hybrid",
 					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "finance-accounting-internship-summer-2027-18ac6bb3",
-					"company": "BAE Systems",
-					"title": "Finance/Accounting Internship-Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": "40,658 – 54,841",
-					"posted": "2026-10-28",
-					"category": "finance"
-				},
-				{
-					"slug": "industrial-engineering-intern-winter-2027-6d27c924",
-					"company": "BAE Systems",
-					"title": "Industrial Engineering Intern - Winter 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "42,654 – 57,573",
 					"posted": "2026-10-28",
 					"category": "other"
 				},
@@ -5194,17 +4809,6 @@
 					"salary": null,
 					"posted": "2026-10-28",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "quantum-r-d-engineer-intern-e98cab9c",
-					"company": "Keysight Technologies",
-					"title": "Quantum R&D Engineer Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$30.34 – $32.68",
-					"posted": "2026-10-27",
-					"category": "other"
 				},
 				{
 					"slug": "summer-internship-2027-9a40714a",
@@ -5292,83 +4896,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "marketing-content-creation-internship-5eb4aac1",
-					"company": "Inch & Co",
-					"title": "Marketing & Content Creation Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-27",
-					"category": "marketing"
-				},
-				{
-					"slug": "real-estate-development-internship-916834e1",
-					"company": "Inch & Co",
-					"title": "Real Estate Development Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "life-safety-fire-life-safety-engineering-intern-e9cdee39",
-					"company": "Socotec",
-					"title": "Life Safety – Fire & Life Safety Engineering Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-26",
-					"category": "other"
-				},
-				{
-					"slug": "2027-pds-t-cell-line-development-co-op-june-dec-d9c261a7",
-					"company": "AbbVie",
-					"title": "2027 PDS&T Cell Line Development Co-Op (June - Dec)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-26",
-					"category": "other"
-				},
-				{
-					"slug": "2027-automation-process-analytics-technology-co-op-june-dec-9212f49e",
-					"company": "AbbVie",
-					"title": "2027 Automation & Process Analytics Technology Co-Op (June - Dec)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-26",
-					"category": "other"
-				},
-				{
-					"slug": "wmur-engineering-and-production-intern-fe934f17",
-					"company": "Hearst",
-					"title": "WMUR Engineering and Production Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-26",
-					"category": "other"
-				},
-				{
-					"slug": "creative-services-intern-d51fe75d",
-					"company": "Hearst",
-					"title": "Creative Services Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-26",
 					"category": "other"
 				},
 				{
@@ -5537,61 +5064,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-validation-engineer-co-op-july-dec-undergraduate-0d004d2b",
-					"company": "AbbVie",
-					"title": "2027 Validation Engineer Co-Op (July - Dec) (Undergraduate)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "2027-project-engineering-co-op-jan-july-undergraduate-93399618",
-					"company": "AbbVie",
-					"title": "2027 Project Engineering Co-op (Jan - July) (Undergraduate)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "2027-validation-engineering-co-op-jan-july-undergraduate-0ee824e1",
-					"company": "AbbVie",
-					"title": "2027 Validation Engineering Co-Op (Jan-July) (Undergraduate)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "2027-mechanical-reliability-co-op-july-dec-undergraduate-51fac60c",
-					"company": "AbbVie",
-					"title": "2027 Mechanical Reliability Co-Op (July - Dec) (Undergraduate)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "2027-mechanical-reliability-co-op-jan-july-undergraduate-e83aa459",
-					"company": "AbbVie",
-					"title": "2027 Mechanical Reliability Co-Op (Jan - July) (Undergraduate)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
 					"slug": "2027-commercial-investment-banking-global-markets-off-cycle-5ba25f91",
 					"company": "Chase",
 					"title": "2027 Commercial & Investment Banking - Global Markets - Off-cycle Internship - London",
@@ -5634,17 +5106,6 @@
 					"salary": null,
 					"posted": "2026-10-22",
 					"category": "finance"
-				},
-				{
-					"slug": "hardware-engineering-intern-phd-summer-2026-e42a088d",
-					"company": "Google",
-					"title": "Hardware Reliability Intern, PhD, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "production-intern-77055080",
@@ -5702,17 +5163,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "geotechnical-engineering-internship-f0d114fb",
-					"company": "Benesch",
-					"title": "Geotechnical Engineering Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
 					"slug": "compiler-engineering-intern-419bdcba",
 					"company": "Apple",
 					"title": "Compiler Engineering Intern",
@@ -5744,28 +5194,6 @@
 					"salary": null,
 					"posted": "2026-10-22",
 					"category": "finance"
-				},
-				{
-					"slug": "digital-genomics-prediction-intern-d309633e",
-					"company": "Syngenta Group",
-					"title": "Digital Genomics Prediction Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": "$20 – $45",
-					"posted": "2026-10-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-co-op-pa-bfc900a4",
-					"company": "RMF Engineering, Inc",
-					"title": "Intern/Co-Op - PA",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-21",
-					"category": "other"
 				},
 				{
 					"slug": "aon-industrial-placement-programme-2027-marketing-and-a0c4abfb",
@@ -5900,17 +5328,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-summer-internship-electrical-engineering-a0ce3704",
-					"company": "Woodardcurran",
-					"title": "2027 Summer Internship - Electrical Engineering",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$21 – $24 / hour",
-					"posted": "2026-10-20",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "research-intern-self-improving-agentic-systems-and-ai-9345cf11",
 					"company": "Meta",
 					"title": "Research Intern - Self-Improving Agentic Systems and AI Research Agents",
@@ -5964,17 +5381,6 @@
 					"salary": null,
 					"posted": "2026-10-20",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "account-executive-mba-intern-2027-f6e77c24",
-					"company": "Google",
-					"title": "Account Executive, MBA Intern, 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "other"
 				},
 				{
 					"slug": "industrial-placement-analytics-engineer-8cce3222",
@@ -6061,17 +5467,6 @@
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-20",
-					"category": "other"
-				},
-				{
-					"slug": "industrial-engineering-intern-systems-focus-summer-2027-698a1b8b",
-					"company": "BAE Systems",
-					"title": "Industrial Engineering Intern - Systems Focus, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
 					"posted": "2026-10-20",
 					"category": "other"
 				},
@@ -6626,17 +6021,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "project-controls-business-systems-intern-60bad697",
-					"company": "Loenbro",
-					"title": "Project Controls & Business Systems Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$20 – $25",
-					"posted": "2026-10-14",
-					"category": "other"
-				},
-				{
 					"slug": "vulnerability-research-summer-internship-2027-d6b47a53",
 					"company": "Interrupt Labs",
 					"title": "Vulnerability Research Summer Internship - 2027",
@@ -6780,17 +6164,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "research-intern-machine-learning-for-biology-and-healthcare-d184a782",
-					"company": "Microsoft",
-					"title": "Research Intern - Machine Learning for Biology and Healthcare",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": "$6,810 – $13,480",
-					"posted": "2026-10-13",
-					"category": "other"
-				},
-				{
 					"slug": "media-product-management-intern-9864b8a1",
 					"company": "NBCUniversal",
 					"title": "Media Product Management Intern",
@@ -6866,17 +6239,6 @@
 					"salary": null,
 					"posted": "2026-10-13",
 					"category": "operations"
-				},
-				{
-					"slug": "manufacturing-engineering-intern-summer-2027-162723b4",
-					"company": "BAE Systems",
-					"title": "Manufacturing Engineering Intern, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-10-13",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "data-center-engineering-operations-technician-2027-952f28e0",
@@ -7066,61 +6428,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-technical-growth-and-capture-intern-co-op-e99749c7",
-					"company": "Advanced Space",
-					"title": "2027 Technical Growth and Capture Intern/Co-op",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": "$21 – $27",
-					"posted": "2026-10-10",
-					"category": "other"
-				},
-				{
-					"slug": "artificial-intelligence-machine-learning-data-summer-2027-e06cc355",
-					"company": "Rivian",
-					"title": "Artificial Intelligence, Machine Learning, & Data - Summer 2027 Internships",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "computer-vision-software-summer-2027-internships-1a7df590",
-					"company": "Rivian",
-					"title": "Computer Vision Software - Summer 2027 Internships",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "software-engineering-summer-2027-internships-259d0aad",
-					"company": "Rivian",
-					"title": "Software Engineering - Summer 2027 Internships",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "cybersecurity-summer-2027-internships-2a2b4c10",
-					"company": "Rivian",
-					"title": "Cybersecurity - Summer 2027 Internships",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "women-in-technology-spring-week-2027-08311edb",
 					"company": "Maven",
 					"title": "Women in Technology Spring Week 2027",
@@ -7128,17 +6435,6 @@
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-09",
-					"category": "other"
-				},
-				{
-					"slug": "product-development-vehicle-attributes-and-test-engineering-d29797d8",
-					"company": "Rivian",
-					"title": "Product Development, Vehicle Attributes and Test Engineering - Summer 2027 Internships",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$38 – $45",
 					"posted": "2026-10-09",
 					"category": "other"
 				},
@@ -7187,17 +6483,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "summer-intern-2027-49166496",
-					"company": "Father Nature Landscapes",
-					"title": "Summer Intern 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$15",
-					"posted": "2026-10-09",
-					"category": "other"
-				},
-				{
 					"slug": "software-engineering-internship-healthcare-2027-start-3e3cd3d6",
 					"company": "Cambridge Consultants",
 					"title": "Software Engineering Internship - Healthcare (2027 start)",
@@ -7218,17 +6503,6 @@
 					"salary": null,
 					"posted": "2026-10-08",
 					"category": "finance"
-				},
-				{
-					"slug": "turtle-internship-dbb3a171",
-					"company": "Wabanaki Public Health and Wellness",
-					"title": "TURTLE Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": "$9,600",
-					"posted": "2026-10-08",
-					"category": "other"
 				},
 				{
 					"slug": "marketing-specialist-internship-afc06086",
@@ -7286,17 +6560,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "industrial-engineering-intern-summer-2027-a0126949",
-					"company": "BAE Systems",
-					"title": "Industrial Engineering Intern, Summer 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "49,592 – 68,993",
-					"posted": "2026-10-08",
-					"category": "other"
-				},
-				{
 					"slug": "associate-professional-services-consultant-intern-2027-5fcded00",
 					"company": "Amazon",
 					"title": "Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027",
@@ -7317,53 +6580,789 @@
 					"salary": null,
 					"posted": "2026-10-07",
 					"category": "other"
-				},
+				}
+			],
+			"closed": [
 				{
-					"slug": "2027-investment-internship-london-afa20396",
-					"company": "Verition Group",
-					"title": "2027 Investment Internship (London)",
+					"slug": "thermal-engineering-intern-phd-summer-2027-455d1aee",
+					"company": "Google",
+					"title": "Thermal Engineering Intern, PhD, Summer 2027",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-07",
-					"category": "finance"
+					"posted": "2026-11-24",
+					"category": "other",
+					"closed_at": "2026-12-06"
 				},
 				{
-					"slug": "2027-platform-internship-non-investment-london-c16ca852",
-					"company": "Verition Group",
-					"title": "2027 Platform Internship, Non-Investment (London)",
+					"slug": "wellness-intern-efd4ac89",
+					"company": "YMCA of Lincoln",
+					"title": "Wellness - Intern",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-07",
-					"category": "finance"
+					"posted": "2026-11-20",
+					"category": "other",
+					"closed_at": "2026-12-06"
 				},
 				{
-					"slug": "industrial-summer-placements-civil-engineering-water-belfast-bb0167b7",
-					"company": "AECOM",
-					"title": "Industrial & Summer Placements Civil Engineering Water / Belfast (FY27)",
+					"slug": "2027-manufacturing-intern-dundee-toledo-0e17ff70",
+					"company": "Stellantis",
+					"title": "2027 Manufacturing Intern - Dundee/Toledo",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-19",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "sales-intern-208db9bd",
+					"company": "Bosch Group",
+					"title": "Sales Intern",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "Hybrid",
 					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
+					"posted": "2026-11-17",
+					"category": "other",
+					"closed_at": "2026-12-06"
 				},
 				{
-					"slug": "field-applications-engineering-intern-guildford-manchester-b4c45292",
-					"company": "Texas Instruments",
-					"title": "Field Applications Engineering Intern - Guildford & Manchester, United Kingdom",
+					"slug": "summer-2027-internship-9ccf1eca",
+					"company": "Thorlabs",
+					"title": "Summer 2027 Internship",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
-				}
-			],
-			"closed": [
+					"posted": "2026-11-17",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "intern-mechanical-engineer-4db7d9a4",
+					"company": "General Atomics",
+					"title": "Intern - Mechanical Engineer",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "42,000 – 62,250",
+					"posted": "2026-11-17",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "vendor-sales-intern-4387b556",
+					"company": "Bottomline Technologies",
+					"title": "Vendor Sales Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-internship-finance-controlling-hoosier-racing-tire-51fd1821",
+					"company": "Continental",
+					"title": "2027 Internship - Finance & Controlling (Hoosier Racing Tire)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "finance",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "real-estate-management-intern-durham-nc-20daaf14",
+					"company": "Trinity Property Consultants",
+					"title": "Real Estate Management Intern - Durham, NC",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "street-medicine-internship-spring-2027-40d0ea9b",
+					"company": "Access Services",
+					"title": "Street Medicine Internship (Spring 2027)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "peer-support-teen-talk-line-internship-spring-summer-2027-65f2b405",
+					"company": "Access Services",
+					"title": "Peer Support/Teen Talk Line Internship: Spring-Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "spring-2027-sustainable-design-passive-house-internship-65f3687b",
+					"company": "Sustainable Comfort Inc",
+					"title": "[Spring 2027] Sustainable Design & Passive House Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "spring-2027-energy-rater-internship-worcester-0299648f",
+					"company": "Sustainable Comfort Inc",
+					"title": "[Spring 2027] Energy Rater Internship - Worcester",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "mobile-crisis-internship-spring-summer-2027-4a369569",
+					"company": "Access Services",
+					"title": "Mobile Crisis Internship-Spring - Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "gray-media-future-focus-internship-spring-summer-27-sports-0d0323fd",
+					"company": "Gray Local Media",
+					"title": "GRAY MEDIA FUTURE FOCUS INTERNSHIP SPRING/SUMMER '27 (SPORTS) - KOLN",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$15",
+					"posted": "2026-11-12",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "human-resources-intern-winter-2027-eccb8d79",
+					"company": "Bosch Group",
+					"title": "Human Resources Intern (Winter 2027)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$25 – $28",
+					"posted": "2026-11-11",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "embedded-software-engineer-intern-a4291a9c",
+					"company": "Keysight Technologies",
+					"title": "Embedded Software Engineer Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$33.60 – $36.18",
+					"posted": "2026-11-09",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "aberdeen-ironbirds-event-operations-intern-1b12c1f0",
+					"company": "Attain Sports",
+					"title": "Aberdeen IronBirds Event Operations Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-09",
+					"category": "operations",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-internship-human-resources-hoosier-racing-tire-000adc4b",
+					"company": "Continental",
+					"title": "2027 Internship - Human Resources (Hoosier Racing Tire)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-06",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "intern-mobile-solutions-92fdc603",
+					"company": "STERIS",
+					"title": "Intern, Mobile Solutions",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$22",
+					"posted": "2026-11-06",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "intern-asset-management-706388c0",
+					"company": "STERIS",
+					"title": "Intern, Asset Management",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$22",
+					"posted": "2026-11-06",
+					"category": "finance",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "machine-learning-co-op-74d49012",
+					"company": "bioMérieux",
+					"title": "Machine Learning Co-Op",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-06",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "mechanical-engineer-intern-phd-summer-2027-211f452f",
+					"company": "Google",
+					"title": "Mechanical Engineer Intern, PhD, Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-05",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "technical-intern-industrial-engineer-systems-focus-a610c496",
+					"company": "BAE Systems",
+					"title": "Technical Intern - Industrial Engineer - Systems Focus",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "49,592 – 68,993",
+					"posted": "2026-11-05",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "project-management-test-engineering-intern-18c60394",
+					"company": "Bosch Group",
+					"title": "Project Management / Test Engineering Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "silicon-manufacturing-intern-2027-83ed19a2",
+					"company": "Google",
+					"title": "Silicon Manufacturing Intern, 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-04",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "chemistry-intern-summer-2027-3f56ecf0",
+					"company": "STERIS",
+					"title": "Chemistry Intern - Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$20 – $25",
+					"posted": "2026-11-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "construction-management-intern-7701b84f",
+					"company": "Loureiro Engineering Associates, Inc.",
+					"title": "Construction Management Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$25 – $27",
+					"posted": "2026-11-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "relationship-manager-sales-corporate-internship-3c305873",
+					"company": "First Citizens BancShares",
+					"title": "Relationship Manager (Sales) - Corporate Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "software-engineering-intern-summer-2027-9aefe6c3",
+					"company": "STERIS",
+					"title": "Software Engineering Intern - Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$22 – $26",
+					"posted": "2026-10-29",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "r-d-intern-summer-2027-50f8c9d0",
+					"company": "JonnyPops",
+					"title": "R&D Intern (Summer 2027)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$20",
+					"posted": "2026-10-28",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "dod-skillbridge-fellowship-social-and-community-specialist-12461a85",
+					"company": "Nutanix",
+					"title": "DoD SkillBridge Fellowship - Social and Community Specialist, People Brand",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-28",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-power-plant-engineering-intern-granite-ridge-e6d43e42",
+					"company": "Constellation Energy",
+					"title": "2027 Power Plant Engineering Intern - Granite Ridge",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-28",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "finance-accounting-internship-summer-2027-18ac6bb3",
+					"company": "BAE Systems",
+					"title": "Finance/Accounting Internship-Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": "40,658 – 54,841",
+					"posted": "2026-10-28",
+					"category": "finance",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "industrial-engineering-intern-winter-2027-6d27c924",
+					"company": "BAE Systems",
+					"title": "Industrial Engineering Intern - Winter 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "42,654 – 57,573",
+					"posted": "2026-10-28",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "quantum-r-d-engineer-intern-e98cab9c",
+					"company": "Keysight Technologies",
+					"title": "Quantum R&D Engineer Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$30.34 – $32.68",
+					"posted": "2026-10-27",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "marketing-content-creation-internship-5eb4aac1",
+					"company": "Inch & Co",
+					"title": "Marketing & Content Creation Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-27",
+					"category": "marketing",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "real-estate-development-internship-916834e1",
+					"company": "Inch & Co",
+					"title": "Real Estate Development Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-27",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "life-safety-fire-life-safety-engineering-intern-e9cdee39",
+					"company": "Socotec",
+					"title": "Life Safety – Fire & Life Safety Engineering Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-26",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-pds-t-cell-line-development-co-op-june-dec-d9c261a7",
+					"company": "AbbVie",
+					"title": "2027 PDS&T Cell Line Development Co-Op (June - Dec)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-10-26",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-automation-process-analytics-technology-co-op-june-dec-9212f49e",
+					"company": "AbbVie",
+					"title": "2027 Automation & Process Analytics Technology Co-Op (June - Dec)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-10-26",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "wmur-engineering-and-production-intern-fe934f17",
+					"company": "Hearst",
+					"title": "WMUR Engineering and Production Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-26",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "creative-services-intern-d51fe75d",
+					"company": "Hearst",
+					"title": "Creative Services Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-26",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-validation-engineer-co-op-july-dec-undergraduate-0d004d2b",
+					"company": "AbbVie",
+					"title": "2027 Validation Engineer Co-Op (July - Dec) (Undergraduate)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-project-engineering-co-op-jan-july-undergraduate-93399618",
+					"company": "AbbVie",
+					"title": "2027 Project Engineering Co-op (Jan - July) (Undergraduate)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-validation-engineering-co-op-jan-july-undergraduate-0ee824e1",
+					"company": "AbbVie",
+					"title": "2027 Validation Engineering Co-Op (Jan-July) (Undergraduate)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-mechanical-reliability-co-op-july-dec-undergraduate-51fac60c",
+					"company": "AbbVie",
+					"title": "2027 Mechanical Reliability Co-Op (July - Dec) (Undergraduate)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-mechanical-reliability-co-op-jan-july-undergraduate-e83aa459",
+					"company": "AbbVie",
+					"title": "2027 Mechanical Reliability Co-Op (Jan - July) (Undergraduate)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "hardware-engineering-intern-phd-summer-2026-e42a088d",
+					"company": "Google",
+					"title": "Hardware Reliability Intern, PhD, Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "geotechnical-engineering-internship-f0d114fb",
+					"company": "Benesch",
+					"title": "Geotechnical Engineering Internship",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-22",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "digital-genomics-prediction-intern-d309633e",
+					"company": "Syngenta Group",
+					"title": "Digital Genomics Prediction Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Remote",
+					"salary": "$20 – $45",
+					"posted": "2026-10-21",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "intern-co-op-pa-bfc900a4",
+					"company": "RMF Engineering, Inc",
+					"title": "Intern/Co-Op - PA",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-21",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-summer-internship-electrical-engineering-a0ce3704",
+					"company": "Woodardcurran",
+					"title": "2027 Summer Internship - Electrical Engineering",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$21 – $24 / hour",
+					"posted": "2026-10-20",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "account-executive-mba-intern-2027-f6e77c24",
+					"company": "Google",
+					"title": "Account Executive, MBA Intern, 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-20",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "industrial-engineering-intern-systems-focus-summer-2027-698a1b8b",
+					"company": "BAE Systems",
+					"title": "Industrial Engineering Intern - Systems Focus, Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "49,592 – 68,993",
+					"posted": "2026-10-20",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "project-controls-business-systems-intern-60bad697",
+					"company": "Loenbro",
+					"title": "Project Controls & Business Systems Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$20 – $25",
+					"posted": "2026-10-14",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "research-intern-machine-learning-for-biology-and-healthcare-d184a782",
+					"company": "Microsoft",
+					"title": "Research Intern - Machine Learning for Biology and Healthcare",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": "$6,810 – $13,480",
+					"posted": "2026-10-13",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "manufacturing-engineering-intern-summer-2027-162723b4",
+					"company": "BAE Systems",
+					"title": "Manufacturing Engineering Intern, Summer 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "49,592 – 68,993",
+					"posted": "2026-10-13",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "2027-technical-growth-and-capture-intern-co-op-e99749c7",
+					"company": "Advanced Space",
+					"title": "2027 Technical Growth and Capture Intern/Co-op",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Remote",
+					"salary": "$21 – $27",
+					"posted": "2026-10-10",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "artificial-intelligence-machine-learning-data-summer-2027-e06cc355",
+					"company": "Rivian",
+					"title": "Artificial Intelligence, Machine Learning, & Data - Summer 2027 Internships",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-09",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "computer-vision-software-summer-2027-internships-1a7df590",
+					"company": "Rivian",
+					"title": "Computer Vision Software - Summer 2027 Internships",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-09",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "software-engineering-summer-2027-internships-259d0aad",
+					"company": "Rivian",
+					"title": "Software Engineering - Summer 2027 Internships",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-09",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "cybersecurity-summer-2027-internships-2a2b4c10",
+					"company": "Rivian",
+					"title": "Cybersecurity - Summer 2027 Internships",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-10-09",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "product-development-vehicle-attributes-and-test-engineering-d29797d8",
+					"company": "Rivian",
+					"title": "Product Development, Vehicle Attributes and Test Engineering - Summer 2027 Internships",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$38 – $45",
+					"posted": "2026-10-09",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "summer-intern-2027-49166496",
+					"company": "Father Nature Landscapes",
+					"title": "Summer Intern 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "$15",
+					"posted": "2026-10-09",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "ad-sales-sales-sales-support-internships-summer-2027-ea4d7332",
 					"company": "NBCUniversal",
@@ -12610,7 +12609,7 @@
 				},
 				{
 					"slug": "werkstudent-hse-900cf286",
-					"company": "00058EagleBurgmann Industries LP",
+					"company": "Freudenberg",
 					"title": "Werkstudent HSE",
 					"city": "Neugersdorf, Saxony",
 					"country_code": "DE",
@@ -12632,7 +12631,7 @@
 				},
 				{
 					"slug": "werkstudent-w-m-d-hr-applications-8f05c854",
-					"company": "090Fielmann AG Co. oHG",
+					"company": "Fielmann",
 					"title": "Werkstudent (w/m/d) - HR Applications",
 					"city": "Hamburg, Hamburg",
 					"country_code": "DE",
@@ -12841,7 +12840,7 @@
 				},
 				{
 					"slug": "werkstudent-im-bereich-produkt-projekt-management-von-high-93ef49cb",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Werkstudent im Bereich Produkt & Projekt Management von High-Performance Elektromotoren (m/w/d)",
 					"city": "Erlangen, Bavaria",
 					"country_code": "DE",
@@ -13578,7 +13577,7 @@
 				},
 				{
 					"slug": "intern-strategy-governance-consultant-m-f-d-9c9b4944",
-					"company": "SG6Nexperia Singapore",
+					"company": "Nexperia",
 					"title": "Intern Strategy & Governance Consultant (m/f/d)",
 					"city": "Hamburg, Hamburg",
 					"country_code": "DE",
@@ -13688,7 +13687,7 @@
 				},
 				{
 					"slug": "praktikant-in-corporate-governance-advisory-m-w-d-bafaf738",
-					"company": "US05Mercer Investments LLC",
+					"company": "Marsh McLennan",
 					"title": "Praktikant:in Corporate Governance Advisory (m/w/d)",
 					"city": "Frankfurt am Main, Hesse",
 					"country_code": "DE",
@@ -13974,7 +13973,7 @@
 				},
 				{
 					"slug": "denberg-group-job-weinheim-intern-marketing-f-m-d-r-00100356-01a07f0a",
-					"company": "00058EagleBurgmann Industries LP",
+					"company": "Freudenberg",
 					"title": "Intern Marketing (f/m/d)",
 					"city": "Weinheim, Baden-Wurttemberg",
 					"country_code": "DE",
@@ -14898,7 +14897,7 @@
 				},
 				{
 					"slug": "research-development-intern-dairy-taste-the-future-m-w-d-74244d68",
-					"company": "AT3MDLZ AT Service GmbH",
+					"company": "Mondelez International",
 					"title": "Research & Development Intern (Dairy) - Taste the Future (m/w/d)",
 					"city": "Munich, Bavaria",
 					"country_code": "DE",
@@ -16064,7 +16063,7 @@
 				},
 				{
 					"slug": "project-data-management-intern-taste-the-future-m-w-d-89783288",
-					"company": "AT3MDLZ AT Service GmbH",
+					"company": "Mondelez International",
 					"title": "Project & Data Management Intern - Taste the Future (m/w/d)",
 					"city": "Bremen, Bremen",
 					"country_code": "DE",
@@ -16174,7 +16173,7 @@
 				},
 				{
 					"slug": "eder-germany-schlerpraktikum-metall-elektro-m-w-d-30195974-1-2837f352",
-					"company": "C0Carrier Corporation",
+					"company": "Carrier",
 					"title": "Schülerpraktikum Metall & Elektro (m/w/d)",
 					"city": "Allendorf, Hesse",
 					"country_code": "DE",
@@ -16801,7 +16800,7 @@
 				},
 				{
 					"slug": "internship-praktikant-8524ecb0",
-					"company": "00058EagleBurgmann Industries LP",
+					"company": "Freudenberg",
 					"title": "Internship/Praktikant",
 					"city": null,
 					"country_code": "DE",
@@ -16867,7 +16866,7 @@
 				},
 				{
 					"slug": "working-student-employee-experience-m-w-d-c91fac5b",
-					"company": "US05Mercer Investments LLC",
+					"company": "Marsh McLennan",
 					"title": "Working Student: Employee Experience (m/w/d)",
 					"city": "Munich, Bavaria",
 					"country_code": "DE",
@@ -17021,7 +17020,7 @@
 				},
 				{
 					"slug": "achabiturs-fos-wirtschaft-und-verwaltung-2027-m-w-d-30210009-3c23c722",
-					"company": "C0Carrier Corporation",
+					"company": "Carrier",
 					"title": "Jahrespraktikum im Rahmen des Fachabiturs (FOS) Wirtschaft und Verwaltung 2027 (m/w/d)",
 					"city": "Allendorf, Hesse",
 					"country_code": "DE",
@@ -19100,7 +19099,7 @@
 				},
 				{
 					"slug": "working-student-m-f-d-system-development-data-analysis-1f9cbeab",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Working Student (m/f/d) – System Development & Data Analysis",
 					"city": "Braunschweig, Lower Saxony",
 					"country_code": "DE",
@@ -19771,7 +19770,7 @@
 				},
 				{
 					"slug": "working-student-f1ae7f4b",
-					"company": "00058EagleBurgmann Industries LP",
+					"company": "Freudenberg",
 					"title": "Working Student",
 					"city": "Munich, Bavaria",
 					"country_code": "DE",
@@ -20046,7 +20045,7 @@
 				},
 				{
 					"slug": "many-schlerpraktikum-im-kaufmnnischen-bereich-m-w-d-30217605-4d05d45d",
-					"company": "C0Carrier Corporation",
+					"company": "Carrier",
 					"title": "Schülerpraktikum im kaufmännischen Bereich (m/w/d)",
 					"city": null,
 					"country_code": "DE",
@@ -20717,7 +20716,7 @@
 				},
 				{
 					"slug": "werkstudent-b2c-customer-service-support-m-w-d-a24f1ea6",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Werkstudent – B2C Customer Service Support (m/w/d)",
 					"city": null,
 					"country_code": "DE",
@@ -20728,7 +20727,7 @@
 				},
 				{
 					"slug": "werkstudent-digitalisierung-und-ki-m-w-d-cb44ce2f",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Werkstudent Digitalisierung und KI (m/w/d)",
 					"city": null,
 					"country_code": "DE",
@@ -25543,7 +25542,7 @@
 					"slug": "niq-early-career-program-internship-intern-analyst-cs-2cf781a7",
 					"company": "GfK Bulgaria, Market Research Institute EOOD",
 					"title": "NIQ Early Career Program: Internship – Intern Analyst CS",
-					"city": null,
+					"city": "Milan, Lombardy",
 					"country_code": "IT",
 					"work_mode": "Hybrid",
 					"salary": null,
@@ -25675,7 +25674,7 @@
 					"slug": "people-culture-internship-4e5ea53b",
 					"company": "AccorHotel",
 					"title": "People & Culture Internship",
-					"city": null,
+					"city": "Barcelona, Catalonia",
 					"country_code": "ES",
 					"work_mode": "On-site",
 					"salary": null,
@@ -26093,7 +26092,7 @@
 					"slug": "stagiair-maatschappelijke-betrokkenheid-hbo-wo-meewerkstage-ac1a3a38",
 					"company": "Vattenfall",
 					"title": "Stagiair Maatschappelijke Betrokkenheid HBO/WO – Meewerkstage",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -26399,7 +26398,7 @@
 				},
 				{
 					"slug": "stage-securite-sri-78ed510d",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Sécurité & SRI",
 					"city": "Arras, Hauts-de-France",
 					"country_code": "FR",
@@ -26410,7 +26409,7 @@
 				},
 				{
 					"slug": "stage-assurance-qualite-operationnelle-fill-finish-6598bb94",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Assurance Qualité Opérationnelle Fill&Finish",
 					"city": "Arras, Hauts-de-France",
 					"country_code": "FR",
@@ -26773,7 +26772,7 @@
 				},
 				{
 					"slug": "stage-curriculare-in-medical-affairs-74974290",
-					"company": "007Swords Labs - Ireland",
+					"company": "Bristol Myers Squibb",
 					"title": "Stage CURRICULARE in Medical Affairs",
 					"city": "Rome, Lazio",
 					"country_code": "IT",
@@ -26806,7 +26805,7 @@
 				},
 				{
 					"slug": "offre-de-stage-intelligence-artificielle-appliquee-a-la-5151df15",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Offre de stage - Intelligence Artificielle appliquée à la Conception Mécanique (F/H)",
 					"city": "Amiens, Hauts-de-France",
 					"country_code": "FR",
@@ -26817,7 +26816,7 @@
 				},
 				{
 					"slug": "offre-de-stage-assistant-e-assurance-qualite-r-d-qms-h-f-40ffb79d",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Offre de stage - Assistant(e) Assurance Qualité R&D / QMS (H/F)",
 					"city": "Amiens, Hauts-de-France",
 					"country_code": "FR",
@@ -26828,7 +26827,7 @@
 				},
 				{
 					"slug": "offre-de-stage-ingenieur-e-outils-de-benchmark-et-analyse-d0236b15",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Offre de stage - Ingénieur(e) Outils de Benchmark et Analyse Concurrentielle (H/F)",
 					"city": "Amiens, Hauts-de-France",
 					"country_code": "FR",
@@ -26839,7 +26838,7 @@
 				},
 				{
 					"slug": "offre-de-stage-deploiement-d-outils-d-ia-pour-la-conception-0f5db2dd",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Offre de stage - Déploiement d'outils d'IA pour la Conception 3D",
 					"city": "Amiens, Hauts-de-France",
 					"country_code": "FR",
@@ -26850,7 +26849,7 @@
 				},
 				{
 					"slug": "offre-de-stage-developpement-d-une-base-de-donnees-technique-1dca98a7",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Offre de stage – Développement d'une base de données technique sous Python / AppSheet (H/F)",
 					"city": "Amiens, Hauts-de-France",
 					"country_code": "FR",
@@ -27675,7 +27674,7 @@
 				},
 				{
 					"slug": "stage-mondelez-lu-oreo-milka-qualite-h-f-x-ingenieur-qualite-912d641c",
-					"company": "AT3MDLZ AT Service GmbH",
+					"company": "Mondelez International",
 					"title": "Stage Mondelez (LU, Oreo, Milka...) Qualité (H/F/X) - Ingenieur Qualite - Granville (Manche) - Fevrier/ Mars 2027",
 					"city": "Granville, Normandy",
 					"country_code": "FR",
@@ -28139,7 +28138,7 @@
 					"slug": "support-specialist-internship-sap-authorization-management-fb92f714",
 					"company": "Delta Electronics",
 					"title": "Support Specialist Internship - SAP Authorization Management",
-					"city": null,
+					"city": "Hoofddorp, North Holland",
 					"country_code": "NL",
 					"work_mode": "Hybrid",
 					"salary": null,
@@ -28293,7 +28292,7 @@
 					"slug": "events-marketing-sales-stagiair-d545f78b",
 					"company": "AccorHotel",
 					"title": "Events, Marketing & Sales Stagiair",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€750",
@@ -29336,7 +29335,7 @@
 				},
 				{
 					"slug": "stage-mondelez-lu-oreo-milka-animateur-hse-niveau-ingenieur-27f2fb3c",
-					"company": "AT3MDLZ AT Service GmbH",
+					"company": "Mondelez International",
 					"title": "Stage Mondelez (LU, Oreo, Milka...) Animateur HSE niveau Ingénieur (H/F/X) – 6 mois – La-Haye-Fouassière (Proche de Nantes) – Février 2027",
 					"city": null,
 					"country_code": "FR",
@@ -29358,7 +29357,7 @@
 				},
 				{
 					"slug": "hr-talent-strategy-stage-8da8b8c4",
-					"company": "US05Mercer Investments LLC",
+					"company": "Marsh McLennan",
 					"title": "HR Talent Strategy Stage",
 					"city": "Milan, Lombardy",
 					"country_code": "IT",
@@ -29633,7 +29632,7 @@
 				},
 				{
 					"slug": "stage-support-arret-technique-89d59d75",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Support Arrêt Technique",
 					"city": "Les Ulis, Île-de-France",
 					"country_code": "FR",
@@ -29644,7 +29643,7 @@
 				},
 				{
 					"slug": "stage-support-au-laboratoire-pour-developpement-de-l-4bd4d3e3",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Support au Laboratoire pour Développement de l'Identifcation par Moyen Infra Rouge",
 					"city": "Lille, Hauts-de-France",
 					"country_code": "FR",
@@ -29655,7 +29654,7 @@
 				},
 				{
 					"slug": "stage-support-au-projet-lims-4b5ec636",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Support au projet LIMS",
 					"city": "Les Ulis, Île-de-France",
 					"country_code": "FR",
@@ -29666,7 +29665,7 @@
 				},
 				{
 					"slug": "stage-creation-de-module-de-formation-cb55dd2a",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Création de module de formation",
 					"city": "Les Ulis, Île-de-France",
 					"country_code": "FR",
@@ -29677,7 +29676,7 @@
 				},
 				{
 					"slug": "stage-ingenierie-methode-nettoyage-bionettoyage-7e48ccb9",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Ingénierie Méthode Nettoyage/Bionettoyage",
 					"city": "Arras, Hauts-de-France",
 					"country_code": "FR",
@@ -29886,7 +29885,7 @@
 				},
 				{
 					"slug": "talent-acquisition-intern-d8d56b1f",
-					"company": "MX1DELIMEX DE MEXICO SA DE CV Company",
+					"company": "Kraft Heinz",
 					"title": "Talent Acquisition Intern",
 					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
@@ -30592,7 +30591,7 @@
 					"slug": "student-stage-intellectueel-eigendomsrecht-c8f36730",
 					"company": "De Brauw Blackstone Westbroek",
 					"title": "Student stage - Intellectueel eigendomsrecht",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€1",
@@ -30603,7 +30602,7 @@
 					"slug": "werkstudent-data-privacy-platform-enforcement-89820d93",
 					"company": "De Brauw Blackstone Westbroek",
 					"title": "Werkstudent - Data, Privacy & Platform Enforcement",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€17.50",
@@ -30614,7 +30613,7 @@
 					"slug": "werkstudent-competition-regulation-cae70c0c",
 					"company": "De Brauw Blackstone Westbroek",
 					"title": "Werkstudent - Competition & Regulation",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€17.50",
@@ -30669,7 +30668,7 @@
 					"slug": "hbo-stage-chemisch-analist-metalen-f93280c1",
 					"company": "Eurofins",
 					"title": "Hbo Stage Chemisch Analist Metalen",
-					"city": null,
+					"city": "Amersfoort, Utrecht",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -30911,7 +30910,7 @@
 					"slug": "corporate-fp-a-intern-productivity-tracking-5c245e12",
 					"company": "JACOBS DOUWE EGBERTS",
 					"title": "Corporate FP&A Intern - Productivity Tracking",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "Hybrid",
 					"salary": "€9.90",
@@ -30966,7 +30965,7 @@
 					"slug": "stagiair-e-strategy-6189abef",
 					"company": "KPMG Nederland",
 					"title": "Stagiair(e) Strategy",
-					"city": null,
+					"city": "Amstelveen, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€1,000",
@@ -31458,17 +31457,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "mba-intern-2027-700433c7",
-					"company": "Google",
-					"title": "MBA Intern, 2027",
-					"city": null,
-					"country_code": "IE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-02",
-					"category": "other"
-				},
-				{
 					"slug": "stage-auditeur-interne-h-f-de6435bf",
 					"company": "Legrand",
 					"title": "STAGE - AUDITEUR INTERNE H/F",
@@ -31547,7 +31535,7 @@
 				},
 				{
 					"slug": "stagiair-sustainability-3633a622",
-					"company": "88Stora Enso (Guangxi) Forestry Company Ltd.",
+					"company": "Stora Enso",
 					"title": "Stagiair Sustainability",
 					"city": "De Lier, South Holland",
 					"country_code": "NL",
@@ -31580,7 +31568,7 @@
 				},
 				{
 					"slug": "stage-assurance-qualite-operationnelle-bulk-cec0a441",
-					"company": "LFB0LFB Biomédicaments",
+					"company": "LFB",
 					"title": "Stage - Assurance Qualité Opérationnelle BULK",
 					"city": "Arras, Hauts-de-France",
 					"country_code": "FR",
@@ -31767,7 +31755,7 @@
 				},
 				{
 					"slug": "stagiaire-h-f-x-en-chimie-analytique-digitalisation-et-85d2435f",
-					"company": "010Coca-Cola North America",
+					"company": "The Coca-Cola Company",
 					"title": "Stagiaire H/F/X en Chimie analytique - Digitalisation et productivité-6mois (à partir de février)",
 					"city": null,
 					"country_code": "FR",
@@ -31943,7 +31931,7 @@
 				},
 				{
 					"slug": "staz-w-dziale-administracji-danymi-hr-m-k-n-7b223bec",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Staż w dziale Administracji Danymi HR (M/K/N)",
 					"city": "Skawina, Lesser Poland",
 					"country_code": "PL",
@@ -31965,7 +31953,7 @@
 				},
 				{
 					"slug": "away-from-home-trade-marketing-intern-73da2968",
-					"company": "MX1DELIMEX DE MEXICO SA DE CV Company",
+					"company": "Kraft Heinz",
 					"title": "Away From Home Trade Marketing Intern",
 					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
@@ -31976,7 +31964,7 @@
 				},
 				{
 					"slug": "trade-marketing-intern-4e24d384",
-					"company": "MX1DELIMEX DE MEXICO SA DE CV Company",
+					"company": "Kraft Heinz",
 					"title": "Trade Marketing Intern",
 					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
@@ -31987,7 +31975,7 @@
 				},
 				{
 					"slug": "r-d-technologist-intern-d54de705",
-					"company": "MX1DELIMEX DE MEXICO SA DE CV Company",
+					"company": "Kraft Heinz",
 					"title": "R&D Technologist Intern",
 					"city": "Nijmegen, Gelderland",
 					"country_code": "NL",
@@ -32702,7 +32690,7 @@
 				},
 				{
 					"slug": "beca-placement-e47d2742",
-					"company": "US05Mercer Investments LLC",
+					"company": "Marsh McLennan",
 					"title": "Beca Placement",
 					"city": "Madrid, Madrid",
 					"country_code": "ES",
@@ -33001,7 +32989,7 @@
 					"slug": "commercial-and-account-management-intern-remote-a9da9be9",
 					"company": "IN-VR",
 					"title": "Commercial and Account Management Intern (Remote)",
-					"city": null,
+					"city": "Barcelona, Catalonia",
 					"country_code": "ES",
 					"work_mode": "Remote",
 					"salary": null,
@@ -33155,7 +33143,7 @@
 					"slug": "internship-cybersecurity-a4ee7f1c",
 					"company": "Applus IDIADA",
 					"title": "Internship - Cybersecurity",
-					"city": null,
+					"city": "Tarragona, Catalonia",
 					"country_code": "ES",
 					"work_mode": "Hybrid",
 					"salary": null,
@@ -33232,7 +33220,7 @@
 					"slug": "legal-trainee-juriste-stagiaire-english-french-fixed-term-7baf33de",
 					"company": "Google",
 					"title": "Legal trainee (Juriste Stagiaire)(English, French) (Fixed-Term Contract)",
-					"city": null,
+					"city": "Paris, Île-de-France",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": "€30,500",
@@ -33364,7 +33352,7 @@
 					"slug": "stagiair-digitalisering-power-platform-d4cedb3b",
 					"company": "Kenz-Figee",
 					"title": "Stagiair Digitalisering & Power Platform",
-					"city": null,
+					"city": "Zaandam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -33749,7 +33737,7 @@
 					"slug": "esg-management-intern-2ff74644",
 					"company": "Accor",
 					"title": "ESG Management Intern",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€750",
@@ -33782,7 +33770,7 @@
 					"slug": "marketing-graphic-design-intern-on-site-39489c31",
 					"company": "Delta Electronics",
 					"title": "Marketing & Graphic Design Intern (on-site)",
-					"city": null,
+					"city": "Hoofddorp, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -33793,7 +33781,7 @@
 					"slug": "web-and-digital-platform-intern-fa33c515",
 					"company": "Delta Electronics",
 					"title": "Web and Digital Platform Intern",
-					"city": null,
+					"city": "Hoofddorp, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -33815,7 +33803,7 @@
 					"slug": "afstudeerstage-ux-research-design-d3c1acef",
 					"company": "KPN",
 					"title": "Afstudeerstage UX Research & Design",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "Hybrid",
 					"salary": "€600",
@@ -34506,7 +34494,7 @@
 				},
 				{
 					"slug": "stage-ingenieur-qualite-ia-solutions-agentiques-et-096d9081",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Stage Ingénieur Qualité & IA – Solutions Agentiques et Automatisation (F/H)",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -34517,7 +34505,7 @@
 				},
 				{
 					"slug": "stage-ingenieur-developpement-logiciel-ia-sim-to-real-47c22da0",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Stage Ingénieur Développement Logiciel IA – Sim-to-Real & Innovation ADAS (F/H)",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -34528,7 +34516,7 @@
 				},
 				{
 					"slug": "stage-ingenieur-ia-imitation-learning-conduite-autonome-f-h-f5db8fd8",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Stage Ingénieur IA – Imitation Learning & Conduite Autonome (F/H)",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -34539,7 +34527,7 @@
 				},
 				{
 					"slug": "stage-ai-engineer-agents-ia-llm-h-f-eea6fb18",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Stage AI Engineer - Agents IA & LLM (H/F)",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -34550,7 +34538,7 @@
 				},
 				{
 					"slug": "stage-ingenieur-voiture-autonome-exploration-autoware-3fea9acf",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Stage : Ingénieur Voiture Autonome – Exploration Autoware & Simulation CARLA (F/H)",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -36092,7 +36080,7 @@
 					"slug": "food-beverage-intern-m-f-nb-857b7260",
 					"company": "AccorHotel",
 					"title": "Food & Beverage Intern (M/F/NB)",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -36103,7 +36091,7 @@
 					"slug": "front-office-intern-m-f-nb-5ffe2215",
 					"company": "AccorHotel",
 					"title": "Front Office Intern (M/F/NB)",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -36147,7 +36135,7 @@
 					"slug": "mbo-stage-fysisch-laboratorium-c297a3a4",
 					"company": "Eurofins",
 					"title": "MBO Stage Fysisch Laboratorium",
-					"city": null,
+					"city": "Amersfoort, Utrecht",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€6.95",
@@ -36224,7 +36212,7 @@
 					"slug": "general-management-intern-bfc0568b",
 					"company": "AccorHotel",
 					"title": "General Management Intern",
-					"city": null,
+					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€750",
@@ -36378,7 +36366,7 @@
 					"slug": "stageplek-sales-marketing-en-reservations-1d0e3cab",
 					"company": "AccorHotel",
 					"title": "Stageplek Sales, Marketing en Reservations",
-					"city": null,
+					"city": "Badhoevedorp, North Holland",
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
@@ -36417,9 +36405,32 @@
 					"salary": null,
 					"posted": "2026-11-30",
 					"category": "other"
+				},
+				{
+					"slug": "stageplaats-hbo-wo-finance-control-d3ff2128",
+					"company": "Antea Group",
+					"title": "Stageplaats HBO / WO Finance & Control",
+					"city": "Heerenveen, Friesland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "mba-intern-2027-700433c7",
+					"company": "Google",
+					"title": "MBA Intern, 2027",
+					"city": null,
+					"country_code": "IE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "stagiaire-commis-room-service-h-f-d1d707a0",
 					"company": "Barrière",
