@@ -4,12 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-213 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+212 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Keyrock** | 🆕 DeFi Quant Research Intern (Digital Assets Market Making) - Brussels | 🇬🇧 United Kingdom | — | On-site | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/defi-quant-research-intern-digital-assets-market-making-keyrock-574f9fe0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cummins** | Placement Student- Finance, Costing and Inventory | 🇬🇧 Daventry, England | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-student-finance-costing-and-inventory-8713421e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SAS** | Insurance Industry Consultant Intern\| CareerStart Internship Program 2027 | 🇬🇧 London, England | — | — | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/insurance-industry-consultant-intern-careerstart-internship-d1b6aaff?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Polyflow, LLC** | Intern – Finance – 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-finance-2027-37c02f66?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -102,7 +103,6 @@
 | **StepStone Group** | 2027 Private Equity Infrastructure &amp; Real Assets Intern | 🇬🇧 United Kingdom | — | On-site | Oct 12 | 🔒 |
 | **Lendable** | Credit Analyst Intern (Jan 2027) | 🇬🇧 United Kingdom | — | Hybrid | Oct 9 | 🔒 |
 | **GSA Capital** | General Trading &amp; Technology Insight Programme - 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/general-trading-technology-insight-programme-2027-0c8a42e1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **NCR Atleos** | Finance Analyst Internship | 🇬🇧 United Kingdom | — | — | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-analyst-internship-57ef9784?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Diversified Energy** | 2027 Summer Intern- Accounting | 🇬🇧 United Kingdom | — | On-site | Oct 2 | 🔒 |
 
 ## 🇩🇪 Germany
@@ -171,8 +171,9 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **SACYR** | 🆕 Beca Administración y Finanzas - SSCC Ferroviarias | 🇪🇸 Madrid, Madrid | — | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/beca-administracion-y-finanzas-sscc-ferroviarias-sacyr-bbb6d71d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **USA-PVH RETAIL<br>STORES LLC** | 🆕 Business Controller Intern - Calvin Klein &amp; Tommy Hilfiger | 🇮🇹 Milan, Lombardy | — | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-controller-intern-calvin-klein-tommy-hilfiger-f5ec1885?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Keyrock** | 🆕 DeFi Quant Research Intern (Digital Assets Market Making) - Brussels | 🇧🇪 Belgium | — | On-site | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/defi-quant-research-intern-digital-assets-market-making-keyrock-574f9fe0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **SACYR** | Beca Administración y Finanzas - SSCC Ferroviarias | 🇪🇸 Madrid, Madrid | — | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/beca-administracion-y-finanzas-sscc-ferroviarias-sacyr-bbb6d71d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **USA-PVH RETAIL<br>STORES LLC** | Business Controller Intern - Calvin Klein &amp; Tommy Hilfiger | 🇮🇹 Milan, Lombardy | — | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-controller-intern-calvin-klein-tommy-hilfiger-f5ec1885?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **WTW** | Intern Insurance Due Diligence and M&amp;A | 🇮🇹 Milan, Lombardy | €11k | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-insurance-due-diligence-and-m-a-bb318b85?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Citco** | Fund Accounting (Hedge) 1-year Internship | 🇮🇪 Ireland | — | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fund-accounting-hedge-1-year-internship-0cb80db3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Honeywell** | Future Finance Leaders (m/f/d) - Intern | 🇷🇴 Bucharest, Bucharest | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/future-finance-leaders-m-f-d-intern-66c6dda1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -278,8 +279,6 @@
 | **Gevernova** | Finance Management Program internship | 🇭🇺 Budapest, Budapest | — | On-site | Dec 1 | 🔒 |
 | **Rydge** | Stagiaire Collaborateur Comptable H/F | 🇫🇷 Châlons-en-Champagne, Grand Est | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-collaborateur-comptable-h-f-e889dcec?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Belmond** | Finance Intern \| Season 2027 \| Villa Sant'Andrea, a Belmond Hotel | 🇮🇹 Taormina, Sicily | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-intern-season-2027-villa-sant-andrea-a-belmond-hotel-ddc62588?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **MAZARS** | International Management Controller Intern (M/F) | 🇫🇷 Levallois-Perret, Île-de-France | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/international-management-controller-intern-m-f-8ac3dc35?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Antea Group** | Stageplaats HBO / WO Finance &amp; Control | 🇳🇱 Heerenveen, Friesland | — | Hybrid | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stageplaats-hbo-wo-finance-control-d3ff2128?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TP ICAP Americas<br>Holdings Inc.** | Midcap Equity Sales Internship, 6 months, Paris. January 2027 start | 🇫🇷 Paris, Île-de-France | — | On-site | Nov 25 | 🔒 |
 | **FR10277-PHARMAD<br>PHARMA DOM** | Stage - Technicien d'essais Banc Turbines H/F | 🇫🇷 Sassenage, Auvergne-Rhône-Alpes | — | On-site | Nov 25 | 🔒 |
 | **Blackstone** | 2027 Blackstone Valuation Associate Off Cycle Internship (Luxembourg) | 🇱🇺 Luxembourg | — | On-site | Nov 25 | 🔒 |

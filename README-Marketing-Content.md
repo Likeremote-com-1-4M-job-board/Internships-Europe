@@ -65,7 +65,6 @@
 | **Carlisle Companies** | Marketing Intern - AI Content Strategy/Operations | 🇬🇧 Remote | — | Remote | Oct 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-intern-ai-content-strategy-operations-57755cde?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Communication and Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
 | **Bosch Group** | Marketing Communications Intern | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
-| **NCR Atleos** | Marketing Specialist Internship | 🇬🇧 United Kingdom | — | — | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-specialist-internship-afc06086?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **General<br>Infomatics, Inc.** | TRMCi Paid Intern Program (Full-Time, Temporary) Summer 2027 | 🇬🇧 United Kingdom | 20/hr | On-site | Oct 7 | 🔒 |
 | **HP** | Placement Year - CPS &amp; Gaming Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 6 | 🔒 |
 
@@ -181,6 +180,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **GlaxoSmithKline<br>Services Unlimited** | 🆕 Becario Relaciones Institucionales, Acceso y Comunicación ViiV | 🇪🇸 Madrid, Madrid | — | On-site | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/becario-relaciones-institucionales-acceso-y-comunicacion-glaxosmithkline-services-c02289b9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Salomon** | INTERNSHIP - Junior Nordic Marketing Coordinator M/F/X | 🇫🇷 Annecy, Auvergne-Rhône-Alpes | €700–950 | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-junior-nordic-marketing-coordinator-m-f-x-cde69c20?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Salomon** | STAGE - Wintersports Content Marketing M/F/X | 🇫🇷 Annecy, Auvergne-Rhône-Alpes | €700–950 | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-wintersports-content-marketing-m-f-x-9f60a9b4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Estée Lauder<br>Companies** | Italy Internship Trade Marketing Assistant Clinique | 🇮🇹 Milan, Lombardy | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/italy-internship-trade-marketing-assistant-clinique-0ef51a4e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

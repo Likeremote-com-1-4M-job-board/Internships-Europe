@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-300 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+298 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -143,8 +143,6 @@
 | **Rivian** | Software Engineering - Summer 2027 Internships | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
 | **Rivian** | Cybersecurity - Summer 2027 Internships | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
 | **Cambridge<br>Consultants** | Software Engineering Internship - Healthcare (2027 start) | 🇬🇧 United Kingdom | — | On-site | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-internship-healthcare-2027-start-3e3cd3d6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **NCR Atleos** | Software Engineering Internship | 🇬🇧 United Kingdom | — | — | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-internship-5eef5c15?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **NCR Atleos** | Software Support Internship | 🇬🇧 United Kingdom | — | — | Oct 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-support-internship-a3997cc4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Anduril Industries** | 2027 Software Engineer Intern | 🇬🇧 United Kingdom | — | On-site | Oct 7 | 🔒 |
 | **SEL Engineering<br>Services, Inc.** | Application Engineering Intern | 🇬🇧 United Kingdom | — | On-site | Sep 30 | 🔒 |
 | **Pinnacle<br>Engineering Group** | Civil Engineer Intern | 🇬🇧 United Kingdom | — | On-site | Sep 28 | 🔒 |
@@ -157,7 +155,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Bertelsmann-Jobs** | 🆕 Werkstudent Data Analytics &amp; AI (m/w/x) | 🇩🇪 Marienfeld, North Rhine-Westphalia | — | Hybrid | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-data-analytics-ai-m-w-x-bertelsmann-jobs-3bee00cb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Bertelsmann-Jobs** | Werkstudent Data Analytics &amp; AI (m/w/x) | 🇩🇪 Marienfeld, North Rhine-Westphalia | — | Hybrid | Dec 5 | 🔒 |
 | **Trusteq Gmbh** | Cybersecurity &amp; AI Intern / Working Student (m/w/d) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cybersecurity-ai-intern-working-student-m-w-d-2e6f1f70?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Trusteq Gmbh** | Cloud &amp; Software Engineering Working Student (m/w/d) | 🇩🇪 Köln, North Rhine-Westphalia | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cloud-software-engineering-working-student-m-w-d-d53ccddb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Trusteq Gmbh** | AI Strategy Intern (m/w/d) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-strategy-intern-m-w-d-8b9ff968?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -269,6 +267,8 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Matt Sleeps** | 🆕 AI &amp; Automation Stagiair - februari - juni '27 | 🇳🇱 Amsterdam, North Holland | — | On-site | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-automation-stagiair-februari-juni-27-matt-sleeps-2c35bc03?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Thales** | 🆕 STAGE - Ingénieur Conception et Intégration d'Agents IA pour Moteur IA - F/H | 🇫🇷 Châtellerault, New Aquitaine | — | On-site | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-ingenieur-conception-et-integration-d-agents-ia-pour-thales-dbf11e15?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Apple** | Internship - Machine Learning Research (recurrent models \| generative models \| interpretability) | 🇪🇸 Barcelona, Catalonia | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-machine-learning-research-recurrent-models-55cba1cf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Wiremind** | Gen AI Engineer (H/F) - Stage - Paris | 🇫🇷 Paris, Île-de-France | — | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/gen-ai-engineer-h-f-stage-paris-af77adca?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Stagiaire Développeur Full Stack F/H | 🇫🇷 Vénissieux, Auvergne-Rhône-Alpes | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-developpeur-full-stack-f-h-2913578e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -408,7 +408,6 @@
 | **Artelia** | STAGE de fin d'études - Thermo-Mechanical Modelling with Finite Element Software for Umbilicals and Power Cable | 🇫🇷 Nantes, Pays de la Loire | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-de-fin-d-etudes-thermo-mechanical-modelling-with-e0cad16c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Apple** | Software Engineering Intern, Creativity Apps - Copenhagen, Denmark | 🇩🇰 Copenhagen, Capital | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-creativity-apps-copenhagen-511115a4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Averna** | STAGE Développeur Logiciel Python Qt (H/F) | 🇫🇷 Toulouse, Occitanie | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-developpeur-logiciel-python-qt-h-f-99ac44a3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Wavestone** | Cybersecurity - Consultant Internship from 3 to 6 months | 🇧🇪 Brussels, Brussels Capital | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cybersecurity-consultant-internship-from-3-to-6-months-4128fc55?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Egis Group** | Internship / AI &amp; Automation Engineer – Innovation | 🇫🇷 Guyancourt, Île-de-France | — | On-site | Nov 27 | 🔒 |
 | **Artelia** | STAGE de fin d'études - Thermo-Mechanical Modelling with Finite Element Software for Umbilicals and Power Cable | 🇫🇷 La Ciotat, Provence-Alpes-Côte d'Azur | — | On-site | Nov 27 | 🔒 |
 | **ING Financial<br>Services LLC** | Intern IT Risk &amp; Application Security Analyst | 🇧🇪 Belgium | — | — | Nov 27 | 🔒 |

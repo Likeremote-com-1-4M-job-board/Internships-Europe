@@ -1,30 +1,41 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-06T20:40:15.402Z",
-		"hash": "f71faedde8a00967706babeb65980b6709db00af19d3851971403874176e68ff",
-		"open_total": 11220,
+		"generated_at": "2026-12-07T08:28:55.518Z",
+		"hash": "47cdf8e815e704a9a754b746a091670d91b0a6a84d6254a85f7aef61f24b3753",
+		"open_total": 11114,
 		"regions": {
 			"uk": {
-				"feed_count": 596,
-				"listed": 596,
+				"feed_count": 590,
+				"listed": 590,
 				"closed": 366
 			},
 			"de": {
-				"feed_count": 2732,
+				"feed_count": 2706,
 				"listed": 1000,
-				"closed": 286
+				"closed": 290
 			},
 			"eu": {
-				"feed_count": 7892,
+				"feed_count": 7818,
 				"listed": 1000,
-				"closed": 220
+				"closed": 221
 			}
 		}
 	},
 	"regions": {
 		"uk": {
 			"open": [
+				{
+					"slug": "defi-quant-research-intern-digital-assets-market-making-keyrock-574f9fe0",
+					"company": "Keyrock",
+					"title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "finance"
+				},
 				{
 					"slug": "information-technology-12-month-placement-scheme-6681b330",
 					"company": "Cat",
@@ -6503,83 +6514,6 @@
 					"salary": null,
 					"posted": "2026-10-08",
 					"category": "finance"
-				},
-				{
-					"slug": "marketing-specialist-internship-afc06086",
-					"company": "NCR Atleos",
-					"title": "Marketing Specialist Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "marketing"
-				},
-				{
-					"slug": "software-engineering-internship-5eef5c15",
-					"company": "NCR Atleos",
-					"title": "Software Engineering Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "finance-analyst-internship-57ef9784",
-					"company": "NCR Atleos",
-					"title": "Finance Analyst Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "finance"
-				},
-				{
-					"slug": "software-support-internship-a3997cc4",
-					"company": "NCR Atleos",
-					"title": "Software Support Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "product-management-internship-169e4dd0",
-					"company": "NCR Atleos",
-					"title": "Product Management Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "other"
-				},
-				{
-					"slug": "associate-professional-services-consultant-intern-2027-5fcded00",
-					"company": "Amazon",
-					"title": "Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-08",
-					"category": "other"
-				},
-				{
-					"slug": "2027-technology-internship-london-cf200844",
-					"company": "Verition Group",
-					"title": "2027 Technology Internship (London)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-07",
-					"category": "other"
 				}
 			],
 			"closed": [
@@ -10980,15 +10914,15 @@
 		"de": {
 			"open": [
 				{
-					"slug": "werkstudent-data-analytics-ai-m-w-x-bertelsmann-jobs-3bee00cb",
-					"company": "Bertelsmann-Jobs",
-					"title": "Werkstudent Data Analytics & AI (m/w/x)",
-					"city": "Marienfeld, North Rhine-Westphalia",
+					"slug": "working-student-gtm-clera-110e50f3",
+					"company": "Clera",
+					"title": "Working Student GTM",
+					"city": "Berlin, Berlin",
 					"country_code": "DE",
-					"work_mode": "Hybrid",
+					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-05",
-					"category": "software-engineering"
+					"posted": "2026-12-06",
+					"category": "other"
 				},
 				{
 					"slug": "italian-sales-intern-clera-c81d403e",
@@ -16128,17 +16062,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "founders-associate-intern-2759471d",
-					"company": "Clera",
-					"title": "Founders Associate Intern",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€28,800",
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
 					"slug": "working-student-f-m-d-c1da584a",
 					"company": "Rolls-Royce",
 					"title": "Working Student (f/m/d)",
@@ -20165,17 +20088,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "praktikant-in-m-w-d-energy-consulting-e96c8db4",
-					"company": "AFRY",
-					"title": "Praktikant:in (m/w/d) Energy Consulting",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-20",
-					"category": "other"
-				},
-				{
 					"slug": "werkstudent-m-w-d-audience-relations-dee85415",
 					"company": "Bertelsmann-Jobs",
 					"title": "Werkstudent (m/w/d) Audience Relations",
@@ -21276,17 +21188,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "verkaufer-m-w-d-werkstudent-ef361916",
-					"company": "Ace & Tate",
-					"title": "Verkäufer (m/w/d) - Werkstudent",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-19",
-					"category": "other"
-				},
-				{
 					"slug": "praktikum-testautomatisierung-von-funktionen-eines-ethernets-98098b3b",
 					"company": "Aumovio",
 					"title": "Praktikum – Testautomatisierung von Funktionen eines Ethernets basierten Fahrerassistenzsystems (ADAS)",
@@ -21978,9 +21879,90 @@
 					"salary": null,
 					"posted": "2026-11-18",
 					"category": "other"
+				},
+				{
+					"slug": "pflichtpraktikum-im-einkauf-w-m-div-667c3a79",
+					"company": "Bosch Group",
+					"title": "Pflichtpraktikum im Einkauf (w/m/div.)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-18",
+					"category": "other"
+				},
+				{
+					"slug": "pflichtpraktikum-im-strategischen-einkauf-w-m-div-3b9c4f2d",
+					"company": "Bosch Group",
+					"title": "Pflichtpraktikum im strategischen Einkauf (w/m/div.)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-18",
+					"category": "other"
+				},
+				{
+					"slug": "mandatory-internship-in-strategic-purchasing-67c860b9",
+					"company": "Bosch Group",
+					"title": "Mandatory Internship in Strategic Purchasing",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-18",
+					"category": "operations"
 				}
 			],
 			"closed": [
+				{
+					"slug": "werkstudent-data-analytics-ai-m-w-x-bertelsmann-jobs-3bee00cb",
+					"company": "Bertelsmann-Jobs",
+					"title": "Werkstudent Data Analytics & AI (m/w/x)",
+					"city": "Marienfeld, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-05",
+					"category": "software-engineering",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "founders-associate-intern-2759471d",
+					"company": "Clera",
+					"title": "Founders Associate Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€28,800",
+					"posted": "2026-11-30",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "praktikant-in-m-w-d-energy-consulting-e96c8db4",
+					"company": "AFRY",
+					"title": "Praktikant:in (m/w/d) Energy Consulting",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-20",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "verkaufer-m-w-d-werkstudent-ef361916",
+					"company": "Ace & Tate",
+					"title": "Verkäufer (m/w/d) - Werkstudent",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-19",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
 				{
 					"slug": "working-student-portfolio-management-support-for-data-b0ec73b5",
 					"company": "Infineon",
@@ -25418,6 +25400,105 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "stage-extracurriculare-30h-settimanali-retribuito-bologna-kiabi-5cdec9a6",
+					"company": "Kiabi",
+					"title": "STAGE EXTRACURRICULARE 30H SETTIMANALI RETRIBUITO - BOLOGNA",
+					"city": "Bologna, Emilia-Romagna",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "practicas-cost-management-turner-townsend-fef8b1a9",
+					"company": "Turner & Townsend",
+					"title": "Practicas - Cost Management",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "ai-automation-stagiair-februari-juni-27-matt-sleeps-2c35bc03",
+					"company": "Matt Sleeps",
+					"title": "AI & Automation Stagiair - februari - juni '27",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "stage-extracurriculare-kiabi-sesto-san-giovanni-fcf28c9f",
+					"company": "Kiabi",
+					"title": "STAGE EXTRACURRICULARE KIABI SESTO SAN GIOVANNI",
+					"city": "Sesto San Giovanni, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": "€700",
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "stagiaire-en-evaluation-immobiliere-janvier-2027-h-f-mazars-187cbf73",
+					"company": "MAZARS",
+					"title": "Stagiaire en Evaluation Immobilière - Janvier 2027 H/F",
+					"city": "Levallois-Perret, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "stage-assistant-chef-de-produit-demak-up-h-f-essity-38fe3137",
+					"company": "Essity",
+					"title": "Stage Assistant Chef de Produit Demak’Up® (H/F)",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "becario-relaciones-institucionales-acceso-y-comunicacion-glaxosmithkline-services-c02289b9",
+					"company": "GlaxoSmithKline Services Unlimited",
+					"title": "Becario Relaciones Institucionales, Acceso y Comunicación ViiV",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "marketing"
+				},
+				{
+					"slug": "stage-ingenieur-conception-et-integration-d-agents-ia-pour-thales-dbf11e15",
+					"company": "Thales",
+					"title": "STAGE - Ingénieur Conception et Intégration d'Agents IA pour Moteur IA - F/H",
+					"city": "Châtellerault, New Aquitaine",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "defi-quant-research-intern-digital-assets-market-making-keyrock-574f9fe0",
+					"company": "Keyrock",
+					"title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+					"city": null,
+					"country_code": "BE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "finance"
+				},
+				{
 					"slug": "beca-administracion-y-finanzas-sscc-ferroviarias-sacyr-bbb6d71d",
 					"company": "SACYR",
 					"title": "Beca Administración y Finanzas - SSCC Ferroviarias",
@@ -27473,17 +27554,6 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "operations-management-leadership-program-internship-03b54951",
-					"company": "GE Healthcare",
-					"title": "Operations Management Leadership Program - Internship",
-					"city": null,
-					"country_code": "IT",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "operations"
 				},
 				{
 					"slug": "consultant-designer-en-strategie-et-en-relation-client-stage-5619c811",
@@ -36328,97 +36398,21 @@
 					"salary": null,
 					"posted": "2026-11-30",
 					"category": "operations"
-				},
-				{
-					"slug": "cybersecurity-consultant-internship-from-3-to-6-months-4128fc55",
-					"company": "Wavestone",
-					"title": "Cybersecurity - Consultant Internship from 3 to 6 months",
-					"city": "Brussels, Brussels Capital",
-					"country_code": "BE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "shoptab-project-intern-chinese-speaker-tiktok-shop-madrid-c7078137",
-					"company": "TikTok",
-					"title": "ShopTab Project Intern (Chinese Speaker) (TikTok Shop - Madrid) - 2027 Start",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
-					"slug": "international-management-controller-intern-m-f-8ac3dc35",
-					"company": "MAZARS",
-					"title": "International Management Controller Intern (M/F)",
-					"city": "Levallois-Perret, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "finance"
-				},
-				{
-					"slug": "stageplek-sales-marketing-en-reservations-1d0e3cab",
-					"company": "AccorHotel",
-					"title": "Stageplek Sales, Marketing en Reservations",
-					"city": "Badhoevedorp, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
-					"slug": "hr-generalist-intern-30b7ea0c",
-					"company": "ALUMIL",
-					"title": "HR Generalist Intern",
-					"city": "Kilkís, Central Macedonia",
-					"country_code": "GR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
-					"slug": "stage-maatschappelijke-begeleiding-locatie-wijchen-hbo-8b00992d",
-					"company": "Vluchtelingenwerk Stage",
-					"title": "Stage maatschappelijke begeleiding locatie Wijchen (HBO)",
-					"city": "Wijchen, Gelderland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": "€450 / month",
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
-					"slug": "stage-assistant-e-chef-de-projet-qualite-hotel-h-f-a79e4c16",
-					"company": "Barrière",
-					"title": "Stage - Assistant(e) Chef de Projet Qualité Hôtel (H/F)",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
-					"slug": "stageplaats-hbo-wo-finance-control-d3ff2128",
-					"company": "Antea Group",
-					"title": "Stageplaats HBO / WO Finance & Control",
-					"city": "Heerenveen, Friesland",
-					"country_code": "NL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "operations-management-leadership-program-internship-03b54951",
+					"company": "GE Healthcare",
+					"title": "Operations Management Leadership Program - Internship",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "operations",
+					"closed_at": "2026-12-07"
+				},
 				{
 					"slug": "mba-intern-2027-700433c7",
 					"company": "Google",
