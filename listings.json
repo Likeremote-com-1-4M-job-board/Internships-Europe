@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-08T02:14:38.146Z",
-		"hash": "37a4972f4de3fb54681bdc95499b8b204c714f83028be2f26c0c20b675148f85",
-		"open_total": 10949,
+		"generated_at": "2026-12-08T18:42:32.990Z",
+		"hash": "9be1edaf3ef38d0a86b689bb13e494912b8dc56f2457793e60318057aef43843",
+		"open_total": 10886,
 		"regions": {
 			"uk": {
-				"feed_count": 583,
-				"listed": 583,
+				"feed_count": 581,
+				"listed": 581,
 				"closed": 395
 			},
 			"de": {
-				"feed_count": 2691,
+				"feed_count": 2684,
 				"listed": 1000,
 				"closed": 329
 			},
 			"eu": {
-				"feed_count": 7675,
+				"feed_count": 7621,
 				"listed": 1000,
 				"closed": 249
 			}
@@ -6414,28 +6414,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-12",
-					"category": "other"
-				},
-				{
-					"slug": "women-in-technology-spring-week-2027-08311edb",
-					"company": "Maven",
-					"title": "Women in Technology Spring Week 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
-					"category": "other"
-				},
-				{
-					"slug": "kepak-technical-12-month-industrial-placement-programme-2027-d767ff91",
-					"company": "Kepak Group",
-					"title": "Kepak Technical 12 Month Industrial Placement Programme 2027 - UK",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-09",
 					"category": "other"
 				}
 			],

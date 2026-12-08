@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,616 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,614 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -555,8 +555,6 @@
 | **Cummins** | Placement Student - Development Engineer | 🇬🇧 United Kingdom | — | On-site | Oct 12 | 🔒 |
 | **Citibank, N.A.<br>United Kingdom** | Internal Audit - Full-Time Analyst, London, 2027(applicable for 2026 Citi Summer Interns Only) | 🇬🇧 United Kingdom | — | Hybrid | Oct 12 | 🔒 |
 | **Advanced Space** | 2027 Technical Growth and Capture Intern/Co-op | 🇬🇧 Remote | $21–27 | Remote | Oct 10 | 🔒 |
-| **Maven** | Women in Technology Spring Week 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/women-in-technology-spring-week-2027-08311edb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Kepak Group** | Kepak Technical 12 Month Industrial Placement Programme 2027 - UK | 🇬🇧 United Kingdom | — | On-site | Oct 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/kepak-technical-12-month-industrial-placement-programme-2027-d767ff91?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Rivian** | Product Development, Vehicle Attributes and Test Engineering - Summer 2027 Internships | 🇬🇧 United Kingdom | $38–45 | On-site | Oct 9 | 🔒 |
 | **Father Nature<br>Landscapes** | Summer Intern 2027 | 🇬🇧 United Kingdom | $15 | On-site | Oct 9 | 🔒 |
 | **Veolia<br>Environnement SA** | Field Engineering Intern | 🇬🇧 United Kingdom | $21.32–24.21 | On-site | Oct 9 | 🔒 |
@@ -578,7 +576,7 @@
 
 ## 🇩🇪 Germany
 
-Showing the newest 498 of 888; the full list is in [listings.json](listings.json).
+Showing the newest 499 of 888; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,10 +1078,11 @@ Showing the newest 498 of 888; the full list is in [listings.json](listings.json
 | **Bosch Group** | Master Thesis Adaptive Multi-Modal Sensor Fusion with 5G/6G ISAC | 🇩🇪 Erlangen, Bavaria | — | On-site | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/master-thesis-adaptive-multi-modal-sensor-fusion-with-5g-6g-171c94a4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Drees &amp; Sommer SE** | Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte | 🇩🇪 Hannover, Lower Saxony | — | On-site | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-w-m-d-projektmanagement-infrastrukturprojekte-c6f55fb8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Honeywell** | Werkstudent/in (m/w/d) im Entwicklungsbereich für Chemische Sensorik | 🇩🇪 Wismar, Mecklenburg-Vorpommern | — | On-site | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-m-w-d-im-entwicklungsbereich-fur-chemische-2e53ca4a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **osapiens** | Working Student - Strategy &amp; Operations, President’s Office (m/f/x) | 🇩🇪 Munich, Bavaria | €17–22/mo | Hybrid | Nov 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-strategy-operations-president-s-office-m-f-x-b62664d2?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 482 of 811; the full list is in [listings.json](listings.json).
+Showing the newest 483 of 811; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,5 +1568,6 @@ Showing the newest 482 of 811; the full list is in [listings.json](listings.json
 | **ABGi** | Stage : Consultant Scientifique en Innovation - Spé IT H/F | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-consultant-scientifique-en-innovation-spe-it-h-f-015797d4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Berenschot Groep<br>B.V.** | Stage consultancy in het publieke domein | 🇳🇱 Utrecht, Utrecht | — | Hybrid | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-consultancy-in-het-publieke-domein-f4b350ec?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Wavestone** | EU Account – Business Development Intern (End study internship - 6 months) | 🇱🇺 Leudelange, Esch-sur-Alzette | — | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/eu-account-business-development-intern-end-study-internship-47a416fb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Eurofins** | Hbo Stage Chemisch Analist Metalen | 🇳🇱 Amersfoort, Utrecht | — | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/hbo-stage-chemisch-analist-metalen-f93280c1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).
