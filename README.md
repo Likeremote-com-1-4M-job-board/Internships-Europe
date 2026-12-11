@@ -33,7 +33,9 @@ Press **Apply** to open the job on likeremote.com. In the US? See [Internships-U
 
 ## 🇬🇧 United Kingdom
 
-Showing the newest 580 of 1,018; the full list is in [listings.json](listings.json).
+**Internships in the UK:** paid internships, student jobs and graduate internships in London, Manchester, Birmingham, Bristol, Leeds, Edinburgh, Glasgow, Cambridge and Oxford, plus remote internships across the United Kingdom.
+
+Showing the newest 576 of 1,018; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -613,14 +615,14 @@ Showing the newest 580 of 1,018; the full list is in [listings.json](listings.js
 | **Google** | Mechanical Engineer Intern, PhD, Summer 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
 | **BAE Systems** | Technical Intern - Industrial Engineer - Systems Focus | 🇬🇧 United Kingdom | 50k–69k | On-site | Nov 5 | 🔒 |
 | **Som** | Summer Intern - City Design | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
-| **TikTok** | Fashion Live &amp; Ads SME Project Intern (TikTok - Fashion UK) - 2026 Start | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
-| **Bosch Group** | Undergraduate Placement Year 2027 – Government Industry &amp; Standards Intern | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
-| **Iwoca.co.uk** | M&amp;A Intern | 🇬🇧 United Kingdom | — | Hybrid | Nov 5 | 🔒 |
-| **Jj** | External Research Student Placement 2027 | 🇬🇧 United Kingdom | — | Hybrid | Nov 5 | 🔒 |
 
 ## 🇩🇪 Germany
 
-Showing the newest 445 of 1,431; the full list is in [listings.json](listings.json).
+**Praktikum in Deutschland:** Praktikumsstellen, Pflichtpraktikum und freiwilliges Praktikum, Praktikant (m/w/d), Praxissemester, Werkstudent und Werkstudentenjobs, Abschlussarbeit, Bachelorarbeit und Masterarbeit in Berlin, München, Hamburg, Frankfurt am Main, Köln, Stuttgart, Düsseldorf und remote. Die neuesten Stellen zuerst, alle 6 Stunden aktualisiert.
+
+**Internships in Germany:** internships and working student jobs (Werkstudent) in Berlin, Munich, Hamburg, Frankfurt, Cologne and Stuttgart.
+
+Showing the newest 444 of 1,431; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,11 +1070,19 @@ Showing the newest 445 of 1,431; the full list is in [listings.json](listings.js
 | **Goldbeck** | Praktikum (m/w/d) in der Bau- und Projektleitung in München | 🇩🇪 Germany | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-m-w-d-in-der-bau-und-projektleitung-in-munchen-750511c6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Carl Zeiss, Inc.** | Working Student Electronics Laboratory (f/m/x) | 🇩🇪 Oberkochen, Baden-Wurttemberg | — | — | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-electronics-laboratory-f-m-x-37da96ff?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Carl Zeiss, Inc.** | Masterthesis / Internship - Novel optical metrology technique for metasurface characterization (f/m/x) | 🇩🇪 Oberkochen, Baden-Wurttemberg | — | — | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/masterthesis-internship-novel-optical-metrology-technique-43620c1b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Carl Zeiss, Inc.** | Working Student Mechanical Design and Testing (f/m/x) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-mechanical-design-and-testing-f-m-x-16b0f489?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 434 of 1,362; the full list is in [listings.json](listings.json).
+- **France – stage en France :** offres de stage, stagiaire, stage de fin d'études à Paris, Lyon, Toulouse, Lille, Bordeaux et Nantes.
+- **Nederland – stage in Nederland:** stageplek, stageplaats en afstudeerstage in Amsterdam, Rotterdam, Utrecht, Den Haag en Eindhoven.
+- **España – prácticas en España:** prácticas, becario y becaria en Madrid, Barcelona, Valencia, Sevilla y Bilbao.
+- **Italia – tirocinio e stage in Italia:** tirocinio, tirocinio curriculare e stage a Milano, Roma, Torino e Bologna.
+- **Polska – staż i praktyki w Polsce:** staż, praktyki, stażysta w Warszawie, Krakowie, Wrocławiu i Gdańsku.
+- **Portugal – estágio em Portugal:** estágios e estagiário em Lisboa e no Porto.
+- **Österreich – Praktikum in Österreich:** Praktikum und Werkstudent in Wien, Graz und Linz.
+- **Ireland, Belgium, Sweden, Denmark and the rest of the EU:** internships in Dublin, Brussels, Stockholm, Copenhagen and more.
+
+Showing the newest 432 of 1,362; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1508,8 +1518,6 @@ Showing the newest 434 of 1,362; the full list is in [listings.json](listings.js
 | **AbbVie** | Stagiaire en ingénierie de l’excellence opérationnelle – Lean, 5S et IA - 6 mois | 🇫🇷 Martillac | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-en-ingenierie-de-l-excellence-operationnelle-lean-abbvie-571e98fa?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TikTok** | Creator Operations Intern (TikTok Shop) - 2027 Start | 🇵🇱 Warsaw, Mazovia | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/creator-operations-intern-tiktok-shop-2027-start-c466a2e0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Chase** | 2027 Corporate &amp; Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship- Paris | 🇫🇷 France | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-corporate-investment-bank-global-investment-banking-chase-6317320d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Ubisoft** | Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/data-scientist-assistant-stage-6-mois-mars-2027-f-h-nb-ubisoft-4483fc8d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Atlantique<br>Automatismes<br>Incendie** | Stage Animateur(trice) HSE - F/H - Saint-Nazaire | 🇫🇷 Saint-Nazaire, Pays de la Loire | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-animateur-trice-hse-f-h-saint-nazaire-atlantique-automatismes-ffb83747?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## Frequently asked questions
 
