@@ -1,6 +1,6 @@
 <h2 align="center"><a href="https://likeremote.com/internships?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><img src="assets/likeremote.svg" alt="" width="56" height="56" align="absmiddle"> Likeremote</a></h2>
 
-<h1 align="center">Find your next internship</h1>
+<h1 align="center">Find your next internship anywhere in Europe</h1>
 
 <p align="center"><a href="https://chromewebstore.google.com/detail/mafigepobbpcbplggdjcjeabpjafcnig?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><img src="assets/chrome-web-store.png" alt="Available in the Chrome Web Store" width="248" height="75"></a></p>
 
@@ -23,7 +23,7 @@
 
 [![open internships](https://img.shields.io/badge/open_internships-10%2C722-1d5a91)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/Internships-Europe?label=updated&color=1f7a3a)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/Internships-Europe?label=stars&color=2b3b48)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe)
 
-Every internship in the UK, Germany and the rest of the EU that we find in 1.4M live jobs, in every industry, newest first. This list updates by itself every 6 hours.
+Every internship anywhere in Europe: the UK (London, Manchester, Edinburgh), Germany (Berlin, Munich, Hamburg; Praktikum and Werkstudent roles), France (stage), the Netherlands, Ireland, Spain (prácticas), Italy (tirocinio), Poland, Sweden and the rest of the EU, plus remote internships. Paid internships, graduate and student jobs in software engineering, data, finance, marketing, hardware, design and every other industry. We find them in 1.4M live jobs, list the newest first, and this list updates by itself every 6 hours.
 
 Press **Apply** to open the job on likeremote.com. In the US? See [Internships-US](https://github.com/Likeremote-com-1-4M-job-board/Internships-US).
 
@@ -33,7 +33,7 @@ Press **Apply** to open the job on likeremote.com. In the US? See [Internships-U
 
 ## 🇬🇧 United Kingdom
 
-Showing the newest 581 of 1,018; the full list is in [listings.json](listings.json).
+Showing the newest 580 of 1,018; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -617,7 +617,6 @@ Showing the newest 581 of 1,018; the full list is in [listings.json](listings.js
 | **Bosch Group** | Undergraduate Placement Year 2027 – Government Industry &amp; Standards Intern | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
 | **Iwoca.co.uk** | M&amp;A Intern | 🇬🇧 United Kingdom | — | Hybrid | Nov 5 | 🔒 |
 | **Jj** | External Research Student Placement 2027 | 🇬🇧 United Kingdom | — | Hybrid | Nov 5 | 🔒 |
-| **Paragraf** | Summer internship 2027 (3 months) | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
 
 ## 🇩🇪 Germany
 
