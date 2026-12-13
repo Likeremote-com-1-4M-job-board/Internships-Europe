@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-13T04:30:44.756Z",
-		"hash": "327bd5179fd2d23b95aa95127558187d3259b83bf28b37cd857a8d4947ad6743",
-		"open_total": 10588,
+		"generated_at": "2026-12-13T21:42:41.279Z",
+		"hash": "85061610dbe5b4701bcdfaa9dddb55db13e676067a47ff9f0fc836ec5ad1bb8e",
+		"open_total": 10419,
 		"regions": {
 			"uk": {
-				"feed_count": 579,
-				"listed": 579,
+				"feed_count": 576,
+				"listed": 576,
 				"closed": 461
 			},
 			"de": {
-				"feed_count": 2766,
+				"feed_count": 2635,
 				"listed": 1000,
 				"closed": 460
 			},
 			"eu": {
-				"feed_count": 7243,
+				"feed_count": 7208,
 				"listed": 1000,
 				"closed": 443
 			}
@@ -6360,39 +6360,6 @@
 					"salary": null,
 					"posted": "2026-10-15",
 					"category": "marketing"
-				},
-				{
-					"slug": "summer-2027-tech-enterprise-internship-697546ca",
-					"company": "Capstone Investment Advisors",
-					"title": "Summer 2027 - Tech Enterprise Internship",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-14",
-					"category": "other"
-				},
-				{
-					"slug": "qsp-student-placement-b8410b84",
-					"company": "Certara",
-					"title": "QSP Student Placement",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-14",
-					"category": "other"
-				},
-				{
-					"slug": "marketing-business-development-internship-81784413",
-					"company": "Wavelength Network",
-					"title": "Marketing & Business Development Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-14",
-					"category": "other"
 				}
 			],
 			"closed": [

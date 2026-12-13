@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,577 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,574 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -574,9 +574,6 @@
 | **e-Careers Limited** | Recruitment Coordinator Intern | 🇬🇧 Remote | — | Remote | Oct 15 | 🔒 |
 | **e-Careers Limited** | Recruitment Coordinator Intern | 🇬🇧 Remote | — | Remote | Oct 15 | 🔒 |
 | **WSH Group** | Caterlink - Chef - Co-op Manchester Academy | 🇬🇧 United Kingdom | — | On-site | Oct 15 | 🔒 |
-| **Capstone<br>Investment<br>Advisors** | Summer 2027 - Tech Enterprise Internship | 🇬🇧 London, England | — | On-site | Oct 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-tech-enterprise-internship-697546ca?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Certara** | QSP Student Placement | 🇬🇧 United Kingdom | — | On-site | Oct 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/qsp-student-placement-b8410b84?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Wavelength Network** | Marketing &amp; Business Development Internship | 🇬🇧 Remote | — | Remote | Oct 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-business-development-internship-81784413?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Loenbro** | Project Controls &amp; Business Systems Intern | 🇬🇧 United Kingdom | $20–25 | On-site | Oct 14 | 🔒 |
 | **TikTok** | Data Analysis &amp; Insights Project Intern (TikTok Shop) - 2026 Start - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 14 | 🔒 |
 | **BP** | Summer Internship - Subsurface - Petrophysics - UK | 🇬🇧 United Kingdom | — | Hybrid | Oct 14 | 🔒 |
@@ -612,7 +609,7 @@
 
 ## 🇩🇪 Germany
 
-Showing the newest 484 of 941; the full list is in [listings.json](listings.json).
+Showing the newest 486 of 941; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1097,12 @@ Showing the newest 484 of 941; the full list is in [listings.json](listings.json
 | **Nexperia** | Intern Strategy &amp; Governance Consultant (m/f/d) | 🇩🇪 Hamburg, Hamburg | — | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-strategy-governance-consultant-m-f-d-9c9b4944?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ArianeGroup SAS** | Werkstudent im Bereich HR / Personalwesen (m/w/d) | 🇩🇪 Germany | — | — | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-im-bereich-hr-personalwesen-m-w-d-bed68e7c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **CH- BJB Bank<br>Julius Baer Co.<br>Ltd.** | Werkstudent (m/w/d) Legal | 🇩🇪 Frankfurt am Main, Hesse | — | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-m-w-d-legal-dfe260c1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Bayer** | Intern Breeding R&amp;D Field Testing - Borken oder Künzing, DE (All Genders) | 🇩🇪 Borken | — | — | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-breeding-r-d-field-testing-borken-oder-kunzing-de-all-44f3d8f1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **PUMA SE** | Internship Global E-Commerce Product Photography | 🇩🇪 Germany | — | — | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-global-e-commerce-product-photography-97b3c9d5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 493 of 931; the full list is in [listings.json](listings.json).
+Showing the newest 494 of 931; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1600,5 +1599,6 @@ Showing the newest 493 of 931; the full list is in [listings.json](listings.json
 | **Tessenderlo Group** | STAGE - Animateur/trice QSE H/F | 🇫🇷 Le Sourn | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-animateur-trice-qse-h-f-tessenderlo-group-d1df02b7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **JYSK** | stagiaire stock | 🇧🇪 Saint-Georges-sur-Meuse, Wallonia | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-stock-jysk-b6be31c6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Eurofins** | Stage - Ingénieur R&amp;D Spectrométrie de masse (H/F) - Nantes (44) | 🇫🇷 Nantes, Pays de la Loire | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-ingenieur-r-d-spectrometrie-de-masse-h-f-nantes-44-eurofins-4db4f18a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **LegalPlace** | Stage - Juriste formalités | 🇫🇷 Montpellier, Occitanie | €1.1k | Hybrid | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-juriste-formalites-legalplace-d20ca860?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).
