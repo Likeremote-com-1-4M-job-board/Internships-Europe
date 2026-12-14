@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-13T21:42:41.279Z",
-		"hash": "85061610dbe5b4701bcdfaa9dddb55db13e676067a47ff9f0fc836ec5ad1bb8e",
-		"open_total": 10419,
+		"generated_at": "2026-12-14T14:12:05.443Z",
+		"hash": "a842cd04d535a8c62b0bfbbeb8b7e06b4d3f7f1a107bf2bd6c865ef2ce2c9b29",
+		"open_total": 10126,
 		"regions": {
 			"uk": {
-				"feed_count": 576,
-				"listed": 576,
-				"closed": 461
+				"feed_count": 560,
+				"listed": 560,
+				"closed": 463
 			},
 			"de": {
-				"feed_count": 2635,
+				"feed_count": 2488,
 				"listed": 1000,
-				"closed": 460
+				"closed": 463
 			},
 			"eu": {
-				"feed_count": 7208,
+				"feed_count": 7078,
 				"listed": 1000,
-				"closed": 443
+				"closed": 447
 			}
 		}
 	},
@@ -2939,28 +2939,6 @@
 					"salary": null,
 					"posted": "2026-11-20",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "research-intern-kg-agentic-ai-ml-3f617a5f",
-					"company": "Thomsonreuters",
-					"title": "Research Intern - KG / Agentic AI / ML",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-20",
-					"category": "other"
-				},
-				{
-					"slug": "research-intern-agentic-ai-nlp-ml-9b1db622",
-					"company": "Thomsonreuters",
-					"title": "Research Intern - Agentic AI / NLP / ML",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-20",
-					"category": "other"
 				},
 				{
 					"slug": "r-d-post-doctoral-analytical-24-month-placement-b1e45842",
@@ -6206,163 +6184,33 @@
 					"salary": null,
 					"posted": "2026-10-15",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "2027-ai-research-associate-program-internship-93452c78",
-					"company": "Chase",
-					"title": "2027 AI Research Associate Program - Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "2027-ai-research-associate-program-internship-097be1e6",
-					"company": "JPMorgan Chase",
-					"title": "2027 AI Research Associate Program - Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "film-writer-at-large-journalist-internship-65426683",
-					"company": "A.N. Publishing",
-					"title": "Film Writer-At-Large Journalist (Internship)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "research-scientist-intern-reward-models-reinforcement-wayve-d4c8965a",
-					"company": "Wayve",
-					"title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "cryptography-intern-eaca1fe3",
-					"company": "Hewlett Packard",
-					"title": "Cryptography Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "placement-year-communications-intern-06428841",
-					"company": "Hewlett Packard",
-					"title": "Placement Year - Communications Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "marketing"
-				},
-				{
-					"slug": "applied-science-intern-masters-2027-london-d2db3d65",
-					"company": "Expedia Group",
-					"title": "Applied Science Intern - Masters - 2027 - London",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "mobile-engineering-intern-2027-london-4f1ace1a",
-					"company": "Expedia Group",
-					"title": "Mobile Engineering Intern - 2027 - London",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "cryptography-intern-fb3f9383",
-					"company": "HP",
-					"title": "Cryptography Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "intern-contracts-team-c159178c",
-					"company": "CMA Fortrea Patient Access Inc.",
-					"title": "Intern - Contracts team",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "growth-associate-intern-89f3219e",
-					"company": "Melotech",
-					"title": "Growth Associate (Intern)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "founders-associate-intern-715b2426",
-					"company": "Melotech",
-					"title": "Founders Associate (Intern)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "entrepreneur-in-residence-intern-fa047e37",
-					"company": "Melotech",
-					"title": "Entrepreneur in Residence (Intern)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "other"
-				},
-				{
-					"slug": "ingdom-placement-year-nwe-uk-communications-intern-uni4897-1-f399c8a4",
-					"company": "HP",
-					"title": "Placement Year - Communications Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-15",
-					"category": "marketing"
 				}
 			],
 			"closed": [
+				{
+					"slug": "research-intern-kg-agentic-ai-ml-3f617a5f",
+					"company": "Thomsonreuters",
+					"title": "Research Intern - KG / Agentic AI / ML",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-20",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "research-intern-agentic-ai-nlp-ml-9b1db622",
+					"company": "Thomsonreuters",
+					"title": "Research Intern - Agentic AI / NLP / ML",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-20",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
 				{
 					"slug": "agement-intern-vertical-lift-12-month-placement-jr2026522118-85404aa6",
 					"company": "Boeing",
@@ -11900,6 +11748,50 @@
 		"de": {
 			"open": [
 				{
+					"slug": "werkstudent-mediendesign-im-bereich-research-und-development-datev-0783b860",
+					"company": "Datev",
+					"title": "Werkstudent Mediendesign im Bereich Research und Development (m/w/d)",
+					"city": "Nuremberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-14",
+					"category": "other"
+				},
+				{
+					"slug": "founders-associate-intern-sales-paddy-bb94ab4b",
+					"company": "paddy",
+					"title": "Founders Associate Intern Sales",
+					"city": "Bielefeld, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-projekt-und-accountmanagement-m-w-d-im-facility-es-group-dbfa234e",
+					"company": "Es Group",
+					"title": "Werkstudent Projekt- und Accountmanagement (m/w/d) im Facility Management",
+					"city": "Stuttgart, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€16.50 – €18.50 / hour",
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "working-student-gtm-clera-696fc8c7",
+					"company": "Clera",
+					"title": "Working Student GTM",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
 					"slug": "y-schlerpraktikum-technisches-produktdesign-m-w-d-30195975-1-5ca55cdf",
 					"company": "Carrier",
 					"title": "Schülerpraktikum Technisches Produktdesign (m/w/d)",
@@ -15992,17 +15884,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "working-student-hr-emerson-electric-a5d9c348",
-					"company": "Emerson Electric",
-					"title": "Working Student HR",
-					"city": "Mönchengladbach, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
 					"slug": "werkstudent-finance-business-development-m-w-d-admi-e295303e",
 					"company": "Admi",
 					"title": "Werkstudent Finance & Business Development (m/w/d)",
@@ -16813,28 +16694,6 @@
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
-					"slug": "marketing-intern-clera-6cfcaaf1",
-					"company": "Clera",
-					"title": "Marketing Intern",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€24,000 – €26,000",
-					"posted": "2026-12-07",
-					"category": "marketing"
-				},
-				{
-					"slug": "founders-associate-intern-clera-c2325190",
-					"company": "Clera",
-					"title": "Founders Associate Intern",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€28,800",
 					"posted": "2026-12-07",
 					"category": "other"
 				},
@@ -22887,20 +22746,45 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "marketing"
-				},
-				{
-					"slug": "praktikant-in-werkstudent-in-m-w-d-im-bereich-it-support-eca4b502",
-					"company": "Clifford Chance",
-					"title": "Praktikant*in / Werkstudent*in (m/w/d) im Bereich IT-Support - Düsseldorf",
-					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-26",
-					"category": "software-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "working-student-hr-emerson-electric-a5d9c348",
+					"company": "Emerson Electric",
+					"title": "Working Student HR",
+					"city": "Mönchengladbach, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "marketing-intern-clera-6cfcaaf1",
+					"company": "Clera",
+					"title": "Marketing Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€24,000 – €26,000",
+					"posted": "2026-12-07",
+					"category": "marketing",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "founders-associate-intern-clera-c2325190",
+					"company": "Clera",
+					"title": "Founders Associate Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€28,800",
+					"posted": "2026-12-07",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
 				{
 					"slug": "ushilfe-minijob-werkstudent-w-m-d-autovermietung-6a45322a",
 					"company": "Europcar",
@@ -28426,6 +28310,50 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "stage-developpement-d-outils-de-suivi-projets-f-h-rte-57833872",
+					"company": "RTE",
+					"title": "Stage - Développement d'outils de suivi projets F/H",
+					"city": "Lyon, Auvergne-Rhône-Alpes",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "applications-internship-onsemi-53bde498",
+					"company": "onsemi",
+					"title": "Applications Internship",
+					"city": "Limerick, Munster",
+					"country_code": "IE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "stagiaire-communication-h-f-a-partir-de-septembre-accorhotel-41b0949b",
+					"company": "AccorHotel",
+					"title": "Stagiaire communication H/F - à partir de septembre",
+					"city": "Aix-en-Provence, Provence-Alpes-Côte d'Azur",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "marketing"
+				},
+				{
+					"slug": "stage-trader-media-presse-f-h-wpp-media-db451e87",
+					"company": "WPP Media",
+					"title": "Stage Trader Media Presse F/H",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "finance"
+				},
+				{
 					"slug": "stage-hotel-restaurant-hotel-splendide-royal-paris-relais-chateaux-650592e4",
 					"company": "Relais & Châteaux",
 					"title": "Stage Hotel & Restaurant - Hôtel Splendide Royal Paris",
@@ -28743,17 +28671,6 @@
 					"salary": null,
 					"posted": "2026-12-11",
 					"category": "finance"
-				},
-				{
-					"slug": "stage-developpement-d-outils-de-suivi-projets-f-h-rte-eb98fcf3",
-					"company": "RTE",
-					"title": "Stage - Développement d'outils de suivi projets F/H",
-					"city": "Lyon, Auvergne-Rhône-Alpes",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
 				},
 				{
 					"slug": "stage-marque-employeur-h-f-n-leboncoin-2f6a78e7",
@@ -32269,17 +32186,6 @@
 					"company": "Chanel",
 					"title": "Stage - Assistant(e) Chef(fe) de Projet Architecture & Création Projets Spécifiques (H/F/X) – Mode – Février 2027",
 					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
-					"slug": "stage-conception-et-evaluation-de-materiaux-conducteurs-pour-michelin-north-america-5bd6aade",
-					"company": "Michelin North America",
-					"title": "Stage - Conception et évaluation de matériaux conducteurs pour le pneumatique (F/H)",
-					"city": "Clermont-Ferrand, Auvergne-Rhône-Alpes",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
@@ -36621,17 +36527,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "stage-ingenieur-r-d-analyse-vibratoire-et-optimisation-ge-medical-systems-polska-sp-z-2ca334c8",
-					"company": "GE Medical Systems Polska Sp. z o.o.",
-					"title": "Stage Ingénieur R&D : Analyse vibratoire et optimisation dynamique d'un système de mammographie (H/F)",
-					"city": "Buc, Île-de-France",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-08",
-					"category": "other"
-				},
-				{
 					"slug": "cybersecurity-gtm-ai-automation-intern-ntt-managed-services-americas-9c60dd37",
 					"company": "NTT Managed Services Americas, LLC",
 					"title": "Cybersecurity GTM & AI Automation Intern",
@@ -38414,17 +38309,6 @@
 					"category": "marketing"
 				},
 				{
-					"slug": "stage-charge-affaires-reglementaires-h-f-intervet-international-gm-dc9abfc9",
-					"company": "Intervet International Gm",
-					"title": "Stage Chargé Affaires Réglementaires H/F",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
 					"slug": "stage-6-mois-royal-canin-key-account-assistant-h-f-x-janvier-mars-bfe9bcbf",
 					"company": "Mars",
 					"title": "Stage 6 mois Royal Canin - Key Account Assistant (H/F/X) - Janvier 2027",
@@ -39427,6 +39311,54 @@
 				}
 			],
 			"closed": [
+				{
+					"slug": "stage-developpement-d-outils-de-suivi-projets-f-h-rte-eb98fcf3",
+					"company": "RTE",
+					"title": "Stage - Développement d'outils de suivi projets F/H",
+					"city": "Lyon, Auvergne-Rhône-Alpes",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "stage-conception-et-evaluation-de-materiaux-conducteurs-pour-michelin-north-america-5bd6aade",
+					"company": "Michelin North America",
+					"title": "Stage - Conception et évaluation de matériaux conducteurs pour le pneumatique (F/H)",
+					"city": "Clermont-Ferrand, Auvergne-Rhône-Alpes",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "stage-ingenieur-r-d-analyse-vibratoire-et-optimisation-ge-medical-systems-polska-sp-z-2ca334c8",
+					"company": "GE Medical Systems Polska Sp. z o.o.",
+					"title": "Stage Ingénieur R&D : Analyse vibratoire et optimisation dynamique d'un système de mammographie (H/F)",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-08",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "stage-charge-affaires-reglementaires-h-f-intervet-international-gm-dc9abfc9",
+					"company": "Intervet International Gm",
+					"title": "Stage Chargé Affaires Réglementaires H/F",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
 				{
 					"slug": "stage-prevention-sante-securite-h-f-veolia-environnement-sa-e9747637",
 					"company": "Veolia Environnement SA",

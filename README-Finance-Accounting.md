@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-206 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+207 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -206,6 +206,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **WPP Media** | 🆕 Stage Trader Media Presse F/H | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-trader-media-presse-f-h-wpp-media-db451e87?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **MAZARS** | Stage de fin d'études - Consultant performance &amp; transformation de la fonction finance- Lyon - Début 2027 - H/F | 🇫🇷 Lyon, Auvergne-Rhône-Alpes | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-de-fin-d-etudes-consultant-performance-transformation-mazars-88482444?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **MAZARS** | Stage de fin d'études - Auditeur financier - Lyon - Janvier 2028 - H/F | 🇫🇷 Lyon, Auvergne-Rhône-Alpes | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-de-fin-d-etudes-auditeur-financier-lyon-janvier-2028-h-mazars-9e435ba6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Kroll Bond Rating<br>Agency** | 2027 Intern - Financial Institutions (Dublin) | 🇮🇪 Dublin, Leinster | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-intern-financial-institutions-dublin-kroll-bond-rating-agency-d14e5218?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

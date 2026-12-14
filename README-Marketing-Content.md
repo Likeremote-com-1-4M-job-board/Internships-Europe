@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-214 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+212 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -61,8 +61,6 @@
 | **The Glo Companies** | Social Media Intern | 🇬🇧 United Kingdom | $12–14/hr | On-site | Oct 20 | 🔒 |
 | **Bosch Group** | PT Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |
 | **Bosch Group** | BBM UK Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/bbm-uk-marketing-intern-5c0aea02?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Hewlett Packard** | Placement Year - Communications Intern | 🇬🇧 United Kingdom | — | Hybrid | Oct 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-year-communications-intern-06428841?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **HP** | Placement Year - Communications Intern | 🇬🇧 United Kingdom | — | Hybrid | Oct 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ingdom-placement-year-nwe-uk-communications-intern-uni4897-1-f399c8a4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Teya** | Lifecycle Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 14 | 🔒 |
 | **Bosch Group** | Communication and Marketing Intern | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
 | **Bosch Group** | Marketing Communications Intern | 🇬🇧 United Kingdom | — | On-site | Oct 9 | 🔒 |
@@ -73,7 +71,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Clera** | 🆕 Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-content-brand-m-w-d-clera-7891eccd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Clera** | Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-content-brand-m-w-d-clera-7891eccd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Salomon** | INTERN - Digital Marketing Zone Central EMEA M/F/X | 🇩🇪 Garching, Bavaria | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-digital-marketing-zone-central-emea-m-f-x-salomon-03df60f9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bertelsmann-Jobs** | Praktikant Redaktion Frankfurt (w/m/d) | 🇩🇪 Frankfurt am Main, Hesse | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-redaktion-frankfurt-w-m-d-bertelsmann-jobs-af61ceb0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Infineon** | Working Student - Project Management and Content Strategy (f/m/div) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-project-management-and-content-strategy-f-m-infineon-cfe6572f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -120,7 +118,7 @@
 | **Deutsche Telekom** | Praktikum / Flexikum Marketing &amp; Kommunikation – KI &amp; Startups | 🇩🇪 Bonn, North Rhine-Westphalia | — | On-site | Dec 7 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-flexikum-marketing-kommunikation-ki-startups-deutsche-telekom-1488bd4a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **R+V Allgemeine<br>Versicherung AG** | Werkstudent Social Media (m/w/d) | 🇩🇪 Wiesbaden, Hesse | — | Hybrid | Dec 7 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-social-media-m-w-d-r-v-allgemeine-versicherung-ag-05b3d7b0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **DEU.CERATIZIT<br>Besigheim GmbH** | Werkstudent:in Marketing Analytics | 🇩🇪 Germany | — | On-site | Dec 7 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-marketing-analytics-deu-ceratizit-besigheim-gmbh-324ace0f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Clera** | Marketing Intern | 🇩🇪 Berlin, Berlin | €24k–26k | On-site | Dec 7 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-intern-clera-6cfcaaf1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Clera** | Marketing Intern | 🇩🇪 Berlin, Berlin | €24k–26k | On-site | Dec 7 | 🔒 |
 | **Nintendo of Europe** | Intern PR DACH | 🇩🇪 Frankfurt am Main, Hesse | — | On-site | Dec 7 | 🔒 |
 | **Krombacher** | Praktikant / Werkstudent Marketing (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-werkstudent-marketing-m-w-d-21668752?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Proalpha Group** | Werkstudent Corporate Communications m/w/d | 🇩🇪 Germany | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-corporate-communications-m-w-d-15e06d1e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -211,6 +209,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **AccorHotel** | 🆕 Stagiaire communication H/F - à partir de septembre | 🇫🇷 Aix-en-Provence, Provence-Alpes-Côte d'Azur | — | On-site | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-communication-h-f-a-partir-de-septembre-accorhotel-41b0949b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Revolt.eco** | Chargé.e de marketing &amp; communication - Stage (M/F) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/charge-e-de-marketing-communication-stage-m-f-revolt-eco-cdd2d28b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Leboncoin** | Stagiaire communication Interne (H/F/N) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-communication-interne-h-f-n-leboncoin-a7536e4c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Leboncoin** | Stage marque employeur (H/F/N) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-marque-employeur-h-f-n-leboncoin-2f6a78e7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

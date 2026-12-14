@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-288 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+285 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -136,8 +136,6 @@
 | **Providence Equity<br>Partners L.L.C.** | AI Enablement Intern | 🇬🇧 United Kingdom | — | On-site | Oct 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/te-job-uk-london-72-welbeck-street-ai-enablement-intern-r541-b72cb0e9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **G-Research** | Security Operations Placement Year | 🇬🇧 United Kingdom | — | On-site | Oct 16 | 🔒 |
 | **Cummins** | Placement Student - Engine Plant IT Systems | 🇬🇧 United Kingdom | — | On-site | Oct 16 | 🔒 |
-| **Chase** | 2027 AI Research Associate Program - Internship | 🇬🇧 United Kingdom | — | On-site | Oct 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-ai-research-associate-program-internship-93452c78?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **JPMorgan Chase** | 2027 AI Research Associate Program - Internship | 🇬🇧 United Kingdom | — | On-site | Oct 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-ai-research-associate-program-internship-097be1e6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Expedia Group** | Software Development Engineering Intern - 2027 - London | 🇬🇧 United Kingdom | — | On-site | Oct 15 | 🔒 |
 | **Interrupt Labs** | Vulnerability Research Summer Internship - 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 14 | 🔒 |
 | **Certara** | Junior Software Developer (Student Intern) | 🇬🇧 United Kingdom | — | On-site | Oct 14 | 🔒 |
@@ -255,7 +253,6 @@
 | **Unternehmertum** | TUM Venture Labs: Working Student (m/f/d) Operations &amp; Projectmanagement Cybersecurity | 🇩🇪 Germany | — | On-site | Nov 27 | 🔒 |
 | **revel8** | Applied AI Intern – Go-to-Market (all genders) | 🇩🇪 Munich, Bavaria | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/applied-ai-intern-go-to-market-all-genders-3356f350?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Audi Formula<br>Racing** | Praktikum Datenanalyse &amp; KI für Motor-Generator-Einheit (MGU-K) \| Intern Data Analysis &amp; AI Motor Generator Unit (MGU-K) | 🇩🇪 Neuburg an der Donau, Bavaria | — | — | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-datenanalyse-ki-fur-motor-generator-einheit-mgu-k-f5998af9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Clifford Chance** | Praktikant\*in / Werkstudent\*in (m/w/d) im Bereich IT-Support - Düsseldorf | 🇩🇪 Düsseldorf, North Rhine-Westphalia | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-in-werkstudent-in-m-w-d-im-bereich-it-support-eca4b502?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TYTAN Technologies<br>GmbH** | Working Student - Flight Log Analysis Software (m/f/d) | 🇩🇪 Munich, Bavaria | €17–19/hr | On-site | Nov 26 | 🔒 |
 | **Bosch Group** | Masterarbeit Kopplung der FEM und der Peridynamik zur Korrosionssimulation in Python | 🇩🇪 Renningen, Baden-Wurttemberg | — | On-site | Nov 26 | 🔒 |
 | **Hensoldt** | Werkstudent Software Engineering (w/m/d) | 🇩🇪 Taufkirchen, Bavaria | — | On-site | Nov 25 | 🔒 |
@@ -286,8 +283,8 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Alstom** | 🆕 Internship 6 Months - Product Cybersecurity - Cyber Attack Chain (F/M) | 🇫🇷 Villeurbanne, Auvergne-Rhône-Alpes | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-6-months-product-cybersecurity-cyber-attack-chain-alstom-036cd4c9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Alstom** | 🆕 Stage 6 mois - Ingénieur.e Cybersécurité Produit - Chaînes d'attaque cyber (F/H) | 🇫🇷 Villeurbanne, Auvergne-Rhône-Alpes | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-6-mois-ingenieur-e-cybersecurite-produit-chaines-d-alstom-5021ba6d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Alstom** | Internship 6 Months - Product Cybersecurity - Cyber Attack Chain (F/M) | 🇫🇷 Villeurbanne, Auvergne-Rhône-Alpes | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-6-months-product-cybersecurity-cyber-attack-chain-alstom-036cd4c9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Alstom** | Stage 6 mois - Ingénieur.e Cybersécurité Produit - Chaînes d'attaque cyber (F/H) | 🇫🇷 Villeurbanne, Auvergne-Rhône-Alpes | — | On-site | Dec 12 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-6-mois-ingenieur-e-cybersecurite-produit-chaines-d-alstom-5021ba6d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **AccorCorpo** | AI Transformation &amp; Hotel Services Intern (F/M/X) | 🇫🇷 Paris, Île-de-France | €11–600 | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-transformation-hotel-services-intern-f-m-x-accorcorpo-b3e6f761?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Sopra Steria** | Stage - Développeur.se Full Stack Services Financiers - Paris | 🇫🇷 Paris, Île-de-France | — | Hybrid | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-developpeur-se-full-stack-services-financiers-paris-sopra-steria-50f142f4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **CENTUM T&amp;S** | Stage logiciel : Mise en conformité Cyber Resilience Act H/F | 🇫🇷 Lyon, Auvergne-Rhône-Alpes | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-logiciel-mise-en-conformite-cyber-resilience-act-h-f-centum-t-s-1a3f3d7f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
