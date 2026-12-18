@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-148 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+149 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -244,6 +244,7 @@
 | **Scuffers Partners<br>SL** | Buyer Intern | 🇪🇸 Pozuelo de Alarcón, Madrid | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/buyer-intern-scuffers-partners-sl-589281c6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **KPMG Nederland** | Werkstudent Business Operations - Managed Services | 🇳🇱 Amstelveen, North Holland | — | Remote | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-business-operations-managed-services-kpmg-nederland-3d7ab353?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Renault Argentina<br>S.A.** | 🚚 Becario/a Supply Chain &amp; Logística Operacional | 🇪🇸 Valladolid, Castille and León | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/becario-a-supply-chain-logistica-operacional-renault-argentina-s-a-aef8fe58?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **AmerisourceBergen<br>Drug Corporation** | Becario de Dirección Técnica y Operaciones Farmacéuticas | 🇪🇸 Barcelona, Catalonia | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/becario-de-direccion-tecnica-y-operaciones-farmaceuticas-amerisourcebergen-drug-11157168?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Octopus Energy<br>Group** | Stage Project manager Flexibilité - Data &amp; Analytics H/F | 🇫🇷 Paris, Île-de-France | €1.2k/mo | Hybrid | Dec 11 | 🔒 |
 | **Sopra Steria** | Stage – Chef(fe) de Projet adjoint(e) / PMO – Services Publics – Nantes | 🇫🇷 Nantes, Pays de la Loire | — | Hybrid | Dec 9 | 🔒 |
 | **Global Payments** | Infrastructure Operations Internship | 🇮🇪 Dublin, Leinster | — | Hybrid | Dec 9 | 🔒 |

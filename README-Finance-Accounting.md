@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-183 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+182 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -113,8 +113,6 @@
 | **CRMC Capital<br>Research Mgmt** | MBA Equity Investment Analyst Summer Associate (Europe) | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **Scotiabank** | 2027 UK Corporate Banking Summer Internship | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **Plexus Corp.** | Intern - Design Assurance | 🇬🇧 United Kingdom | — | On-site | Oct 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-design-assurance-1e426839?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Fuse Energy** | Finance Intern | 🇬🇧 United Kingdom | — | On-site | Oct 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-intern-ce307a07?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Graviton** | Quantitative Researcher PhD - 2027 Internship | 🇬🇧 United Kingdom | — | On-site | Oct 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantitative-researcher-phd-2027-internship-b0922c4a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Aon** | Aon Summer Internship Programme 2027 - Commercial Risk and Reinsurance Broking | 🇬🇧 United Kingdom | — | On-site | Oct 15 | 🔒 |
 | **Capstone<br>Investment<br>Advisors** | Summer 2027 - Risk Internship | 🇬🇧 United Kingdom | — | On-site | Oct 14 | 🔒 |
 | **Aon** | Aon Summer Internship Programme 2027 - Investment Consulting (London Only) | 🇬🇧 United Kingdom | — | On-site | Oct 13 | 🔒 |
@@ -293,6 +291,7 @@
 | **Linklaters** | Accounts Receivable/Client Accounting Intern | 🇵🇱 Warsaw, Mazovia | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounts-receivable-client-accounting-intern-linklaters-7f2b055c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **LPTR LeasePlan<br>Otomotiv Servis ve<br>Ticaret A.Ş.** | Credit Risk Portfolio Management (Lod2) Analyst Intern | 🇮🇹 Rome, Lazio | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/credit-risk-portfolio-management-lod2-analyst-intern-lptr-leaseplan-otomotiv-servis-3557b925?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Renault Argentina<br>S.A.** | Credit Analyst Intern | 🇮🇹 Italy | — | — | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/credit-analyst-intern-renault-argentina-s-a-2d987711?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **GE Medical Systems<br>Polska Sp. z o.o.** | CVIS Finance Intern – Commercial, Product &amp; Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets… | 🇫🇷 Buc, Île-de-France | — | — | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cvis-finance-intern-commercial-product-strategic-initiatives-ge-medical-systems-polska-sp-z-46d3b2f6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Jj** | Finance Intern | 🇪🇸 Madrid | — | Hybrid | Dec 11 | 🔒 |
 | **Veolia<br>Environnement SA** | Stagiaire (H/F) - Accompagnement au changement logiciel de consolidation | 🇫🇷 Aubervilliers, Île-de-France | — | On-site | Dec 11 | 🔒 |
 | **ING Financial<br>Services LLC** | Staż z Lwem w Centrum Bankowości Biznesowej | 🇵🇱 Poland | — | — | Dec 11 | 🔒 |

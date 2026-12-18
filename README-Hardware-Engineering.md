@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-154 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+155 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -164,6 +164,7 @@
 | **ElringKlinger** | Werkstudent (m/w/d) Produktion &amp; CIP-Management | 🇩🇪 Germany | — | — | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-m-w-d-produktion-cip-management-d5aa5f46?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Airbus<br>Helicopters, Inc.** | Internship - AIT Electrical Engineering and Function (d/f/m) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-ait-electrical-engineering-and-function-d-f-m-55a31705?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Valeo** | Werkstudent im Bereich Produkt &amp; Projekt Management von High-Performance Elektromotoren (m/w/d) | 🇩🇪 Erlangen, Bavaria | — | — | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-im-bereich-produkt-projekt-management-von-high-93ef49cb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Tesla** | Werkstudent Fertigung (m/w/d) | 🇩🇪 Prüm, Rheinland-Pfalz | — | — | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-fertigung-m-w-d-tesla-ff2d05b6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Pflichtpraktikum in der Web-App-Entwicklung für cloudbasierte Tools in der Fertigung (w/m/div.) | 🇩🇪 Stuttgart, Baden-Wurttemberg | — | Hybrid | Dec 1 | 🔒 |
 | **Bosch Group** | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | 🇩🇪 Stuttgart, Baden-Wurttemberg | — | Hybrid | Dec 1 | 🔒 |
 | **Bosch Group** | Pflichtpraktikum in der Fertigungslogistik | 🇩🇪 Salzgitter, Lower Saxony | — | On-site | Dec 1 | 🔒 |

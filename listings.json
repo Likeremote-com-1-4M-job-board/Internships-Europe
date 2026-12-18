@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-18T05:27:14.140Z",
-		"hash": "82689a7f15adcedeee45c34e34009914d1cdf7f84a6f5bb018a9a75cbff477d3",
-		"open_total": 9823,
+		"generated_at": "2026-12-18T12:50:07.174Z",
+		"hash": "cc90c3612f547652f8412f1666c11971e5add4f8c9d35e6da2668a89b1b3c5c1",
+		"open_total": 9724,
 		"regions": {
 			"uk": {
-				"feed_count": 551,
-				"listed": 551,
-				"closed": 531
+				"feed_count": 547,
+				"listed": 547,
+				"closed": 533
 			},
 			"de": {
-				"feed_count": 2577,
+				"feed_count": 2554,
 				"listed": 1000,
-				"closed": 585
+				"closed": 590
 			},
 			"eu": {
-				"feed_count": 6695,
+				"feed_count": 6623,
 				"listed": 1000,
-				"closed": 575
+				"closed": 584
 			}
 		}
 	},
@@ -90,17 +90,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "sales-support-specialist-intern-trauma-stryker-employment-company-llc-32a23b6b",
-					"company": "Stryker Employment Company, LLC",
-					"title": "Sales Support Specialist Intern Trauma",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
 				},
 				{
 					"slug": "test-uk-intern-hitachi-vantara-d7c4acaf",
@@ -272,17 +261,6 @@
 					"company": "Nokia",
 					"title": "Summer Research Intern",
 					"city": "Cambridge, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "hr-assistant-intern-estee-lauder-08cc20f9",
-					"company": "Estée Lauder",
-					"title": "HR Assistant Intern",
-					"city": "Petersfield, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -6063,31 +6041,33 @@
 					"salary": null,
 					"posted": "2026-10-19",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "finance-intern-ce307a07",
-					"company": "Fuse Energy",
-					"title": "Finance Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-19",
-					"category": "finance"
-				},
-				{
-					"slug": "quantitative-researcher-phd-2027-internship-b0922c4a",
-					"company": "Graviton",
-					"title": "Quantitative Researcher PhD - 2027 Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-19",
-					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "sales-support-specialist-intern-trauma-stryker-employment-company-llc-32a23b6b",
+					"company": "Stryker Employment Company, LLC",
+					"title": "Sales Support Specialist Intern Trauma",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "hr-assistant-intern-estee-lauder-08cc20f9",
+					"company": "Estée Lauder",
+					"title": "HR Assistant Intern",
+					"city": "Petersfield, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
 				{
 					"slug": "undergraduate-placement-year-2026-to-2027-customer-logistics-bosch-group-a577989e",
 					"company": "Bosch Group",
@@ -13180,17 +13160,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "aushilfe-minijob-werkstudent-w-m-d-autovermietung-europcar-d1b9c329",
-					"company": "Europcar",
-					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
-					"city": "Gera, Thuringia",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "intern-bayer-9aec2084",
 					"company": "Bayer",
 					"title": "Intern",
@@ -14363,17 +14332,6 @@
 					"city": "Hamburg, Hamburg",
 					"country_code": "DE",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-projektmanagement-hochbau-drees-sommer-se-caf15d34",
-					"company": "Drees & Sommer SE",
-					"title": "Werkstudent (w/m/d) Projektmanagement Hochbau",
-					"city": "Hamburg, Hamburg",
-					"country_code": "DE",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
@@ -19263,17 +19221,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "ushilfe-minijob-werkstudent-w-m-d-autovermietung-6a45322a",
-					"company": "Europcar",
-					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
-					"city": "Regensburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
 					"slug": "working-student-business-operations-m-f-d-unitelabs-f2790c4d",
 					"company": "Unitelabs",
 					"title": "Working Student | Business & Operations (m/f/d)",
@@ -19516,17 +19463,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "trade-marketing-intern-m-w-d-tom-ford-estee-lauder-79355e74",
-					"company": "Estée Lauder",
-					"title": "Trade Marketing Intern (m/w/d) Tom Ford",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-09",
-					"category": "marketing"
-				},
-				{
 					"slug": "trade-marketing-intern-m-w-d-tom-ford-estee-lauder-companies-a7965175",
 					"company": "Estée Lauder Companies",
 					"title": "Trade Marketing Intern (m/w/d) Tom Ford",
@@ -19679,17 +19615,6 @@
 					"salary": null,
 					"posted": "2026-12-09",
 					"category": "other"
-				},
-				{
-					"slug": "marketing-intern-m-w-d-estee-lauder-e4be79a3",
-					"company": "Estée Lauder",
-					"title": "Marketing Intern (m/w/d) Estée Lauder",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€322",
-					"posted": "2026-12-09",
-					"category": "marketing"
 				},
 				{
 					"slug": "marketing-intern-m-w-d-estee-lauder-estee-lauder-companies-d09b5033",
@@ -20200,17 +20125,6 @@
 				{
 					"slug": "anicura-praktikantenprogramm-praktikum-fur-anicura-deutschland-b84a7c15",
 					"company": "AniCura Deutschland",
-					"title": "AniCura Praktikantenprogramm - Praktikum für veterinärmedizinische Studenten (m/w/d) 2027 - Ahlen",
-					"city": "Ahlen, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-08",
-					"category": "other"
-				},
-				{
-					"slug": "anicura-praktikantenprogramm-praktikum-fur-anicura-group-4463f757",
-					"company": "AniCura Group",
 					"title": "AniCura Praktikantenprogramm - Praktikum für veterinärmedizinische Studenten (m/w/d) 2027 - Ahlen",
 					"city": "Ahlen, North Rhine-Westphalia",
 					"country_code": "DE",
@@ -22123,6 +22037,17 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werkstudent-autovermietung-m-w-d-026a13fb",
+					"company": "SIXT",
+					"title": "Werkstudent Autovermietung (m/w/d)",
+					"city": "Gera, Thuringia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€4 – €200",
+					"posted": "2026-12-04",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-autovermietung-van-truck-m-w-d-784e18ea",
 					"company": "SIXT",
 					"title": "Werkstudent Autovermietung Van & Truck (m/w/d)",
@@ -23463,9 +23388,136 @@
 					"salary": null,
 					"posted": "2026-12-03",
 					"category": "other"
+				},
+				{
+					"slug": "werkstudent-d-m-w-im-bereich-kaufmannisches-69537bf9",
+					"company": "Airbus Helicopters, Inc.",
+					"title": "Werkstudent (d/m/w) im Bereich kaufmännisches Projektmanagement Defence Digital Germany",
+					"city": "Immenstaad am Bodensee, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other"
+				},
+				{
+					"slug": "jobs-ashbyhq-com-peec-970501ff-ad1c-412e-b3fb-4ec4999c66cb-26dc1572",
+					"company": "Peec",
+					"title": "GTM Internship",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€3,000 / month",
+					"posted": "2026-12-03",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-fertigung-m-w-d-tesla-ff2d05b6",
+					"company": "Tesla",
+					"title": "Werkstudent Fertigung (m/w/d)",
+					"city": "Prüm, Rheinland-Pfalz",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "werkstudent-m-w-d-baulogistik-kalkulation-f9830029",
+					"company": "Gross Und Partner",
+					"title": "WERKSTUDENT (M/W/D) BAULOGISTIK / Kalkulation",
+					"city": "Frankfurt am Main, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "other"
+				},
+				{
+					"slug": "founders-associate-intern-ef7622b2",
+					"company": "paddy",
+					"title": "Founders Associate Intern",
+					"city": "Bielefeld, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "aushilfe-minijob-werkstudent-w-m-d-autovermietung-europcar-d1b9c329",
+					"company": "Europcar",
+					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
+					"city": "Gera, Thuringia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "werkstudent-w-m-d-projektmanagement-hochbau-drees-sommer-se-caf15d34",
+					"company": "Drees & Sommer SE",
+					"title": "Werkstudent (w/m/d) Projektmanagement Hochbau",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "ushilfe-minijob-werkstudent-w-m-d-autovermietung-6a45322a",
+					"company": "Europcar",
+					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
+					"city": "Regensburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "trade-marketing-intern-m-w-d-tom-ford-estee-lauder-79355e74",
+					"company": "Estée Lauder",
+					"title": "Trade Marketing Intern (m/w/d) Tom Ford",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-09",
+					"category": "marketing",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "marketing-intern-m-w-d-estee-lauder-e4be79a3",
+					"company": "Estée Lauder",
+					"title": "Marketing Intern (m/w/d) Estée Lauder",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€322",
+					"posted": "2026-12-09",
+					"category": "marketing",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "anicura-praktikantenprogramm-praktikum-fur-anicura-group-4463f757",
+					"company": "AniCura Group",
+					"title": "AniCura Praktikantenprogramm - Praktikum für veterinärmedizinische Studenten (m/w/d) 2027 - Ahlen",
+					"city": "Ahlen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-08",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
 				{
 					"slug": "werkstudent-in-der-videoproduktion-w-m-div-bosch-group-90d0f485",
 					"company": "Bosch Group",
@@ -24086,18 +24138,6 @@
 					"country_code": "DE",
 					"work_mode": "Hybrid",
 					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other",
-					"closed_at": "2026-12-17"
-				},
-				{
-					"slug": "werkstudent-autovermietung-m-w-d-026a13fb",
-					"company": "SIXT",
-					"title": "Werkstudent Autovermietung (m/w/d)",
-					"city": "Gera, Thuringia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€4 – €200",
 					"posted": "2026-12-04",
 					"category": "other",
 					"closed_at": "2026-12-17"
@@ -30535,17 +30575,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "technical-sales-engineering-intern-texas-instruments-a37271bb",
-					"company": "Texas Instruments",
-					"title": "Technical Sales Engineering Intern",
-					"city": "Kista, Stockholm",
-					"country_code": "SE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "working-student-data-processing-walaris-2f86f627",
 					"company": "Walaris",
 					"title": "Working Student - Data Processing",
@@ -30596,17 +30625,6 @@
 					"city": "Paris La Défense, Île-de-France",
 					"country_code": "FR",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "stage-business-analyst-odoo-asnieres-sur-seine-smile-82353ba6",
-					"company": "Smile",
-					"title": "Stage - Business Analyst Odoo - Asnières-sur-Seine",
-					"city": "Asnières-sur-Seine, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
@@ -30812,17 +30830,6 @@
 				{
 					"slug": "earned-media-intern-estee-lauder-companies-84a48ad2",
 					"company": "Estée Lauder Companies",
-					"title": "Earned Media Intern",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "earned-media-intern-estee-lauder-ace9a89f",
-					"company": "Estée Lauder",
 					"title": "Earned Media Intern",
 					"city": "Madrid, Madrid",
 					"country_code": "ES",
@@ -31606,28 +31613,6 @@
 					"company": "AbbVie",
 					"title": "Stagiaire USP - Stage en Bioproduction 6 mois",
 					"city": "Bordeaux, New Aquitaine",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-usp-stage-en-bioproduction-6-mois-abbvie-7536d329",
-					"company": "AbbVie",
-					"title": "Stagiaire USP - Stage en Bioproduction 6 mois",
-					"city": "Martillac",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-usp-stage-en-bioproduction-6-mois-abbvie-5657a2a1",
-					"company": "AbbVie",
-					"title": "Stagiaire USP - Stage en Bioproduction 6 mois",
-					"city": "Martillac",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
@@ -33142,6 +33127,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "alent-engineering-intern-2026-opportunities-florence-r158404-01a07fae",
+					"company": "Polyflow, LLC",
+					"title": "Intern – Engineering – 2026 (M/F/D)",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "com-careers-external-job-worldwide-intern-surveyor-r0004734-01a07eec",
 					"company": "DEME Dredging NV",
 					"title": "Intern Surveyor",
@@ -33281,17 +33277,6 @@
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "stage-retail-jysk-e0701ebc",
-					"company": "JYSK",
-					"title": "Stage Retail",
-					"city": "Kampen, Overijssel",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": "€250",
 					"posted": "2026-12-16",
 					"category": "other"
 				},
@@ -33556,17 +33541,6 @@
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "stage-receptionniste-h-f-ms-vacances-campings-clubs-8b6c8bd8",
-					"company": "MS Vacances Campings & Clubs",
-					"title": "Stage Réceptionniste (H/F)",
-					"city": "Biscarrosse, New Aquitaine",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": "€4.35",
 					"posted": "2026-12-16",
 					"category": "other"
 				},
@@ -36398,17 +36372,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "stage-ai-low-code-no-code-product-builder-saegus-bb58f205",
-					"company": "Saegus",
-					"title": "Stage - AI & Low-Code / No-Code Product Builder",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "stage-bouwkunde-regio-zwolle-dura-vermeer-7bd20cbb",
 					"company": "Dura Vermeer",
 					"title": "Stage Bouwkunde - regio Zwolle",
@@ -38994,6 +38957,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "pr-intern-team-lewis-d9244139",
+					"company": "TEAM LEWIS",
+					"title": "PR Intern",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": "€400",
+					"posted": "2026-12-14",
+					"category": "marketing"
+				},
+				{
 					"slug": "final-year-internship-data-scientist-ai-consultant-sia-2a80b77f",
 					"company": "Sia",
 					"title": "Final year internship - Data Scientist & AI Consultant",
@@ -39025,17 +38999,6 @@
 					"salary": null,
 					"posted": "2026-12-14",
 					"category": "operations"
-				},
-				{
-					"slug": "stage-hr-people-culture-administrator-primark-f033bb38",
-					"company": "Primark",
-					"title": "Stage HR - People & Culture Administrator",
-					"city": "Casamassima, Apulia",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": "€900",
-					"posted": "2026-12-14",
-					"category": "other"
 				},
 				{
 					"slug": "internship-valuations-rotterdam-colliers-international-emea-f000c3e3",
@@ -41073,17 +41036,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "intern-online-assistant-estee-lauder-6600c36a",
-					"company": "Estée Lauder",
-					"title": "Intern Online Assistant",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
-				},
-				{
 					"slug": "intern-online-assistant-estee-lauder-companies-e0bfb1cf",
 					"company": "Estée Lauder Companies",
 					"title": "Intern Online Assistant",
@@ -41489,9 +41441,205 @@
 					"salary": null,
 					"posted": "2026-12-11",
 					"category": "other"
+				},
+				{
+					"slug": "sales-excellence-elite-intern-remote-esp-crowdstrike-israel-rd-ltd-54df98fc",
+					"company": "CrowdStrike Israel RD Ltd",
+					"title": "Sales Excellence Elite Intern (Remote, ESP)",
+					"city": "Barcelona, Catalonia",
+					"country_code": "ES",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other"
+				},
+				{
+					"slug": "stage-5-mois-optimisation-et-developpement-des-procedes-sanofi-healthcare-india-d8bfcc9e",
+					"company": "Sanofi Healthcare India Private Limited",
+					"title": "stage 5 mois - optimisation et développement des procédés chimiques",
+					"city": "Montpellier, Occitanie",
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other"
+				},
+				{
+					"slug": "quality-assurance-engineering-intern-ge-medical-systems-polska-sp-z-d91e6ae4",
+					"company": "GE Medical Systems Polska Sp. z o.o.",
+					"title": "Quality Assurance Engineering Intern",
+					"city": null,
+					"country_code": "HU",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "cvis-finance-intern-commercial-product-strategic-initiatives-ge-medical-systems-polska-sp-z-46d3b2f6",
+					"company": "GE Medical Systems Polska Sp. z o.o.",
+					"title": "CVIS Finance Intern – Commercial, Product & Strategic Initiatives / Stage en Finance CVIS – Finance commerciale, Finance produit et Projets…",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "finance"
+				},
+				{
+					"slug": "stage-laboratoire-metrologie-cem-valeo-a6cce81a",
+					"company": "Valeo",
+					"title": "Stage - Laboratoire Métrologie CEM",
+					"city": "Étaples, Hauts-de-France",
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other"
+				},
+				{
+					"slug": "platne-praktyki-audyt-finansowy-pwc-fd2ddbc5",
+					"company": "PwC",
+					"title": "Płatne praktyki | Audyt Finansowy",
+					"city": "Katowice, Silesia",
+					"country_code": "PL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other"
+				},
+				{
+					"slug": "becario-de-direccion-tecnica-y-operaciones-farmaceuticas-amerisourcebergen-drug-11157168",
+					"company": "AmerisourceBergen Drug Corporation",
+					"title": "Becario de Dirección Técnica y Operaciones Farmacéuticas",
+					"city": "Barcelona, Catalonia",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "operations"
+				},
+				{
+					"slug": "becario-de-calidad-farmaceutica-y-mejora-de-procesos-gmp-gdp-amerisourcebergen-drug-3d3d93b9",
+					"company": "AmerisourceBergen Drug Corporation",
+					"title": "Becario de Calidad Farmacéutica y Mejora de Procesos (GMP/GDP)",
+					"city": null,
+					"country_code": "ES",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "technical-sales-engineering-intern-texas-instruments-a37271bb",
+					"company": "Texas Instruments",
+					"title": "Technical Sales Engineering Intern",
+					"city": "Kista, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stage-business-analyst-odoo-asnieres-sur-seine-smile-82353ba6",
+					"company": "Smile",
+					"title": "Stage - Business Analyst Odoo - Asnières-sur-Seine",
+					"city": "Asnières-sur-Seine, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "earned-media-intern-estee-lauder-ace9a89f",
+					"company": "Estée Lauder",
+					"title": "Earned Media Intern",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stagiaire-usp-stage-en-bioproduction-6-mois-abbvie-7536d329",
+					"company": "AbbVie",
+					"title": "Stagiaire USP - Stage en Bioproduction 6 mois",
+					"city": "Martillac",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stagiaire-usp-stage-en-bioproduction-6-mois-abbvie-5657a2a1",
+					"company": "AbbVie",
+					"title": "Stagiaire USP - Stage en Bioproduction 6 mois",
+					"city": "Martillac",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stage-retail-jysk-e0701ebc",
+					"company": "JYSK",
+					"title": "Stage Retail",
+					"city": "Kampen, Overijssel",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": "€250",
+					"posted": "2026-12-16",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stage-receptionniste-h-f-ms-vacances-campings-clubs-8b6c8bd8",
+					"company": "MS Vacances Campings & Clubs",
+					"title": "Stage Réceptionniste (H/F)",
+					"city": "Biscarrosse, New Aquitaine",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€4.35",
+					"posted": "2026-12-16",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stage-ai-low-code-no-code-product-builder-saegus-bb58f205",
+					"company": "Saegus",
+					"title": "Stage - AI & Low-Code / No-Code Product Builder",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "software-engineering",
+					"closed_at": "2026-12-18"
+				},
+				{
+					"slug": "stage-hr-people-culture-administrator-primark-f033bb38",
+					"company": "Primark",
+					"title": "Stage HR - People & Culture Administrator",
+					"city": "Casamassima, Apulia",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": "€900",
+					"posted": "2026-12-14",
+					"category": "other",
+					"closed_at": "2026-12-18"
+				},
 				{
 					"slug": "stage-saison-estivale-etage-assistant-e-gouvernant-e-relais-chateaux-36c6ff61",
 					"company": "Relais & Châteaux",
