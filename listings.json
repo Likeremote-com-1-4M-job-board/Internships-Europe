@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-19T05:16:41.918Z",
-		"hash": "fe2f0246f96ac714821799364fe792bbc1729bd4500b24dc1d4f52ac9be3c76c",
-		"open_total": 9591,
+		"generated_at": "2026-12-19T12:14:21.386Z",
+		"hash": "82e2896b86bdbc8f0321218ace67e2dbf3632b4e9df6715b51f0af6e7631dd4c",
+		"open_total": 9567,
 		"regions": {
 			"uk": {
-				"feed_count": 540,
-				"listed": 540,
+				"feed_count": 538,
+				"listed": 538,
 				"closed": 533
 			},
 			"de": {
-				"feed_count": 2528,
+				"feed_count": 2519,
 				"listed": 1000,
 				"closed": 590
 			},
 			"eu": {
-				"feed_count": 6523,
+				"feed_count": 6510,
 				"listed": 1000,
 				"closed": 584
 			}
@@ -5942,28 +5942,6 @@
 					"salary": null,
 					"posted": "2026-10-20",
 					"category": "marketing"
-				},
-				{
-					"slug": "2027-summer-internship-intellectual-property-analyst-74e9d007",
-					"company": "PA Consulting",
-					"title": "2027 Summer Internship - Intellectual Property Analyst - Cambridge",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "other"
-				},
-				{
-					"slug": "ai-technology-phd-research-internship-60788f88",
-					"company": "Graphcore",
-					"title": "AI Technology PhD Research Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "software-engineering"
 				}
 			],
 			"closed": [

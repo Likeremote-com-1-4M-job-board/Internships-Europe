@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-295 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+294 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -131,7 +131,6 @@
 | **Plexus Corp.** | Intern - Embedded Software Engineering | 🇬🇧 United Kingdom | — | On-site | Oct 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-embedded-software-engineering-719c44a7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Nvidia** | Software Intern - Embedded Systems 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-intern-embedded-systems-2027-3d47e868?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Verisk** | Year-Long Internship 2027 - Software Engineering Intern | 🇬🇧 United Kingdom | — | Hybrid | Oct 21 | 🔒 |
-| **Graphcore** | AI Technology PhD Research Internship | 🇬🇧 United Kingdom | — | On-site | Oct 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-technology-phd-research-internship-60788f88?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Graphcore** | Software Engineering Summer Intern, Drivers and Utilities 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |
 | **Graphcore** | Cloud Platform Summer Intern 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |
 | **Tencent** | Generative AI Research Intern | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |

@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,568 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,567 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -571,7 +571,6 @@
 | **Meta** | Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD) | 🇬🇧 United Kingdom | — | On-site | Oct 21 | 🔒 |
 | **Meta** | Research Intern - Self-Improving Agentic Systems and AI Research Agents | 🇬🇧 United Kingdom | — | On-site | Oct 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/research-intern-self-improving-agentic-systems-and-ai-9345cf11?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Texas Instruments** | Technical Sales Engineering Intern - Guildford &amp; Manchester, United Kingdom | 🇬🇧 United Kingdom | — | On-site | Oct 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/technical-sales-engineering-intern-guildford-manchester-e208d01a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **PA Consulting** | 2027 Summer Internship - Intellectual Property Analyst - Cambridge | 🇬🇧 United Kingdom | — | On-site | Oct 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-internship-intellectual-property-analyst-74e9d007?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Google** | Account Executive, MBA Intern, 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |
 | **BAE Systems** | Industrial Engineering Intern - Systems Focus, Summer 2027 | 🇬🇧 United Kingdom | 50k–69k | On-site | Oct 20 | 🔒 |
 | **Bosch Group** | Steering Virtual Testing Intern - VM | 🇬🇧 United Kingdom | — | On-site | Oct 20 | 🔒 |
@@ -1103,7 +1102,7 @@ Showing the newest 462 of 1,015; the full list is in [listings.json](listings.js
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 462 of 1,023; the full list is in [listings.json](listings.json).
+Showing the newest 463 of 1,023; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,5 +1568,6 @@ Showing the newest 462 of 1,023; the full list is in [listings.json](listings.js
 | **REXEL** | Stage Venditore Interno | 🇮🇹 Milan, Lombardy | €700 | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-venditore-interno-rexel-7cea188a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SISLEY** | Assistant Relation Presse et Influence France H/F - Stage H/F | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/assistant-relation-presse-et-influence-france-h-f-stage-h-f-sisley-382572e6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Akuo** | Stage Gestion de Produit IT et Business Analyst | 🇫🇷 Paris, Île-de-France | — | Hybrid | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-gestion-de-produit-it-et-business-analyst-akuo-3578af8a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Red Bull** | Internship International Off Premise Field Sales | 🇦🇹 Elsbethen, Salzburg | €2.2k | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-international-off-premise-field-sales-red-bull-b4ba24be?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).
