@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-19T17:10:13.985Z",
-		"hash": "7c3dc63e5f6c5af7b6176b91bbf7380518e75b1cffbbe3a4ae8a49a5280964f7",
-		"open_total": 9574,
+		"generated_at": "2026-12-19T21:21:55.877Z",
+		"hash": "6b42676a0014659211d93ba9bb42e8ae8e2833a1b38e731ce7e496422bfe3866",
+		"open_total": 9568,
 		"regions": {
 			"uk": {
-				"feed_count": 543,
-				"listed": 543,
-				"closed": 542
+				"feed_count": 540,
+				"listed": 540,
+				"closed": 545
 			},
 			"de": {
-				"feed_count": 2554,
+				"feed_count": 2553,
 				"listed": 1000,
-				"closed": 613
+				"closed": 624
 			},
 			"eu": {
-				"feed_count": 6477,
+				"feed_count": 6475,
 				"listed": 1000,
-				"closed": 604
+				"closed": 614
 			}
 		}
 	},
@@ -125,17 +125,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "onsite-enablement-industrial-placement-ventana-medical-systems-inc-a8822c1d",
-					"company": "Ventana Medical Systems, Inc.",
-					"title": "Onsite Enablement - Industrial Placement",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "clinical-research-intern-imsh-tech-sol-egypt-l-l-c-eg71-3185e88e",
 					"company": "IMSH Tech Sol Egypt L.L.C (EG71)",
 					"title": "Clinical Research Intern",
@@ -195,17 +184,6 @@
 					"company": "Roche",
 					"title": "Onsite Enablement - Industrial Placement",
 					"city": "Motherwell, Scotland",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "onsite-enablement-industrial-placement-roche-dd2f656b",
-					"company": "Roche",
-					"title": "Onsite Enablement - Industrial Placement",
-					"city": "Welwyn",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -1847,17 +1825,6 @@
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-08",
-					"category": "other"
-				},
-				{
-					"slug": "risk-compliance-placement-programme-the-tjx-companies-inc-2fdc59a5",
-					"company": "The TJX Companies, Inc.",
-					"title": "Risk & Compliance Placement Programme",
-					"city": "Watford, England",
-					"country_code": "UK",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-08",
 					"category": "other"
@@ -6000,6 +5967,42 @@
 				}
 			],
 			"closed": [
+				{
+					"slug": "onsite-enablement-industrial-placement-ventana-medical-systems-inc-a8822c1d",
+					"company": "Ventana Medical Systems, Inc.",
+					"title": "Onsite Enablement - Industrial Placement",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "onsite-enablement-industrial-placement-roche-dd2f656b",
+					"company": "Roche",
+					"title": "Onsite Enablement - Industrial Placement",
+					"city": "Welwyn",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "risk-compliance-placement-programme-the-tjx-companies-inc-2fdc59a5",
+					"company": "The TJX Companies, Inc.",
+					"title": "Risk & Compliance Placement Programme",
+					"city": "Watford, England",
+					"country_code": "UK",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-08",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
 				{
 					"slug": "operations-intern-london-uber-42503562",
 					"company": "Uber",
@@ -12542,17 +12545,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "praktikant-w-m-d-energiewende-wasserstoff-innovative-drees-sommer-se-7104975d",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant (w/m/d) Energiewende, Wasserstoff & innovative Geschäftsmodelle",
-					"city": "Hamburg, Hamburg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€2,000 – €2,600",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "marketing-intern-french-speaker-emma-the-sleep-company-b3ccfa50",
 					"company": "Emma – The Sleep Company",
 					"title": "Marketing Intern - (French Speaker)",
@@ -12839,32 +12831,10 @@
 					"category": "other"
 				},
 				{
-					"slug": "praktikant-w-m-d-facility-management-gebaudetechnik-drees-sommer-se-6cf446ea",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant (w/m/d) Facility Management Gebäudetechnik",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€2,000 – €2,600",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-e30842c6",
 					"company": "Drees & Sommer SE",
 					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
 					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€2,000 – €2,600",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-3930f2a4",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
-					"city": "Magdeburg, Saxony-Anhalt",
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": "€2,000 – €2,600",
@@ -12967,17 +12937,6 @@
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-2e1f56cc",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
-					"city": "Hannover, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€2,000 – €2,600",
 					"posted": "2026-12-18",
 					"category": "other"
 				},
@@ -13162,17 +13121,6 @@
 					"company": "Drees & Sommer SE",
 					"title": "Praktikant (w/m/d) HR Recruiting",
 					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€2,000 – €2,600",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-9d3197a6",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
-					"city": "Leipzig, Saxony",
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": "€2,000 – €2,600",
@@ -13398,6 +13346,94 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
+				},
+				{
+					"slug": "werkstudent-product-management-x-w-m-sartorius-corporation-c46961af",
+					"company": "Sartorius Corporation",
+					"title": "Werkstudent Product Management (x|w|m)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-projektmanagement-baulogistik-m-w-d-zeppelin-rental-osterreich-98c3e9b8",
+					"company": "Zeppelin Rental Österreich GmbH Co. KG",
+					"title": "Werkstudent Projektmanagement Baulogistik (m/w/d)",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "aushilfe-minijob-werkstudent-w-m-d-autovermietung-europcar-e7be2790",
+					"company": "Europcar",
+					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
+					"city": "Oldenburg, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "social-media-intern-fabletics-c604ff02",
+					"company": "Fabletics",
+					"title": "Social Media Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
+				},
+				{
+					"slug": "influencer-relations-intern-fabletics-db8a8e8a",
+					"company": "Fabletics",
+					"title": "Influencer Relations Intern",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
+				},
+				{
+					"slug": "pharmaziepraktikum-formulation-development-m-w-d-elanco-us-inc-55f809c1",
+					"company": "Elanco US Inc.",
+					"title": "Pharmaziepraktikum Formulation Development (m/w/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-praktikant-m-w-d-bau-und-projektleitung-goldbeck-7b302e12",
+					"company": "Goldbeck",
+					"title": "Werkstudent / Praktikant (m/w/d) Bau- und Projektleitung schlüsselfertiger Hochbau",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-d-m-w-im-bereich-interne-kommunikation-arianegroup-sas-15d63492",
+					"company": "ArianeGroup SAS",
+					"title": "Praktikant (d/m/w) im Bereich interne Kommunikation",
+					"city": "Taufkirchen, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
 				},
 				{
 					"slug": "praktikum-biotechnologisches-downstream-processing-von-bayer-4bcc2781",
@@ -13653,6 +13689,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-w-m-d-personalentwicklung-schwerpunkt-rhenus-804eb65f",
+					"company": "Rhenus",
+					"title": "Werkstudent (w/m/d) People & Talent Development - Schwerpunkt Eignungsdiagnostik",
+					"city": "Hilden, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "com-neura-robotics-gmbh-7102f256-c869-4fe3-84b8-31c47ba56106-2909153b",
 					"company": "Neura Robotics",
 					"title": "Growth Strategy Intern (Mensch)",
@@ -13670,6 +13717,17 @@
 					"city": null,
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "quarters-internship-color-materials-design-footwear-r43510-1-6b228c4f",
+					"company": "PUMA SE",
+					"title": "Internship Color & Materials Design Footwear",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -13695,6 +13753,28 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
+				},
+				{
+					"slug": "w-d-architektur-sales-fr-moderne-wohnbauten-jobreq-002096-1-5b354c35",
+					"company": "Goldbeck",
+					"title": "Werkstudent (m/w/d) Architektur & Sales für moderne Wohnbauten",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "s-job-gtersloh-praktikum-brand-campaign-insights-m-w-d-r4379-01a07f3a",
+					"company": "Miele",
+					"title": "Praktikum Brand & Campaign Insights (m/w/d)",
+					"city": "Gütersloh, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
 				},
 				{
 					"slug": "praktikant-innen-m-w-d-dusseldorf-clifford-chance-dfedee22",
@@ -14049,17 +14129,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "working-student-finance-controlling-accounting-m-f-d-bertelsmann-jobs-da1a8952",
-					"company": "Bertelsmann-Jobs",
-					"title": "Working Student Finance, Controlling & Accounting (m/f/d)",
-					"city": "Verl, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
 					"slug": "praktikum-im-bereich-feldversuche-warmepumpe-bosch-group-90f23352",
 					"company": "Bosch Group",
 					"title": "Praktikum im Bereich Feldversuche Wärmepumpe",
@@ -14385,17 +14454,6 @@
 					"city": "Hannover, Lower Saxony",
 					"country_code": "DE",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "aushilfe-minijob-werkstudent-w-m-d-autovermietung-europcar-3d3b891c",
-					"company": "Europcar",
-					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
-					"city": "Köln, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
@@ -15961,17 +16019,6 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "finance"
-				},
-				{
-					"slug": "working-student-digital-transformation-ai-rohm-haas-chemicals-llc-71d2a9d6",
-					"company": "ROHM HAAS CHEMICALS LLC",
-					"title": "Working Student Digital Transformation & AI",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "working-student-f-m-d-robotics-networking-nxp-usa-inc-d40662cb",
@@ -19098,17 +19145,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "werkstudent-p-8a-systems-engineering-w-m-d-hensoldt-22ed62db",
-					"company": "Hensoldt",
-					"title": "Werkstudent P-8A Systems Engineering (w/m/d)",
-					"city": "Fürstenfeldbruck, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
-				},
-				{
 					"slug": "sechsmonatiges-praktikum-mit-schwerpunkt-erwachsenenbildung-roche-3fdfcdd4",
 					"company": "Roche",
 					"title": "Sechsmonatiges Praktikum mit Schwerpunkt Erwachsenenbildung (m/w/d)",
@@ -20510,17 +20546,6 @@
 					"company": "Bosch Group",
 					"title": "Praktikum im Sondermaschinenbau – Konstruktion und Entwicklung",
 					"city": "Immenstadt im Allgäu, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-09",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-werkstudent-w-m-d-terminplanung-lean-construction-drees-sommer-se-76c1e046",
-					"company": "Drees & Sommer SE",
-					"title": "Praktikant/Werkstudent (w/m/d) Terminplanung & Lean Construction Management",
-					"city": "Leipzig, Saxony",
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
@@ -22288,17 +22313,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "praktikum-im-projekteinkauf-bosch-group-9ffbc1ee",
-					"company": "Bosch Group",
-					"title": "Praktikum im Projekteinkauf",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
 					"slug": "werkstudent-chemical-engineering-in-power-electronics-w-m-infineon-7990f62f",
 					"company": "Infineon",
 					"title": "Werkstudent - Chemical Engineering in Power Electronics (w/m/div)",
@@ -23496,20 +23510,141 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "internship-in-robotics-flexible-automation-platform-f-m-x-28f2fee3",
-					"company": "Carl Zeiss, Inc.",
-					"title": "Internship in Robotics – Flexible Automation Platform (f/m/x)",
-					"city": "Oberkochen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "praktikant-w-m-d-energiewende-wasserstoff-innovative-drees-sommer-se-7104975d",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant (w/m/d) Energiewende, Wasserstoff & innovative Geschäftsmodelle",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€2,000 – €2,600",
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikant-w-m-d-facility-management-gebaudetechnik-drees-sommer-se-6cf446ea",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant (w/m/d) Facility Management Gebäudetechnik",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€2,000 – €2,600",
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-3930f2a4",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
+					"city": "Magdeburg, Saxony-Anhalt",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€2,000 – €2,600",
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-2e1f56cc",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
+					"city": "Hannover, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€2,000 – €2,600",
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikant-w-m-d-baumanagement-grossbaustelle-in-lingen-drees-sommer-se-9d3197a6",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€2,000 – €2,600",
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "working-student-finance-controlling-accounting-m-f-d-bertelsmann-jobs-da1a8952",
+					"company": "Bertelsmann-Jobs",
+					"title": "Working Student Finance, Controlling & Accounting (m/f/d)",
+					"city": "Verl, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "finance",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "aushilfe-minijob-werkstudent-w-m-d-autovermietung-europcar-3d3b891c",
+					"company": "Europcar",
+					"title": "Aushilfe / Minijob / Werkstudent (w/m/d) Autovermietung",
+					"city": "Köln, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "working-student-digital-transformation-ai-rohm-haas-chemicals-llc-71d2a9d6",
+					"company": "ROHM HAAS CHEMICALS LLC",
+					"title": "Working Student Digital Transformation & AI",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "software-engineering",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "werkstudent-p-8a-systems-engineering-w-m-d-hensoldt-22ed62db",
+					"company": "Hensoldt",
+					"title": "Werkstudent P-8A Systems Engineering (w/m/d)",
+					"city": "Fürstenfeldbruck, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikant-werkstudent-w-m-d-terminplanung-lean-construction-drees-sommer-se-76c1e046",
+					"company": "Drees & Sommer SE",
+					"title": "Praktikant/Werkstudent (w/m/d) Terminplanung & Lean Construction Management",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-09",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "praktikum-im-projekteinkauf-bosch-group-9ffbc1ee",
+					"company": "Bosch Group",
+					"title": "Praktikum im Projekteinkauf",
+					"city": "Stuttgart, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
 				{
 					"slug": "working-student-m-f-d-data-management-international-project-eurofins-c5095720",
 					"company": "Eurofins",
@@ -31267,17 +31402,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "mbo-stagiair-e-allround-laborant-eurofins-6c009bf0",
-					"company": "Eurofins",
-					"title": "MBO Stagiair(e) Allround Laborant",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "mlo-stage-chemisch-fysisch-analist-eurofins-0d0ecb44",
 					"company": "Eurofins",
 					"title": "MLO Stage Chemisch Fysisch Analist",
@@ -31634,17 +31758,6 @@
 					"company": "Rydge",
 					"title": "Élève-Avocat Stagiaire Droit Fiscal F/H",
 					"city": "Angers, Pays de la Loire",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "eleve-avocat-stagiaire-droit-fiscal-f-h-rydge-5876517b",
-					"company": "Rydge",
-					"title": "Élève-Avocat Stagiaire Droit Fiscal F/H",
-					"city": "Rennes, Brittany",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
@@ -32103,6 +32216,149 @@
 					"category": "marketing"
 				},
 				{
+					"slug": "demand-planning-intern-chep-do-brasil-ltda-c8f8bf2b",
+					"company": "CHEP do Brasil Ltda",
+					"title": "Demand Planning Intern",
+					"city": "Warsaw, Mazovia",
+					"country_code": "PL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "hbo-wo-stagiair-content-ops-specialist-digitale-content-nn-zivotni-pojistovna-n-v-4550bf57",
+					"company": "NN Životní pojišťovna N.V.",
+					"title": "HBO/WO Stagiair Content(Ops) Specialist / Digitale Content",
+					"city": "The Hague, South Holland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
+				},
+				{
+					"slug": "internship-ing-financial-services-llc-0ebbe0e1",
+					"company": "ING Financial Services LLC",
+					"title": "Internship",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "staz-z-lwem-w-w-zespole-wsparcia-rachunkowosci-i-ing-financial-services-llc-0999717f",
+					"company": "ING Financial Services LLC",
+					"title": "Staż z Lwem w w zespole Wsparcia Rachunkowości i Raportowania Finansowego",
+					"city": null,
+					"country_code": "PL",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "fec-i-internship-ing-financial-services-llc-db070193",
+					"company": "ING Financial Services LLC",
+					"title": "FEC &I Internship",
+					"city": null,
+					"country_code": "BE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "staz-z-lwem-w-zespole-hr-controlling-ing-financial-services-llc-129b02be",
+					"company": "ING Financial Services LLC",
+					"title": "Staż z Lwem w Zespole HR Controlling",
+					"city": null,
+					"country_code": "PL",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
+				},
+				{
+					"slug": "intern-for-client-services-uk-team-ing-financial-services-llc-569307c0",
+					"company": "ING Financial Services LLC",
+					"title": "Intern for Client Services UK team",
+					"city": "Bratislava, Bratislava",
+					"country_code": "SK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "msc-internship-financial-markets-quantitative-analytics-ing-financial-services-llc-85a1e5d0",
+					"company": "ING Financial Services LLC",
+					"title": "MSc Internship Financial Markets | Quantitative Analytics",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
+				},
+				{
+					"slug": "account-payable-intern-essity-503d49a8",
+					"company": "Essity",
+					"title": "Account Payable Intern",
+					"city": "Lisbon, Lisbon",
+					"country_code": "PT",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
+				},
+				{
+					"slug": "campus-internship-2027-research-development-rohm-haas-chemicals-llc-80851801",
+					"company": "ROHM HAAS CHEMICALS LLC",
+					"title": "Campus Internship 2027 - Research & Development",
+					"city": "Terneuzen, Zeeland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "intern-supply-chain-prysmian-cables-and-systems-cf6fa67e",
+					"company": "Prysmian Cables and Systems Usa LLC",
+					"title": "Intern - Supply Chain",
+					"city": "Albertslund, Capital",
+					"country_code": "DK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "operations"
+				},
+				{
+					"slug": "quality-management-system-intern-prysmian-cables-and-systems-f0a2af35",
+					"company": "Prysmian Cables and Systems Usa LLC",
+					"title": "Quality Management System Intern",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "stage-conseiller-de-vente-h-f-x-35h-la-valentine-swarovski-retail-ventures-2aae02f5",
+					"company": "Swarovski Retail Ventures",
+					"title": "Stage - Conseiller de Vente (H/F/X) 35H - La Valentine",
+					"city": "Marseille, Provence-Alpes-Côte d'Azur",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "internship-dezvoltarea-si-automatizarea-bazelor-de-date-cu-renault-argentina-s-a-fb386959",
 					"company": "Renault Argentina S.A.",
 					"title": "[Internship] Dezvoltarea și automatizarea bazelor de date cu rezultate din măsurători și simulări numerice (F/M)",
@@ -32378,17 +32634,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "stagiaire-ingenieur-developpement-produit-valeo-e431cf82",
-					"company": "Valeo",
-					"title": "Stagiaire Ingénieur développement produit",
-					"city": "Angers, Pays de la Loire",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "stazysta-w-dziale-vps-valeo-482f02aa",
 					"company": "Valeo",
 					"title": "Stażysta w Dziale VPS",
@@ -32445,17 +32690,6 @@
 				},
 				{
 					"slug": "intern-global-life-sciences-solutions-cbdeae03",
-					"company": "Global Life Sciences Solutions Operations UK Ltd",
-					"title": "Intern",
-					"city": "Umeå, Västerbotten",
-					"country_code": "SE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "intern-global-life-sciences-solutions-11c3386d",
 					"company": "Global Life Sciences Solutions Operations UK Ltd",
 					"title": "Intern",
 					"city": "Umeå, Västerbotten",
@@ -33027,6 +33261,28 @@
 					"category": "other"
 				},
 				{
+					"slug": "business-administration-project-management-internship-euv-2f46af23",
+					"company": "ASML",
+					"title": "Business Administration | Project Management internship: EUV Program Management Office",
+					"city": "Veldhoven, North Brabant",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "software-engineering-intern-rijeka-7fae20a0",
+					"company": "Infobip Paraguay",
+					"title": "Software Engineering Intern - Rijeka",
+					"city": "Rijeka, Primorje-Gorski Kotar",
+					"country_code": "HR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "stagiaire-valuation-advisory-hotels-hospitality-h-f-c07ff6cc",
 					"company": "SAU-JLL Saudi Arabia",
 					"title": "Stagiaire | Valuation Advisory Hotels & Hospitality H/F",
@@ -33104,6 +33360,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "internship-it-information-security-f295a428",
+					"company": "Hunkemöller Deutschland B.V. Co. KG",
+					"title": "Internship IT - Information Security",
+					"city": null,
+					"country_code": "NL",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "employment-channel-job-madrid-beca-de-planificacin-20098097-eae17416",
 					"company": "ACCIONA ESCO SLU",
 					"title": "Beca de Planificación",
@@ -33126,6 +33393,28 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "om-jobs-and-careers-job-eindhoven-data-analyst-intern-366375-d0aeb40a",
+					"company": "Signify",
+					"title": "Data Analyst Intern",
+					"city": "Eindhoven, North Brabant",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "com-coca-cola-careers-job-italy-milan-legal-intern-r-146785-be781f76",
+					"company": "The Coca-Cola Company",
+					"title": "Legal Intern",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "f-de-projet-digitalisation-mthodes-stage-tfe-f-h-jr2026-4824-cef5b9ce",
 					"company": "EIFFAGE CONSTRUCTION LORRAINE",
 					"title": "Chef de Projet Digitalisation & Méthodes - Stage TFE - F/H",
@@ -33135,6 +33424,17 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
+				},
+				{
+					"slug": "s-richelieu-stagiaire-leveraged-finance-h-f-x-req-10121751-2-9f76b4ac",
+					"company": "ING Financial Services LLC",
+					"title": "Stagiaire Leveraged Finance H/F/X",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
 				},
 				{
 					"slug": "varese-cascina-costa-eli-stage-transmission-analyst-r0032634-01a07f2f",
@@ -33366,17 +33666,6 @@
 					"salary": "€820",
 					"posted": "2026-12-17",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "global-product-supply-finance-data-analytics-intern-santen-a020b5d0",
-					"company": "Santen",
-					"title": "Global Product Supply Finance & Data Analytics Intern",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
 				},
 				{
 					"slug": "werkstudent-w-m-d-human-resources-drees-sommer-se-d83597ae",
@@ -34611,17 +34900,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "stage-conseiller-de-vente-h-f-x-35h-plan-de-campagne-swarovski-retail-ventures-d1de4c6d",
-					"company": "Swarovski Retail Ventures",
-					"title": "Stage - Conseiller de Vente (H/F/X) 35H - Plan de Campagne",
-					"city": "Cabriès, Provence-Alpes-Côte d'Azur",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "stage-supply-chain-prysmian-cables-and-systems-c8e1dea8",
 					"company": "Prysmian Cables and Systems Usa LLC",
 					"title": "Stage Supply Chain",
@@ -34956,17 +35234,6 @@
 					"company": "Sanofi Healthcare India Private Limited",
 					"title": "internship 6 months biomarker data sciences",
 					"city": "Vitry-sur-Seine, Île-de-France",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "conseiller-ere-de-vente-stage-usa-pvh-retail-stores-llc-d0112e00",
-					"company": "USA-PVH RETAIL STORES LLC",
-					"title": "Conseiller.ère de vente - Stage",
-					"city": null,
 					"country_code": "FR",
 					"work_mode": null,
 					"salary": null,
@@ -35453,17 +35720,6 @@
 					"city": "Buc, Île-de-France",
 					"country_code": "FR",
 					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "stage-assistant-commercial-grands-comptes-lifestyle-h-f-f2b222f8",
-					"company": "PUMA SE",
-					"title": "STAGE - ASSISTANT COMMERCIAL GRANDS COMPTES LIFESTYLE H/F",
-					"city": "Strasbourg, Grand Est",
-					"country_code": "FR",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
@@ -36982,17 +37238,6 @@
 					"city": "Letterkenny, Ulster",
 					"country_code": "IE",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "stage-laboratoire-controle-qualite-sartorius-corporation-6259c667",
-					"company": "Sartorius Corporation",
-					"title": "Stage - Laboratoire Contrôle Qualité",
-					"city": "Cergy, Île-de-France",
-					"country_code": "FR",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
@@ -39506,17 +39751,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "innovation-management-datascience-internship-innovation-asml-c8c84102",
-					"company": "ASML",
-					"title": "Innovation Management | Datascience internship: innovation partnerships & incentives",
-					"city": "Veldhoven, North Brabant",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "other"
-				},
-				{
 					"slug": "cs27-stage-bac-5-charge-e-de-communication-interne-et-renault-argentina-s-a-1c08a651",
 					"company": "Renault Argentina S.A.",
 					"title": "CS27 - Stage - Bac+5 - Chargé(e) de communication interne et événementielle — Intelligence artificielle (H/F)",
@@ -41770,108 +42004,129 @@
 					"salary": null,
 					"posted": "2026-12-14",
 					"category": "other"
+				}
+			],
+			"closed": [
+				{
+					"slug": "mbo-stagiair-e-allround-laborant-eurofins-6c009bf0",
+					"company": "Eurofins",
+					"title": "MBO Stagiair(e) Allround Laborant",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
 				{
-					"slug": "internship-global-capital-markets-ing-financial-services-llc-c4aa7987",
-					"company": "ING Financial Services LLC",
-					"title": "Internship - Global Capital Markets",
+					"slug": "eleve-avocat-stagiaire-droit-fiscal-f-h-rydge-5876517b",
+					"company": "Rydge",
+					"title": "Élève-Avocat Stagiaire Droit Fiscal F/H",
+					"city": "Rennes, Brittany",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "stagiaire-ingenieur-developpement-produit-valeo-e431cf82",
+					"company": "Valeo",
+					"title": "Stagiaire Ingénieur développement produit",
+					"city": "Angers, Pays de la Loire",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "intern-global-life-sciences-solutions-11c3386d",
+					"company": "Global Life Sciences Solutions Operations UK Ltd",
+					"title": "Intern",
+					"city": "Umeå, Västerbotten",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "global-product-supply-finance-data-analytics-intern-santen-a020b5d0",
+					"company": "Santen",
+					"title": "Global Product Supply Finance & Data Analytics Intern",
 					"city": "Amsterdam, North Holland",
 					"country_code": "NL",
 					"work_mode": "Hybrid",
 					"salary": null,
-					"posted": "2026-12-14",
-					"category": "finance"
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
 				{
-					"slug": "staz-z-lwem-w-centrum-bankowosci-biznesowej-ing-financial-services-llc-98f1c2e6",
-					"company": "ING Financial Services LLC",
-					"title": "Staż z Lwem w Centrum Bankowości Biznesowej",
-					"city": null,
-					"country_code": "PL",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "finance"
-				},
-				{
-					"slug": "tax-intern-ds-smith-plc-cb0c2870",
-					"company": "DS Smith Plc",
-					"title": "TAX Intern",
-					"city": "Kraków, Lesser Poland",
-					"country_code": "PL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "finance"
-				},
-				{
-					"slug": "ferialmitarbeiter-in-ferialpraktikant-in-m-w-d-swarovski-retail-ventures-b3aadf4d",
+					"slug": "stage-conseiller-de-vente-h-f-x-35h-plan-de-campagne-swarovski-retail-ventures-d1de4c6d",
 					"company": "Swarovski Retail Ventures",
-					"title": "Ferialmitarbeiter*in / Ferialpraktikant*in (m/w/d)",
-					"city": "Wattens, Tyrol",
-					"country_code": "AT",
+					"title": "Stage - Conseiller de Vente (H/F/X) 35H - Plan de Campagne",
+					"city": "Cabriès, Provence-Alpes-Côte d'Azur",
+					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-14",
-					"category": "other"
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
 				{
-					"slug": "stage-assistant-e-trade-marketing-activation-h-f-puma-se-826af474",
+					"slug": "conseiller-ere-de-vente-stage-usa-pvh-retail-stores-llc-d0112e00",
+					"company": "USA-PVH RETAIL STORES LLC",
+					"title": "Conseiller.ère de vente - Stage",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-19"
+				},
+				{
+					"slug": "stage-assistant-commercial-grands-comptes-lifestyle-h-f-f2b222f8",
 					"company": "PUMA SE",
-					"title": "STAGE - ASSISTANT(E) TRADE MARKETING & ACTIVATION H/F",
+					"title": "STAGE - ASSISTANT COMMERCIAL GRANDS COMPTES LIFESTYLE H/F",
 					"city": "Strasbourg, Grand Est",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-14",
-					"category": "marketing"
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
 				{
-					"slug": "stage-assistant-de-l-ingenieur-developpement-mecanique-h-f-intervet-international-gm-1e16afa3",
-					"company": "Intervet International Gm",
-					"title": "Stage Assistant de l'Ingénieur Développement mécanique H/F",
-					"city": "Albi, Occitanie",
+					"slug": "stage-laboratoire-controle-qualite-sartorius-corporation-6259c667",
+					"company": "Sartorius Corporation",
+					"title": "Stage - Laboratoire Contrôle Qualité",
+					"city": "Cergy, Île-de-France",
 					"country_code": "FR",
 					"work_mode": null,
 					"salary": null,
-					"posted": "2026-12-14",
-					"category": "hardware-engineering"
+					"posted": "2026-12-16",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
 				{
-					"slug": "stage-affaires-medicales-oncologie-h-f-intervet-international-gm-ddeff52c",
-					"company": "Intervet International Gm",
-					"title": "Stage Affaires médicales oncologie H/F",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "other"
-				},
-				{
-					"slug": "ocean-export-operations-intern-rhenus-920fc37b",
-					"company": "Rhenus",
-					"title": "Ocean Export Operations Intern",
-					"city": "San Bonifacio, Veneto",
-					"country_code": "IT",
+					"slug": "innovation-management-datascience-internship-innovation-asml-c8c84102",
+					"company": "ASML",
+					"title": "Innovation Management | Datascience internship: innovation partnerships & incentives",
+					"city": "Veldhoven, North Brabant",
+					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-14",
-					"category": "operations"
+					"posted": "2026-12-15",
+					"category": "other",
+					"closed_at": "2026-12-19"
 				},
-				{
-					"slug": "internship-quality-food-safety-stagair-e-compliance-en-mars-83be40b2",
-					"company": "Mars",
-					"title": "Internship - Quality & food safety stagair(e) - Compliance en Verbetering - January 2027",
-					"city": "Oud-Beijerland, South Holland",
-					"country_code": "NL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "other"
-				}
-			],
-			"closed": [
 				{
 					"slug": "ai-for-quantum-intern-h1-2027-8247c985",
 					"company": "Quandela",

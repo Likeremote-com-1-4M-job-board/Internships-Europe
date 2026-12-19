@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-147 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+146 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -227,7 +227,6 @@
 | **Vertiv** | Student Placement - Electrical &amp; Electronics Engineer | 🇮🇪 Ireland | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/student-placement-electrical-electronics-engineer-vertiv-1c139387?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Vertiv** | Student Placement Mechanical Engineering | 🇮🇪 Ireland | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/student-placement-mechanical-engineering-vertiv-5b5789c4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **WABTEC BRASIL<br>FABRICACAO E<br>MANUTENCAO DE<br>EQUIPAMENTOS LTDA** | Praktikum im Bereich Produktion (m/w/d) | 🇦🇹 St. Marienkirchen | €954 | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-bereich-produktion-m-w-d-wabtec-brasil-fabricacao-e-3fb0cbbf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Intervet<br>International Gm** | Stage Assistant de l'Ingénieur Développement mécanique H/F | 🇫🇷 Albi, Occitanie | — | — | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-assistant-de-l-ingenieur-developpement-mecanique-h-f-intervet-international-gm-1e16afa3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Thermo Fisher<br>Scientific** | Bachelor thesis - Carrier Loader Design: Usability and Manufacturability | 🇸🇪 Uppsala, Uppsala | — | On-site | Dec 14 | 🔒 |
 | **Life Technologies<br>SAS** | Bachelor thesis - Carrier Loader Design: Usability and Manufacturability | 🇸🇪 Uppsala, Uppsala | — | On-site | Dec 14 | 🔒 |
 | **Sopra Steria** | Stage - Business Analyst - Energie &amp; Telecom - Nantes | 🇫🇷 Saint-Herblain, Pays de la Loire | — | Hybrid | Dec 14 | 🔒 |
