@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-18T22:01:28.469Z",
-		"hash": "c20e92f44e57bab50703c0fe42660a9c8291e1c05732d064ffa8e480d3aef008",
-		"open_total": 9702,
+		"generated_at": "2026-12-19T05:16:41.918Z",
+		"hash": "fe2f0246f96ac714821799364fe792bbc1729bd4500b24dc1d4f52ac9be3c76c",
+		"open_total": 9591,
 		"regions": {
 			"uk": {
-				"feed_count": 547,
-				"listed": 547,
+				"feed_count": 540,
+				"listed": 540,
 				"closed": 533
 			},
 			"de": {
-				"feed_count": 2546,
+				"feed_count": 2528,
 				"listed": 1000,
 				"closed": 590
 			},
 			"eu": {
-				"feed_count": 6609,
+				"feed_count": 6523,
 				"listed": 1000,
 				"closed": 584
 			}
@@ -5963,83 +5963,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-20",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "industrial-placement-systems-engineer-1671700f",
-					"company": "Leonardo SpA",
-					"title": "Industrial Placement Systems Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "other"
-				},
-				{
-					"slug": "analog-design-engineering-intern-audio-4538c2d8",
-					"company": "Maxim Integrated Products, LLC",
-					"title": "Analog Design Engineering Intern (Audio)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "analog-design-engineering-intern-power-management-72860e5d",
-					"company": "Maxim Integrated Products, LLC",
-					"title": "Analog Design Engineering Intern (Power Management)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "software-tools-engineering-intern-6361f160",
-					"company": "Maxim Integrated Products, LLC",
-					"title": "Software Tools Engineering Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "software-engineer-intern-agent-london-2027-111c017d",
-					"company": "Sierra",
-					"title": "Software Engineer Intern, Agent (London 2027)",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "business-development-intern-f0ca1f63",
-					"company": "HPE",
-					"title": "Business Development Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-20",
-					"category": "other"
-				},
-				{
-					"slug": "software-engineer-internship-query-engines-be47f9fd",
-					"company": "Palantir Technologies",
-					"title": "Software Engineer, Internship - Query Engines",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-19",
 					"category": "software-engineering"
 				}
 			],
