@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,571 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,570 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -569,7 +569,6 @@
 | **Sulzer** | Sales and Commercial - 12 Month Internship | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **TikTok** | Business Analytics Project Intern (TikTok Shop) - 2026 Start - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **Infront** | Undergraduate Work Placement - Threshold Sports (m/f/d) 80% | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
-| **Meta** | Research Scientist Intern – Robotics, World Models &amp; Embodied AI (PhD) | 🇬🇧 United Kingdom | — | On-site | Oct 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/research-scientist-intern-robotics-world-models-embodied-ai-da51cf5f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Syngenta Group** | Digital Genomics Prediction Intern | 🇬🇧 Remote | $20–45 | Remote | Oct 21 | 🔒 |
 | **RMF Engineering,<br>Inc** | Intern/Co-Op - PA | 🇬🇧 United Kingdom | — | On-site | Oct 21 | 🔒 |
 | **Cummins** | Placement Student - Test Engineering | 🇬🇧 United Kingdom | — | On-site | Oct 21 | 🔒 |
@@ -638,7 +637,7 @@
 
 ## 🇩🇪 Germany
 
-Showing the newest 464 of 1,054; the full list is in [listings.json](listings.json).
+Showing the newest 465 of 1,054; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,10 +1105,11 @@ Showing the newest 464 of 1,054; the full list is in [listings.json](listings.js
 | **Vitos gGmbH** | Jahrespraktikant in der Behindertenhilfe (m/w/d) | 🇩🇪 Idstein, Hesse | — | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/jahrespraktikant-in-der-behindertenhilfe-m-w-d-vitos-ggmbh-2ef07796?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Vitos gGmbH** | Jahrespraktikant in der Jugendhilfe (m/w/d) | 🇩🇪 Idstein, Hesse | €2 | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/jahrespraktikant-in-der-jugendhilfe-m-w-d-vitos-ggmbh-209c1b58?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Praktikum - Projekt- &amp; Prozessmanagement | 🇩🇪 Bamberg, Bavaria | — | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-projekt-prozessmanagement-bosch-group-afcdd978?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Vitos gGmbH** | Jahrespraktikum Jugendhilfe (m/w/d) | 🇩🇪 Homberg (Efze), Hesse | €2 | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/jahrespraktikum-jugendhilfe-m-w-d-vitos-ggmbh-f73c0f7d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 462 of 1,039; the full list is in [listings.json](listings.json).
+Showing the newest 463 of 1,039; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,5 +1575,6 @@ Showing the newest 462 of 1,039; the full list is in [listings.json](listings.js
 | **Thales** | Stage – Ingénieur Amélioration des outils d’analyses multi-physiques – (H/F) | 🇫🇷 Cannes, Provence-Alpes-Côte d'Azur | — | On-site | Dec 16 | 🔒 |
 | **IMSH Tech Sol<br>Egypt L.L.C (EG71)** | Clinical Operations Intern, Site Management - Romania | 🇷🇴 Bucharest, Bucharest | — | On-site | Dec 16 | 🔒 |
 | **JYSK** | Stage Retail | 🇳🇱 Kampen, Overijssel | €250 | On-site | Dec 16 | 🔒 |
+| **MS Vacances<br>Campings &amp; Clubs** | Stage Réceptionniste (H/F) | 🇫🇷 Biscarrosse, New Aquitaine | €4.35 | On-site | Dec 16 | 🔒 |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).

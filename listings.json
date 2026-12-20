@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-20T05:05:22.297Z",
-		"hash": "0c78dbd576dfe7f518a2631d53d3f2838202eb394d41a4b2a485588bfed67c1a",
-		"open_total": 9479,
+		"generated_at": "2026-12-20T12:22:09.564Z",
+		"hash": "9fc72709ceefa4a226e6a316bf66f07813a4b4bb169e2595450dd2c1320aa52b",
+		"open_total": 9466,
 		"regions": {
 			"uk": {
-				"feed_count": 532,
-				"listed": 532,
+				"feed_count": 531,
+				"listed": 531,
 				"closed": 547
 			},
 			"de": {
-				"feed_count": 2581,
+				"feed_count": 2575,
 				"listed": 1000,
 				"closed": 626
 			},
 			"eu": {
-				"feed_count": 6366,
+				"feed_count": 6360,
 				"listed": 1000,
 				"closed": 615
 			}
@@ -5865,17 +5865,6 @@
 					"salary": null,
 					"posted": "2026-10-22",
 					"category": "finance"
-				},
-				{
-					"slug": "research-scientist-intern-robotics-world-models-embodied-ai-da51cf5f",
-					"company": "Meta",
-					"title": "Research Scientist Intern – Robotics, World Models & Embodied AI (PhD)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-21",
-					"category": "other"
 				}
 			],
 			"closed": [
