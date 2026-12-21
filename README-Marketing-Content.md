@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-197 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+200 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -23,10 +23,10 @@
 | **Abbott** | Strategic Solutions and Marketing Internship (CRM) | 🇬🇧 Remote | — | Remote | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-solutions-and-marketing-internship-crm-9bf6ff91?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Abbott** | Marketing Internship (ANI) | 🇬🇧 Maidenhead, England | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-internship-ani-e14ce0cc?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Richemont** | Branding Assistant Intern | 🇬🇧 London, England | — | Hybrid | Dec 2 | 🔒 |
-| **Thermo Fisher<br>Scientific** | EMEA Marketing Operations Intern | 🇬🇧 Paisley, Scotland | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/emea-marketing-operations-intern-thermo-fisher-scientific-f904c15f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Adobe** | 2027 Intern - PR &amp; Communications Intern | 🇬🇧 London, England | — | Hybrid | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-intern-pr-communications-intern-b8300d7f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Abbott** | Marketing Internship (ADC Commercial) | 🇬🇧 Maidenhead, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-internship-adc-commercial-17245ca9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Life Technologies<br>SAS** | EMEA Marketing Operations Intern | 🇬🇧 Paisley, Scotland | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/emea-marketing-operations-intern-a99048af?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Thermo Fisher<br>Scientific** | EMEA Marketing Operations Intern | 🇬🇧 Paisley, Scotland | — | On-site | Dec 1 | 🔒 |
 | **ATP Tour, Inc.** | Intern, Digital Marketing | 🇬🇧 London, England | — | Hybrid | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-digital-marketing-76ef17d5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cummins** | Placement Student – IT Communication Services | 🇬🇧 Peterborough, England | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-student-it-communication-services-2a5ea0d2?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Content Platform (London) | 🇬🇧 London, England | — | Hybrid | Nov 30 | 🔒 |
@@ -76,7 +76,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Clera** | 🆕 Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-content-brand-m-w-d-clera-95e551a2?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Clera** | Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-content-brand-m-w-d-clera-95e551a2?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Emma – The Sleep<br>Company** | Marketing Intern - (French Speaker) | 🇩🇪 Frankfurt am Main, Hesse | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-intern-french-speaker-emma-the-sleep-company-b3ccfa50?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Rausgegangen** | WERKSTUDENT:IN CONTENT CREATION RAUSGEGANGEN EVENTS (m/w/d) | 🇩🇪 Germany | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-content-creation-rausgegangen-events-m-w-d-0af054ee?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Praktikum im Bereich Marketing, Content Creation und Administration für Kundentrainings | 🇩🇪 Ulm, Baden-Wurttemberg | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-bereich-marketing-content-creation-und-bosch-group-b01193f5?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -186,6 +186,8 @@
 | **Clera** | Marketing Intern | 🇩🇪 Berlin, Berlin | €24k–26k | On-site | Dec 7 | 🔒 |
 | **Nintendo of Europe** | Intern PR DACH | 🇩🇪 Frankfurt am Main, Hesse | — | On-site | Dec 7 | 🔒 |
 | **Krombacher** | Praktikant / Werkstudent Marketing (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-werkstudent-marketing-m-w-d-21668752?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Proalpha Group** | Werkstudent Corporate Communications m/w/d | 🇩🇪 Germany | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-corporate-communications-m-w-d-15e06d1e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Europcar** | Werkstudent\*in Marketing &amp; Unternehmenskommunikation (w/m/d) | 🇩🇪 Hamburg, Hamburg | — | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-marketing-unternehmenskommunikation-w-m-d-d6a5c52e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Datev** | Werkstudent Marketing, Kommunikation &amp; KI in Hamburg (m/w/d) | 🇩🇪 Hamburg, Hamburg | — | On-site | Dec 4 | 🔒 |
 | **Continental Group<br>Sector ContiTech** | Pflichtpraktikum - Marketing &amp; Communications (m/w/d) - REF2196W | 🇩🇪 Weißbach, Baden-Wurttemberg | — | Hybrid | Dec 4 | 🔒 |
 | **Doctolib** | Praktikum Product Marketing (x/f/m) | 🇩🇪 Berlin, Berlin | — | Hybrid | Dec 4 | 🔒 |
@@ -299,6 +301,8 @@
 | **Max Mara Fashion<br>Group** | Visual Merchandising - Internship | 🇮🇹 Reggio nell'Emilia, Emilia-Romagna | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/visual-merchandising-internship-max-mara-fashion-group-e51ace9b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Boskalis** | Intern Communication and Content Creation | 🇳🇱 Papendrecht, South Holland | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-communication-and-content-creation-boskalis-0b6c17f9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TEAM LEWIS** | PR Intern | 🇳🇱 Amsterdam, North Holland | €400 | Hybrid | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/pr-intern-team-lewis-d9244139?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Leroy Merlin<br>Italia** | Stage Brand &amp; Social Media Communication | 🇮🇹 Rozzano, Lombardy | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-brand-social-media-communication-leroy-merlin-italia-f843ae5c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Sky UK** | Stage Digital Content &amp; SEO | 🇮🇹 Milan, Lombardy | — | On-site | Dec 14 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-digital-content-seo-sky-uk-d51f4317?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TEAM LEWIS** | PR Intern | 🇪🇸 Barcelona, Catalonia | €600 | Hybrid | Dec 14 | 🔒 |
 | **Medtronic** | Marketing Intern | 🇪🇸 Madrid, Madrid | — | Hybrid | Dec 14 | 🔒 |
 | **Medtronic** | Marketing Intern | 🇪🇸 Madrid, Madrid | — | Hybrid | Dec 14 | 🔒 |
