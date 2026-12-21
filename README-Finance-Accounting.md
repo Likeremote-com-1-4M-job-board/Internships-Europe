@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-178 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+176 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -106,8 +106,6 @@
 | **BAE Systems** | Finance/Accounting Internship-Summer 2027 | 🇬🇧 United Kingdom | 41k–55k | Hybrid | Oct 28 | 🔒 |
 | **Archer Daniels<br>Midland** | Trading &amp; Commercial Intern | 🇬🇧 United Kingdom | — | On-site | Oct 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/trading-commercial-intern-4217d849?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Glencore** | Glencore – 2027 Industrial Placement Programme – Asset Management and ERM (Enterprise Risk Management) | 🇬🇧 United Kingdom | — | On-site | Oct 23 | 🔒 |
-| **JPMorgan Chase** | 2027 Commercial &amp; Investment Banking - Global Markets - Off-cycle Internship - London | 🇬🇧 United Kingdom | — | On-site | Oct 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-commercial-investment-banking-global-markets-off-cycle-4198ea40?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **JPMorgan Chase** | 2027 Commercial &amp; Investment Banking - Sales - Off-cycle Internship - London | 🇬🇧 United Kingdom | — | On-site | Oct 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-commercial-investment-banking-sales-off-cycle-351a86d3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **CRMC Capital<br>Research Mgmt** | MBA Fixed Income Investment Analyst Summer Associate (Europe) | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **CRMC Capital<br>Research Mgmt** | MBA Equity Investment Analyst Summer Associate (Europe) | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **Scotiabank** | 2027 UK Corporate Banking Summer Internship | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |

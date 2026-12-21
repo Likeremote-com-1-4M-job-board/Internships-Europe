@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,558 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,555 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -553,9 +553,6 @@
 | **Glencore** | Glencore – 2027 Industrial Placement Programme – Environmental Products | 🇬🇧 United Kingdom | — | On-site | Oct 23 | 🔒 |
 | **Olsson** | Student Internship - Network and Server Infrastructure | 🇬🇧 United Kingdom | — | On-site | Oct 23 | 🔒 |
 | **Maxim Integrated<br>Products, LLC** | Design Verification Engineering Intern | 🇬🇧 United Kingdom | — | On-site | Oct 23 | 🔒 |
-| **Gram Games** | Production Intern | 🇬🇧 London, England | — | On-site | Oct 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/production-intern-77055080?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Zynga** | Production Intern | 🇬🇧 London, England | — | On-site | Oct 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/production-intern-77b55e6e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **PA Consulting** | 2027 Industrial Placement - Consulting (Delivery) - Belfast | 🇬🇧 United Kingdom | — | Hybrid | Oct 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-industrial-placement-consulting-delivery-belfast-91b386d6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **PA Consulting** | 2027 Industrial Placement - Consulting (People &amp; Change) - Belfast | 🇬🇧 United Kingdom | — | Hybrid | Oct 22 | 🔒 |
 | **PA Consulting** | 2027 Industrial Placement - Consulting (Business Design &amp; Transformation) - Bristol | 🇬🇧 United Kingdom | — | Hybrid | Oct 22 | 🔒 |
 | **AbbVie** | 2027 Validation Engineer Co-Op (July - Dec) (Undergraduate) | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
@@ -636,7 +633,7 @@
 
 ## 🇩🇪 Germany
 
-Showing the newest 475 of 1,069; the full list is in [listings.json](listings.json).
+Showing the newest 476 of 1,069; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,10 +1112,11 @@ Showing the newest 475 of 1,069; the full list is in [listings.json](listings.js
 | **Bertelsmann-Jobs** | Praktikant\*in (m/w/d) im Bereich Übergreifende Events | 🇩🇪 Munich, Bavaria | — | Hybrid | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-in-m-w-d-im-bereich-ubergreifende-events-bertelsmann-jobs-c27b9653?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Praktikum im Gebäude- und Energiemanagement | 🇩🇪 Eisenach, Thuringia | — | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-gebaude-und-energiemanagement-bosch-group-5fb8431c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Deutsche Telekom** | Praktikum / Flexikum Business Support - E-Mobilität | 🇩🇪 Bonn, North Rhine-Westphalia | — | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-flexikum-business-support-e-mobilitat-deutsche-telekom-e86d2bbd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Infineon** | Internship - Digital Transformation &amp; Change Management (f/m/div) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 10 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-digital-transformation-change-management-f-m-div-infineon-a4d963b0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 479 of 1,062; the full list is in [listings.json](listings.json).
+Showing the newest 481 of 1,062; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,5 +1599,7 @@ Showing the newest 479 of 1,062; the full list is in [listings.json](listings.js
 | **SACYR** | Beca Desarrollo de Negocio y Ofertas | 🇪🇸 Madrid, Madrid | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/beca-desarrollo-de-negocio-y-ofertas-sacyr-e21f62fa?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ESIEA** | Stage 6 mois - Chargé.e des Admissions et développement commercial (H/F) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-6-mois-charge-e-des-admissions-et-developpement-esiea-5d9451ca?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ESIEA** | Stage de recherche de Master 2 - Neurosciences computationnelles, EEG/fNIRS et réalité virtuelle | 🇫🇷 Laval, Pays de la Loire | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-de-recherche-de-master-2-neurosciences-esiea-6995af3a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **ESIEA** | Stage de recherche de Master 1 - Miniaturisation et prototypage d’un dispositif haptique | 🇫🇷 Laval, Pays de la Loire | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-de-recherche-de-master-1-miniaturisation-et-esiea-35ce7612?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Lesaffre** | Stage : Assistant Qualité (H/F) - 4 à 6 mois | 🇫🇷 Marcq-en-Barœul, Hauts-de-France | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-assistant-qualite-h-f-4-a-6-mois-lesaffre-4feab5ea?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).

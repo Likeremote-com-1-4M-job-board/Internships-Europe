@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-21T05:44:04.446Z",
-		"hash": "f3f1374d7afbc51edb9daf9203fe84952ac6f078f75d2faff9ed0d9c8a59e1e8",
-		"open_total": 9104,
+		"generated_at": "2026-12-21T15:28:08.162Z",
+		"hash": "3a8e9ff358906e757cdc58760262285b6a51faf38ee93dbc25983296e88425cf",
+		"open_total": 9060,
 		"regions": {
 			"uk": {
-				"feed_count": 514,
-				"listed": 514,
+				"feed_count": 509,
+				"listed": 509,
 				"closed": 559
 			},
 			"de": {
-				"feed_count": 2516,
+				"feed_count": 2506,
 				"listed": 1000,
 				"closed": 649
 			},
 			"eu": {
-				"feed_count": 6074,
+				"feed_count": 6045,
 				"listed": 1000,
 				"closed": 647
 			}
@@ -5622,61 +5622,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-23",
-					"category": "other"
-				},
-				{
-					"slug": "2027-commercial-investment-banking-global-markets-off-cycle-4198ea40",
-					"company": "JPMorgan Chase",
-					"title": "2027 Commercial & Investment Banking - Global Markets - Off-cycle Internship - London",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "finance"
-				},
-				{
-					"slug": "2027-commercial-investment-banking-sales-off-cycle-351a86d3",
-					"company": "JPMorgan Chase",
-					"title": "2027 Commercial & Investment Banking - Sales - Off-cycle Internship - London",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "finance"
-				},
-				{
-					"slug": "production-intern-77055080",
-					"company": "Gram Games",
-					"title": "Production Intern",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "production-intern-77b55e6e",
-					"company": "Zynga",
-					"title": "Production Intern",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-22",
-					"category": "other"
-				},
-				{
-					"slug": "2027-industrial-placement-consulting-delivery-belfast-91b386d6",
-					"company": "PA Consulting",
-					"title": "2027 Industrial Placement - Consulting (Delivery) - Belfast",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-22",
 					"category": "other"
 				}
 			],
