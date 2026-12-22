@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-177 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+178 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -298,6 +298,7 @@
 | **Bracco** | SSC Accounting Internship | 🇮🇹 Milan, Lombardy | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ssc-accounting-internship-bracco-1c02a033?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Erste Bank Polska** | Praktykant(-ka) w Tribe Corporate Digital e-Banking (aplikacja mobilna) | 🇵🇱 Warsaw, Mazovia | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktykant-ka-w-tribe-corporate-digital-e-banking-aplikacja-erstebp-44391498?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Littelfuse, Inc.** | Controlling Intern | 🇫🇷 Dole, Bourgogne-Franche-Comté | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/controlling-intern-littelfuse-inc-25bd13ef?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **PIERRE FABRE<br>MEDICAMENT** | Chargé(e) Assurance Qualité Système - Stage - H/F | 🇫🇷 France | — | — | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/charge-e-assurance-qualite-systeme-stage-h-f-pierre-fabre-medicament-02a88c2d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **AbbVie** | Stagiaire Assurance Qualité, Production – H/F | 🇫🇷 Annecy, Auvergne-Rhône-Alpes | — | On-site | Dec 15 | 🔒 |
 | **Stryker Employment<br>Company, LLC** | Finance Intern - FP&amp;A | 🇳🇱 Amsterdam, North Holland | — | On-site | Dec 15 | 🔒 |
 | **FR10277-PHARMAD<br>PHARMA DOM** | Stagiaire Assistant Contrôleur de Gestion et Finances | 🇫🇷 France | — | On-site | Dec 15 | 🔒 |

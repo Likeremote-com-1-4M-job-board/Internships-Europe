@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-22T00:40:20.624Z",
-		"hash": "6bc2b2985ff043ade208bafebec8fb49d77f5c9aa86d2de9a69a163f90455bdd",
-		"open_total": 8992,
+		"generated_at": "2026-12-22T14:05:51.671Z",
+		"hash": "88d5dd25ba5dca7e3b75b0fd133cbfe0cbbac1d2d82d98da3f2bafc3c04d0372",
+		"open_total": 8937,
 		"regions": {
 			"uk": {
-				"feed_count": 521,
-				"listed": 521,
-				"closed": 578
+				"feed_count": 516,
+				"listed": 516,
+				"closed": 582
 			},
 			"de": {
-				"feed_count": 2511,
+				"feed_count": 2501,
 				"listed": 1000,
-				"closed": 679
+				"closed": 681
 			},
 			"eu": {
-				"feed_count": 5960,
+				"feed_count": 5920,
 				"listed": 1000,
-				"closed": 677
+				"closed": 685
 			}
 		}
 	},
@@ -48,17 +48,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "oracle-heath-business-support-intern-afbe8447",
-					"company": "Oracle",
-					"title": "Oracle Heath Business Support Intern",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "account-cloud-engineer-ace-intern-oracle-c5971ef6",
 					"company": "Oracle",
 					"title": "Account Cloud Engineer (ACE) Intern",
@@ -70,29 +59,7 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "oracle-heath-business-support-intern-6238bb9d",
-					"company": "Oracle",
-					"title": "Oracle Heath Business Support Intern",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "cloud-service-centre-site-reliability-developer-intern-oracle-ceb32881",
-					"company": "Oracle",
-					"title": "Cloud Service Centre Site Reliability Developer Intern",
-					"city": "Reading, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "cloud-service-centre-site-reliability-developer-intern-oracle-c2b3ba56",
 					"company": "Oracle",
 					"title": "Cloud Service Centre Site Reliability Developer Intern",
 					"city": "Reading, England",
@@ -159,17 +126,6 @@
 				},
 				{
 					"slug": "business-operations-analyst-intern-oracle-602bbd95",
-					"company": "Oracle",
-					"title": "Business Operations Analyst Intern",
-					"city": "Reading, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "business-operations-analyst-intern-oracle-a6fbe273",
 					"company": "Oracle",
 					"title": "Business Operations Analyst Intern",
 					"city": "Reading, England",
@@ -5744,20 +5700,57 @@
 					"salary": null,
 					"posted": "2026-10-23",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "industrial-placement-student-traffic-engineering-birmingham-a896b6a4",
-					"company": "AECOM",
-					"title": "Industrial Placement Student - Traffic Engineering - Birmingham (2027 start)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-23",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "oracle-heath-business-support-intern-afbe8447",
+					"company": "Oracle",
+					"title": "Oracle Heath Business Support Intern",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "oracle-heath-business-support-intern-6238bb9d",
+					"company": "Oracle",
+					"title": "Oracle Heath Business Support Intern",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "cloud-service-centre-site-reliability-developer-intern-oracle-c2b3ba56",
+					"company": "Oracle",
+					"title": "Cloud Service Centre Site Reliability Developer Intern",
+					"city": "Reading, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "software-engineering",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "business-operations-analyst-intern-oracle-a6fbe273",
+					"company": "Oracle",
+					"title": "Business Operations Analyst Intern",
+					"city": "Reading, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "operations",
+					"closed_at": "2026-12-22"
+				},
 				{
 					"slug": "procurement-year-in-industry-home-renewable-heat-home-70e824fd",
 					"company": "Home - Renewable Heat, Home - Community Energy British Gas New Heating Ltd",
@@ -13293,17 +13286,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "internship-product-management-m-f-x-scalable-gmbh-0e087221",
-					"company": "Scalable GmbH",
-					"title": "Internship Product Management (m/f/x)",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "werkstudent-im-bereich-ramp-up-und-produktbetreuung-w-m-div-bosch-group-d56392f4",
 					"company": "Bosch Group",
 					"title": "Werkstudent im Bereich Ramp-Up und Produktbetreuung (w/m/div.)",
@@ -13737,17 +13719,6 @@
 					"company": "EnBW",
 					"title": "Werkstudent Claim Business für Bauleistungen (w/m/d)",
 					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-rohol-analytik-ecolab-inc-096500c7",
-					"company": "Ecolab Inc.",
-					"title": "Werkstudent (m/w/d) Rohöl-Analytik",
-					"city": "Cologne, North Rhine-Westphalia",
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
@@ -23697,9 +23668,55 @@
 					"salary": null,
 					"posted": "2026-12-07",
 					"category": "other"
+				},
+				{
+					"slug": "working-student-ecm-migration-f-m-d-freudenberg-3b2b7186",
+					"company": "Freudenberg",
+					"title": "Working Student ECM Migration (f/m/d)",
+					"city": "Wolfratshausen, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other"
+				},
+				{
+					"slug": "working-student-ecm-ai-integration-f-m-d-freudenberg-0962141d",
+					"company": "Freudenberg",
+					"title": "Working Student ECM AI Integration (f/m/d)",
+					"city": "Wolfratshausen, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "software-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "internship-product-management-m-f-x-scalable-gmbh-0e087221",
+					"company": "Scalable GmbH",
+					"title": "Internship Product Management (m/f/x)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "werkstudent-m-w-d-rohol-analytik-ecolab-inc-096500c7",
+					"company": "Ecolab Inc.",
+					"title": "Werkstudent (m/w/d) Rohöl-Analytik",
+					"city": "Cologne, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
 				{
 					"slug": "werkstudent-m-w-d-it-digitalisierung-ki-hr-dpt-52e101f7",
 					"company": "HR Dpt.",
@@ -32326,17 +32343,6 @@
 					"category": "marketing"
 				},
 				{
-					"slug": "marketing-internships-at-fjallraven-fenix-outdoor-bd5b0730",
-					"company": "Fenix Outdoor",
-					"title": "Marketing Internships at Fjällräven",
-					"city": "Solna, Stockholm",
-					"country_code": "SE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "marketing"
-				},
-				{
 					"slug": "offre-de-stage-les-impacts-de-l-ia-agentique-sur-le-travail-institut-mines-telecom-3131f406",
 					"company": "Institut Mines-Télécom",
 					"title": "Offre de stage - \"Les impacts de l'IA agentique sur le travail et les organisations\" - 5 mois",
@@ -32931,17 +32937,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "charge-e-hse-stage-h-f-pierre-fabre-medicament-28bc4f4c",
-					"company": "PIERRE FABRE MEDICAMENT",
-					"title": "Chargé(e) HSE - Stage - H/F",
-					"city": null,
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "chef-fe-de-produit-marketing-operationnel-stage-h-f-pierre-fabre-medicament-551b77c0",
 					"company": "PIERRE FABRE MEDICAMENT",
 					"title": "Chef(fe) de produit marketing opérationnel - Stage - H/F",
@@ -33116,17 +33111,6 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "tencent-cloud-2028-bright-star-program-procurement-business-image-frame-investment-uk-1cc43d34",
-					"company": "Image Frame Investment (UK) Limited",
-					"title": "[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain",
-					"city": null,
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
 				},
 				{
 					"slug": "internship-program-spain-health-safety-intern-edwards-lifesciences-llc-2859ebe3",
@@ -34014,39 +33998,6 @@
 					"title": "EY-Parthenon Greece Summer Internship Program 2027",
 					"city": "Athens, Attica",
 					"country_code": "GR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-e-solutions-logicielles-pour-ameliorer-les-ge-healthcare-6761c905",
-					"company": "GE Healthcare",
-					"title": "Stage Ingénieur(e) : Solutions logicielles pour améliorer les visualisations 3D et les interactions associées en imagerie médicale",
-					"city": "Buc, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-e-conception-d-une-infrastructure-de-tests-ge-healthcare-91c303ae",
-					"company": "GE Healthcare",
-					"title": "Stage Ingénieur(e) : Conception d’une infrastructure de tests intelligente et évolutive pour l’imagerie médicale",
-					"city": "Buc, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-e-developpement-de-nouvelles-experiences-de-ge-healthcare-74ab2add",
-					"company": "GE Healthcare",
-					"title": "Stage Ingénieur(e) : Développement de nouvelles expériences de rapports interactifs en imagerie médicale",
-					"city": "Buc, Île-de-France",
-					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-21",
@@ -38288,17 +38239,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "charge-e-hse-stage-h-f-pierre-fabre-medicament-96e11e6e",
-					"company": "PIERRE FABRE MEDICAMENT",
-					"title": "Chargé(e) HSE - Stage - H/F",
-					"city": null,
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "techops-packaging-engineer-intern-kenvue-63e0ac7a",
 					"company": "Kenvue",
 					"title": "TechOps Packaging Engineer Intern",
@@ -38869,17 +38809,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "operations"
-				},
-				{
-					"slug": "intern-trade-marketing-henkel-fdcea015",
-					"company": "Henkel",
-					"title": "Intern Trade Marketing",
-					"city": "Barcelona, Catalonia",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
 				},
 				{
 					"slug": "security-engineer-final-year-intern-maki-f033b6d4",
@@ -42776,17 +42705,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "becario-intern-stores-punto-fa-s-l-b3d61ade",
-					"company": "PUNTO-FA, S.L.",
-					"title": "BECARIO/INTERN STORES",
-					"city": "Pisa, Tuscany",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "other"
-				},
-				{
 					"slug": "stage-addetta-o-alle-vendite-c-so-genova-mi-medimarketgroup-b2288590",
 					"company": "Medimarketgroup",
 					"title": "Stage addetta/o alle vendite- C.so Genova (MI)",
@@ -42851,9 +42769,204 @@
 					"salary": null,
 					"posted": "2026-12-15",
 					"category": "other"
+				},
+				{
+					"slug": "data-analyst-intern-german-speaker-morningstar-cc740e10",
+					"company": "Morningstar",
+					"title": "Data Analyst Intern - German speaker",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
+				},
+				{
+					"slug": "charge-e-assurance-qualite-systeme-stage-h-f-pierre-fabre-medicament-02a88c2d",
+					"company": "PIERRE FABRE MEDICAMENT",
+					"title": "Chargé(e) Assurance Qualité Système - Stage - H/F",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "finance"
+				},
+				{
+					"slug": "intern-apprentice-supply-chain-management-signify-430e7d92",
+					"company": "Signify",
+					"title": "Intern/Apprentice - Supply Chain Management",
+					"city": "Piła, Greater Poland",
+					"country_code": "PL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "operations"
+				},
+				{
+					"slug": "hbo-wo-afstudeerstage-in-it-architectuur-nn-zivotni-pojistovna-n-v-21ef8e52",
+					"company": "NN Životní pojišťovna N.V.",
+					"title": "HBO/WO Afstudeerstage in IT-architectuur",
+					"city": "Arnhem, Gelderland",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
+				},
+				{
+					"slug": "stage-allround-audiovisueel-av-medewerker-av-specialist-nn-zivotni-pojistovna-n-v-6add955b",
+					"company": "NN Životní pojišťovna N.V.",
+					"title": "Stage Allround Audiovisueel (AV) Medewerker/AV-specialist",
+					"city": "Nieuwegein, Utrecht",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
+				},
+				{
+					"slug": "hbo-internship-it-project-support-intern-jbtm-f16518a3",
+					"company": "JBT Marel",
+					"title": "HBO internship: IT Project Support Intern",
+					"city": "Boxmeer, North Brabant",
+					"country_code": "NL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "intern-swe-cloud-db-storage-ebay-706e954a",
+					"company": "eBay",
+					"title": "Intern SWE, Cloud DB & Storage",
+					"city": "Dublin, Leinster",
+					"country_code": "IE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
+				},
+				{
+					"slug": "marketing-training-intern-thv-france-m-f-d-edwards-lifesciences-llc-bd72a707",
+					"company": "Edwards Lifesciences LLC",
+					"title": "Marketing & Training Intern, THV France (m/f/d)",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "marketing"
+				},
+				{
+					"slug": "staz-z-lwem-w-obszarze-analizy-danych-ing-financial-services-llc-3c928cc4",
+					"company": "ING Financial Services LLC",
+					"title": "Staż z lwem w obszarze analizy danych",
+					"city": null,
+					"country_code": "PL",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "marketing-internships-at-fjallraven-fenix-outdoor-bd5b0730",
+					"company": "Fenix Outdoor",
+					"title": "Marketing Internships at Fjällräven",
+					"city": "Solna, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "marketing",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "charge-e-hse-stage-h-f-pierre-fabre-medicament-28bc4f4c",
+					"company": "PIERRE FABRE MEDICAMENT",
+					"title": "Chargé(e) HSE - Stage - H/F",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "tencent-cloud-2028-bright-star-program-procurement-business-image-frame-investment-uk-1cc43d34",
+					"company": "Image Frame Investment (UK) Limited",
+					"title": "[Tencent Cloud 2028 Bright Star Program] Procurement Business Management Intern, Cloud Supply Chain",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "operations",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "stage-ingenieur-e-solutions-logicielles-pour-ameliorer-les-ge-healthcare-6761c905",
+					"company": "GE Healthcare",
+					"title": "Stage Ingénieur(e) : Solutions logicielles pour améliorer les visualisations 3D et les interactions associées en imagerie médicale",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "stage-ingenieur-e-conception-d-une-infrastructure-de-tests-ge-healthcare-91c303ae",
+					"company": "GE Healthcare",
+					"title": "Stage Ingénieur(e) : Conception d’une infrastructure de tests intelligente et évolutive pour l’imagerie médicale",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "stage-ingenieur-e-developpement-de-nouvelles-experiences-de-ge-healthcare-74ab2add",
+					"company": "GE Healthcare",
+					"title": "Stage Ingénieur(e) : Développement de nouvelles expériences de rapports interactifs en imagerie médicale",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "charge-e-hse-stage-h-f-pierre-fabre-medicament-96e11e6e",
+					"company": "PIERRE FABRE MEDICAMENT",
+					"title": "Chargé(e) HSE - Stage - H/F",
+					"city": null,
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-22"
+				},
+				{
+					"slug": "intern-trade-marketing-henkel-fdcea015",
+					"company": "Henkel",
+					"title": "Intern Trade Marketing",
+					"city": "Barcelona, Catalonia",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "marketing",
+					"closed_at": "2026-12-22"
+				},
 				{
 					"slug": "stage-ressources-humaines-relais-chateaux-7720586d",
 					"company": "Relais & Châteaux",
