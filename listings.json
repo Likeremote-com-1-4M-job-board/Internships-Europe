@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-22T14:05:51.671Z",
-		"hash": "88d5dd25ba5dca7e3b75b0fd133cbfe0cbbac1d2d82d98da3f2bafc3c04d0372",
-		"open_total": 8937,
+		"generated_at": "2026-12-22T23:10:32.532Z",
+		"hash": "39ead0ce0eba1d5a3c298f63524ff806a6993e0e13a0576e672ae4013981b63e",
+		"open_total": 8934,
 		"regions": {
 			"uk": {
-				"feed_count": 516,
-				"listed": 516,
+				"feed_count": 515,
+				"listed": 515,
 				"closed": 582
 			},
 			"de": {
-				"feed_count": 2501,
+				"feed_count": 2500,
 				"listed": 1000,
 				"closed": 681
 			},
 			"eu": {
-				"feed_count": 5920,
+				"feed_count": 5919,
 				"listed": 1000,
 				"closed": 685
 			}
@@ -5689,17 +5689,6 @@
 					"salary": null,
 					"posted": "2026-10-26",
 					"category": "finance"
-				},
-				{
-					"slug": "intern-bachelors-electronic-engineer-m-f-d-cb222fd4",
-					"company": "Honeywell",
-					"title": "Intern Bachelors - Electronic Engineer (m/f/d)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-23",
-					"category": "hardware-engineering"
 				}
 			],
 			"closed": [

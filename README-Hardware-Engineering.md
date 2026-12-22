@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-130 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+129 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -62,7 +62,6 @@
 | **Altera** | Internship – FPGA Hardware Design Engineer | 🇬🇧 United Kingdom | — | On-site | Oct 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-fpga-hardware-design-engineer-f21bda40?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Aerospace<br>Corporation** | Intern - Systems &amp; Electronic Engineer | 🇬🇧 United Kingdom | — | Hybrid | Oct 28 | 🔒 |
 | **Renesas<br>Electronics** | Intern, Analog | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
-| **Honeywell** | Intern Bachelors - Electronic Engineer (m/f/d) | 🇬🇧 United Kingdom | — | Hybrid | Oct 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-bachelors-electronic-engineer-m-f-d-cb222fd4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Honeywell** | Intern Bachelors - Mechanical Engineer (m/f/d) | 🇬🇧 United Kingdom | — | Hybrid | Oct 23 | 🔒 |
 | **Google** | Hardware Reliability Intern, PhD, Summer 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
 | **Honeywell** | Intern Bachelors Embedded Engineer (m/f/d) | 🇬🇧 United Kingdom | — | On-site | Oct 21 | 🔒 |
