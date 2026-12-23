@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-132 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+134 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -87,6 +87,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Cargill** | 🆕 Werkstudent im Produktionsumfeld (m/w/d) | 🇩🇪 Salzgitter, Lower Saxony | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-im-produktionsumfeld-m-w-d-a7b52e05?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Rocket Factory<br>Augsburg** | 🆕 Intern (m/f/d) Avionics Test | 🇩🇪 Augsburg, Bavaria | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-m-f-d-avionics-test-rocket-factory-augsburg-c088d63d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Intersnack<br>Deutschland SE** | 🆕 Werkstudent Produktionsoptimierung &amp; Nachhaltigkeit | 🇩🇪 Grevenbroich, North Rhine-Westphalia | €18/hr | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-produktionsoptimierung-nachhaltigkeit-intersnack-deutschland-se-5173fa70?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Deutsche Telekom** | 🆕 Internship Electrical Engineering &amp; Measurement Technology | 🇩🇪 Kaltenkirchen, Schleswig-Holstein | — | — | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-electrical-engineering-measurement-technology-deutsche-telekom-32849dd7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -196,6 +197,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **EssilorLuxottica** | 🆕 Manufacturing Engineering Internship- Pederobba | 🇮🇹 Italy | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/manufacturing-engineering-internship-pederobba-e907bcb8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Akuo** | 🆕 Stage Interface Operations &amp; Maintenance | 🇫🇷 Paris, Île-de-France | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-interface-operations-maintenance-akuo-09f75804?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **WMH Project** | 🆕 Stage – Assistant(e) post-production / Montage &amp; Motion Design (H/F) | 🇫🇷 Courbevoie, Île-de-France | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-assistant-e-post-production-montage-motion-design-h-f-wmh-project-b5ab7cd4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Nokia** | 🆕 Internship - High-speed III-V/Si photonic subsystems | 🇫🇷 Massy, Île-de-France | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-high-speed-iii-v-si-photonic-subsystems-nokia-c801e8b7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -213,6 +215,7 @@
 | **Veoneer France<br>Safety Systems** | Stage Ingénieur Électronique &amp; Systèmes Embarqués f/h | 🇫🇷 Cergy, Île-de-France | — | On-site | Dec 21 | 🔒 |
 | **Lhoist France<br>S.A.S.** | Stagiaire Maintenance | 🇫🇷 France | — | On-site | Dec 21 | 🔒 |
 | **Jet Aviation** | Internship - Electrical Engineering - 6 months in Madrid | 🇪🇸 Madrid, Madrid | — | On-site | Dec 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-electrical-engineering-6-months-in-madrid-jet-aviation-c1e47814?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **EssilorLuxottica** | Manufacturing Quality Engineer Internship | 🇮🇹 Rovereto, Trentino-Alto Adige | — | On-site | Dec 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/manufacturing-quality-engineer-internship-6441616f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Nestlé** | Stage Ingénieur R&amp;D Packaging Matériaux F/H | 🇫🇷 Vittel, Grand Est | €200–500 | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-ingenieur-r-d-packaging-materiaux-f-h-nestle-9a2fc0b0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Nokia** | PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE) | 🇧🇪 Antwerp, Flanders | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/phd-internship-programmable-hardware-acceleration-for-fully-nokia-916fa791?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.) | 🇵🇹 Ovar, Aveiro | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/extracurricular-internship-mechanical-design-engineer-ebike-bosch-group-33869e04?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -223,7 +226,6 @@
 | **Eramet** | Stage ingénieur Étude des mécanismes d'usure et améliorations d'un four de fusion-réduction - F/H | 🇫🇷 Trappes, Île-de-France | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-ingenieur-etude-des-mecanismes-d-usure-et-eramet-4c65005e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **L-ACOUSTICS SAS** | Internship – Bio-Based Composite Materials – Mechanical Engineering | 🇫🇷 Marcoussis, Île-de-France | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-bio-based-composite-materials-mechanical-l-acoustics-sas-844cdb15?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Renault Argentina<br>S.A.** | CS27 - Stage - Bac+4/5 - Assistant(e) HRBP Manufacturing (H/F) | 🇫🇷 Guyancourt, Île-de-France | — | — | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cs27-stage-bac-4-5-assistant-e-hrbp-manufacturing-h-f-renault-argentina-s-a-4323de5b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Stantec** | Hydraulic Engineering Internship | 🇮🇹 Milan, Lombardy | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/hydraulic-engineering-internship-stantec-e5b99e35?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Viavi Solutions UK<br>Limited** | Mechanical Engineering Intern | 🇫🇷 Saint-Étienne, Auvergne-Rhône-Alpes | — | On-site | Dec 18 | 🔒 |
 | **Philips** | Internship: Mechanical and Mechatronics Development | 🇳🇱 Drachten, Friesland | — | — | Dec 17 | 🔒 |
 | **GE Healthcare** | Stagiaire Lean Manufacturing (6 mois) - Lignes Systèmes Interventionnels | 🇫🇷 Buc, Île-de-France | — | On-site | Dec 17 | 🔒 |

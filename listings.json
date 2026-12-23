@@ -1,24 +1,24 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-23T13:52:47.752Z",
-		"hash": "24523b60053c8440b000b23063bc182573767540eb3c9e2e70d177a8875d81f7",
-		"open_total": 13316,
+		"generated_at": "2026-12-23T19:06:45.763Z",
+		"hash": "5baef96833b47bb6d7a3f8c2e028930faf72eddbf287f35218980842e1810e61",
+		"open_total": 13357,
 		"regions": {
 			"uk": {
-				"feed_count": 667,
-				"listed": 667,
-				"closed": 595
+				"feed_count": 665,
+				"listed": 665,
+				"closed": 598
 			},
 			"de": {
-				"feed_count": 4737,
+				"feed_count": 4743,
 				"listed": 1000,
 				"closed": 688
 			},
 			"eu": {
-				"feed_count": 7912,
+				"feed_count": 7949,
 				"listed": 1000,
-				"closed": 704
+				"closed": 705
 			}
 		}
 	},
@@ -4206,6 +4206,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "placement-student-software-engineering-e22514e6",
+					"company": "Vertiv",
+					"title": "Placement Student - Software Engineering",
+					"city": "Derry, Northern Ireland",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-01",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "production-system-engineer-project-intern-server-devops-2027-5248c4cd",
 					"company": "ByteDance",
 					"title": "Production System Engineer Project Intern (Server DevOps) - 2027 Start",
@@ -5242,8 +5253,8 @@
 				{
 					"slug": "future-ready-internships-marketing-41bb903a",
 					"company": "Henkel",
-					"title": "Future Ready Internships - Marketing",
-					"city": null,
+					"title": "Future Ready Placement Year - Marketing",
+					"city": "Hemel Hempstead, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5253,8 +5264,8 @@
 				{
 					"slug": "future-ready-internships-sales-ecommerce-8e19c5d2",
 					"company": "Henkel",
-					"title": "Future Ready Internships - Sales & eCommerce",
-					"city": null,
+					"title": "Future Ready Placement Year - Sales & eCommerce",
+					"city": "Hemel Hempstead, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5331,7 +5342,7 @@
 					"slug": "fy27-intern-software-systems-engineering-team-data-center-5ee88731",
 					"company": "Qualcomm",
 					"title": "FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge",
-					"city": null,
+					"city": "Cambridge, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5507,7 +5518,7 @@
 					"slug": "fy27-intern-engineering-internship-3-months-farnborough-caa0cdd0",
 					"company": "Qualcomm",
 					"title": "FY27 Intern - Engineering Internship - 3 months, Farnborough",
-					"city": null,
+					"city": "Farnborough, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5518,7 +5529,7 @@
 					"slug": "fy27-intern-rf-systems-software-engineering-6-months-456fc7f8",
 					"company": "Qualcomm",
 					"title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-					"city": null,
+					"city": "Farnborough, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -6096,39 +6107,6 @@
 					"salary": null,
 					"posted": "2026-11-10",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "wpp-water-quality-program-intern-unpaid-commonwealth-of-massachusetts-b4b6d235",
-					"company": "Commonwealth of Massachusetts",
-					"title": "WPP Water Quality Program Intern (UNPAID)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-10",
-					"category": "other"
-				},
-				{
-					"slug": "wpp-nonpoint-source-management-section-intern-unpaid-commonwealth-of-massachusetts-01cde422",
-					"company": "Commonwealth of Massachusetts",
-					"title": "WPP Nonpoint Source Management Section Intern (Unpaid)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-10",
-					"category": "other"
-				},
-				{
-					"slug": "environmental-justice-and-air-quality-intern-worcester-commonwealth-of-massachusetts-f9cf791c",
-					"company": "Commonwealth of Massachusetts",
-					"title": "Environmental Justice and Air Quality Intern (Worcester) (UNPAID)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-10",
-					"category": "other"
 				},
 				{
 					"slug": "finance-strategy-planning-intern-a161c05e",
@@ -7364,6 +7342,42 @@
 				}
 			],
 			"closed": [
+				{
+					"slug": "wpp-water-quality-program-intern-unpaid-commonwealth-of-massachusetts-b4b6d235",
+					"company": "Commonwealth of Massachusetts",
+					"title": "WPP Water Quality Program Intern (UNPAID)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-10",
+					"category": "other",
+					"closed_at": "2026-12-23"
+				},
+				{
+					"slug": "wpp-nonpoint-source-management-section-intern-unpaid-commonwealth-of-massachusetts-01cde422",
+					"company": "Commonwealth of Massachusetts",
+					"title": "WPP Nonpoint Source Management Section Intern (Unpaid)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-10",
+					"category": "other",
+					"closed_at": "2026-12-23"
+				},
+				{
+					"slug": "environmental-justice-and-air-quality-intern-worcester-commonwealth-of-massachusetts-f9cf791c",
+					"company": "Commonwealth of Massachusetts",
+					"title": "Environmental Justice and Air Quality Intern (Worcester) (UNPAID)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-10",
+					"category": "other",
+					"closed_at": "2026-12-23"
+				},
 				{
 					"slug": "clinical-research-intern-imsh-tech-sol-egypt-l-l-c-eg71-3185e88e",
 					"company": "IMSH Tech Sol Egypt L.L.C (EG71)",
@@ -14520,6 +14534,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-im-produktionsumfeld-m-w-d-a7b52e05",
+					"company": "Cargill",
+					"title": "Werkstudent im Produktionsumfeld (m/w/d)",
+					"city": "Salzgitter, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "hardware-engineering"
+				},
+				{
 					"slug": "technisches-schulerpraktikum-bors-w-m-d-ulm-a818e664",
 					"company": "Hensoldt",
 					"title": "Technisches Schülerpraktikum - BORS (w/m/d) Ulm",
@@ -14527,6 +14552,17 @@
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "internship-procurement-strategy-coe-henkel-af44609e",
+					"company": "Henkel",
+					"title": "Internship Procurement Strategy & CoE",
+					"city": "Düsseldorf, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": "€1",
 					"posted": "2026-12-23",
 					"category": "other"
 				},
@@ -14873,7 +14909,7 @@
 				},
 				{
 					"slug": "verkauferin-m-w-d-werkstudent-gusti-leder-gmbh-30a17f5d",
-					"company": "Gusti Leder GmbH",
+					"company": "Gusti Leder",
 					"title": "Verkäuferin (m/w/d) - Werkstudent",
 					"city": "Potsdam, Brandenburg",
 					"country_code": "DE",
@@ -15720,7 +15756,7 @@
 				},
 				{
 					"slug": "werkstudent-hydrauliksimulation-m-w-d-woodward-inc-c49f9a9a",
-					"company": "Woodward, Inc.",
+					"company": "Woodward",
 					"title": "Werkstudent Hydrauliksimulation (m/w/d)",
 					"city": "Stuttgart, Baden-Wurttemberg",
 					"country_code": "DE",
@@ -18258,6 +18294,17 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "fy27-intern-radio-interface-design-engineer-intern-5g-6g-14d5319d",
+					"company": "Qualcomm",
+					"title": "FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
 				},
 				{
 					"slug": "praktikant-transaction-service-sales-wholesale-banking-w-m-d-075aa6d7",
@@ -21252,6 +21299,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-m-w-d-prozesstechnik-filterbau-6556081c",
+					"company": "Fresenius Medical Care",
+					"title": "Werkstudent (m/w/d) Prozesstechnik Filterbau",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "praktikum-product-marketing-x-f-m-a7992c8a",
 					"company": "Doctolib",
 					"title": "Praktikum Product Marketing (x/f/m)",
@@ -21825,7 +21883,7 @@
 				},
 				{
 					"slug": "gustileder-recruitee-com-o-verkauferin-mwd-werkstudent-2a7f617b",
-					"company": "Gusti Leder GmbH",
+					"company": "Gusti Leder",
 					"title": "Verkäuferin (m/w/d) - Werkstudent",
 					"city": "Bamberg, Bavaria",
 					"country_code": "DE",
@@ -23511,6 +23569,17 @@
 					"company": "ROHM HAAS CHEMICALS LLC",
 					"title": "Campus internship 2027 – Advanced Digital Science and Engineering",
 					"city": "Wiesbaden, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-facitlity-management-m-w-d-9f0cbc24",
+					"company": "Fresenius Medical Care",
+					"title": "Werkstudent Facitlity Management (m/w/d)",
+					"city": null,
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
@@ -25449,61 +25518,6 @@
 					"city": "Ruhstorf, Bavaria",
 					"country_code": "DE",
 					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-marketing-video-motion-design-all-genders-zalando-se-cfdb1a03",
-					"company": "Zalando SE",
-					"title": "Working Student Marketing - Video & Motion Design (all genders)",
-					"city": "Ansbach, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "marketing"
-				},
-				{
-					"slug": "praktikant-m-w-d-projektcontrolling-commercial-management-rolls-royce-c7a81e5d",
-					"company": "Rolls-Royce",
-					"title": "Praktikant (m/w/d) Projektcontrolling & Commercial Management - Business Unit Mobile",
-					"city": "Friedrichshafen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-buromanagement-entwicklung-rolls-royce-ff31aa41",
-					"company": "Rolls-Royce",
-					"title": "Werkstudent (m/w/d) – Büromanagement Entwicklung",
-					"city": "Friedrichshafen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-own-retail-concepts-activation-m-w-d-miele-0846d60b",
-					"company": "Miele",
-					"title": "Praktikum Own Retail Concepts & Activation (m/w/d)",
-					"city": "Gütersloh, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-sales-strategy-and-operations-m-f-d-wolfspeed-872ab5bb",
-					"company": "Wolfspeed",
-					"title": "Working Student - Sales Strategy and Operations (m/f/d)",
-					"city": "Unterschleißheim, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
@@ -33782,8 +33796,19 @@
 					"category": "other"
 				},
 				{
+					"slug": "operations-technology-intern-traceability-digital-pp-120f1c41",
+					"company": "EssilorLuxottica",
+					"title": "Operations Technology Intern - Traceability & Digital PP",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "operations"
+				},
+				{
 					"slug": "stage-coordinateur-de-projets-medtech-f-h-f3268fc1",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "STAGE - Ingénieur(e) Projet Data & Transformation Outils de pilotage PMO F/H",
 					"city": "Créteil, Île-de-France",
 					"country_code": "FR",
@@ -33793,11 +33818,66 @@
 					"category": "operations"
 				},
 				{
+					"slug": "stage-apprentissage-multitache-pour-lunettes-auditives-h-f-3c241bef",
+					"company": "EssilorLuxottica",
+					"title": "STAGE - Apprentissage multitâche pour lunettes auditives H/F",
+					"city": "Valbonne, Provence-Alpes-Côte d'Azur",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "finance"
+				},
+				{
+					"slug": "automation-engineering-internship-8b8d3f48",
+					"company": "EssilorLuxottica",
+					"title": "Automation Engineering Internship",
+					"city": "Sedico, Veneto",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "manufacturing-engineering-internship-pederobba-e907bcb8",
+					"company": "EssilorLuxottica",
+					"title": "Manufacturing Engineering Internship- Pederobba",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "finance-transformation-internship-essilorluxottica-group-e90847ff",
+					"company": "EssilorLuxottica",
+					"title": "Finance Transformation Internship",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "finance"
+				},
+				{
 					"slug": "technical-account-management-intern-barcelona-esp-crowdstrike-israel-rd-ltd-1fd39be5",
 					"company": "CrowdStrike Israel RD Ltd",
 					"title": "Technical Account Management Intern (Barcelona, ESP)",
 					"city": "Barcelona, Catalonia",
 					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "fy27-intern-wireless-r-d-engineering-internship-6-month-d35fa550",
+					"company": "Qualcomm",
+					"title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+					"city": null,
+					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-23",
@@ -34577,7 +34657,7 @@
 					"slug": "internship-transfer-agent-private-market-m-w-societe-generale-be99ea19",
 					"company": "Société Générale",
 					"title": "Internship Transfer Agent Private Market - M/W",
-					"city": null,
+					"city": "Luxembourg, Luxembourg",
 					"country_code": "LU",
 					"work_mode": "Hybrid",
 					"salary": null,
@@ -34685,7 +34765,7 @@
 				},
 				{
 					"slug": "stagiair-business-administration-control-specialist-stichting-dock-b06e541f",
-					"company": "Stichting Dock",
+					"company": "Stichting DOCK",
 					"title": "Stagiair Business Administration & Control Specialist",
 					"city": "Rotterdam, South Holland",
 					"country_code": "NL",
@@ -35562,6 +35642,17 @@
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
+				},
+				{
+					"slug": "transportation-team-in-logistic-warehouse-internship-7ee3a589",
+					"company": "EssilorLuxottica",
+					"title": "Transportation Team in Logistic warehouse Internship",
+					"city": "Sedico, Veneto",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "operations"
 				},
 				{
 					"slug": "hr-intern-shimano-italia-srl-f8e839d9",
@@ -36698,7 +36789,7 @@
 				},
 				{
 					"slug": "stage-pfe-automaticien-ne-f-h-eiffage-construction-lorraine-03b78283",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
+					"company": "Eiffage",
 					"title": "Stage PFE Automaticien(ne) F/H",
 					"city": "Toulouse, Occitanie",
 					"country_code": "FR",
@@ -36709,7 +36800,7 @@
 				},
 				{
 					"slug": "stage-pfe-technicien-ne-bureau-d-etudes-f-h-eiffage-construction-lorraine-58692e06",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
+					"company": "Eiffage",
 					"title": "Stage PFE technicien(ne) bureau d’études F/H",
 					"city": "Toulouse, Occitanie",
 					"country_code": "FR",
@@ -36719,19 +36810,8 @@
 					"category": "other"
 				},
 				{
-					"slug": "stage-pfe-assistant-e-responsable-d-affaire-f-h-eiffage-construction-lorraine-62e95370",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
-					"title": "Stage PFE assistant(e) Responsable d’Affaire F/H",
-					"city": "Toulouse, Occitanie",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "other"
-				},
-				{
 					"slug": "stage-pfe-technicien-ne-methode-f-h-eiffage-construction-lorraine-a24d1f1d",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
+					"company": "Eiffage",
 					"title": "Stage PFE technicien(ne) méthode F/H",
 					"city": "Toulouse, Occitanie",
 					"country_code": "FR",
@@ -36742,7 +36822,7 @@
 				},
 				{
 					"slug": "charge-de-missions-transformation-ia-et-business-stage-f-h-eiffage-construction-lorraine-655dece7",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
+					"company": "Eiffage",
 					"title": "Chargé de missions Transformation IA et Business - Stage F/H",
 					"city": "Lyon, Auvergne-Rhône-Alpes",
 					"country_code": "FR",
@@ -36841,7 +36921,7 @@
 				},
 				{
 					"slug": "stage-assistant-marketing-manager-f-h-essilorluxottica-group-c5c8a3f2",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "STAGE - Assistant Marketing Manager F/H",
 					"city": "Charenton-le-Pont, Île-de-France",
 					"country_code": "FR",
@@ -37357,6 +37437,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "intern-in-sales-february-2027-henkel-84390680",
+					"company": "Henkel",
+					"title": "Internship In Sales - February 2027",
+					"city": "Utrecht, Utrecht",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "quality-engineer-internship-9b3eea64",
 					"company": "Hitachi",
 					"title": "Quality Engineer Internship",
@@ -37407,6 +37498,17 @@
 					"city": null,
 					"country_code": "NL",
 					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "marketing"
+				},
+				{
+					"slug": "e-commerce-intern-6d0a1b4a",
+					"company": "Henkel",
+					"title": "Internship in E-Commerce - Consumer Brands - January 2027",
+					"city": "Utrecht, Utrecht",
+					"country_code": "NL",
+					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "marketing"
@@ -40041,17 +40143,6 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "intern-in-sales-february-2027-henkel-84390680",
-					"company": "Henkel",
-					"title": "Intern In Sales - February 2027",
-					"city": "Utrecht, Utrecht",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "intern-supply-planning-adhesives-henkel-a238128e",
 					"company": "Henkel",
 					"title": "Intern Supply Planning Adhesives",
@@ -40185,7 +40276,7 @@
 				},
 				{
 					"slug": "digital-signage-analyst-internship-essilorluxottica-group-1168af6c",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "Digital Signage Analyst Internship",
 					"city": "Milan, Lombardy",
 					"country_code": "IT",
@@ -40196,7 +40287,7 @@
 				},
 				{
 					"slug": "customer-intelligence-internship-essilorluxottica-group-4b73bcbc",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "Customer Intelligence Internship",
 					"city": "Milan, Lombardy",
 					"country_code": "IT",
@@ -40294,6 +40385,28 @@
 					"category": "finance"
 				},
 				{
+					"slug": "stazysta-stazystka-ds-zgodnosci-i-bezpieczenstwa-lotniczego-woodward-inc-baee1a73",
+					"company": "Woodward",
+					"title": "Stażysta / Stażystka ds. Zgodności i Bezpieczeństwa Lotniczego",
+					"city": "Niepołomice, Lesser Poland",
+					"country_code": "PL",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "assistant-ingenieur-stage-f-h-eiffage-construction-lorraine-10169d22",
+					"company": "Eiffage",
+					"title": "Assistant ingénieur - Stage F/H",
+					"city": "Rennes, Brittany",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
 					"slug": "internship-statistician-abbott-c48242c3",
 					"company": "Abbott",
 					"title": "Internship Statistician",
@@ -40355,6 +40468,17 @@
 					"city": null,
 					"country_code": "FR",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "fy27-intern-radio-interface-design-engineer-intern-5g-6g-14d5319d",
+					"company": "Qualcomm",
+					"title": "FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "Remote",
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
@@ -40618,6 +40742,61 @@
 					"title": "STAGE - Ingénieur Procédés H/F/X",
 					"city": "Serquigny",
 					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "process-engineering-internship-83d90692",
+					"company": "EssilorLuxottica",
+					"title": "Process Engineering Internship",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "manufacturing-quality-engineer-internship-6441616f",
+					"company": "EssilorLuxottica",
+					"title": "Manufacturing Quality Engineer Internship",
+					"city": "Rovereto, Trentino-Alto Adige",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "digital-management-ai-intern-e1491884",
+					"company": "EssilorLuxottica",
+					"title": "Digital Management & AI Intern",
+					"city": "Rovereto, Trentino-Alto Adige",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "hrbp-internship-sedico-acdef79a",
+					"company": "EssilorLuxottica",
+					"title": "HRBP Internship Sedico",
+					"city": "Sedico, Veneto",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "quality-management-system-internship-36d81462",
+					"company": "EssilorLuxottica",
+					"title": "Quality Management System internship",
+					"city": null,
+					"country_code": "IT",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-20",
@@ -41069,6 +41248,50 @@
 					"title": "UX Intern",
 					"city": "Gothenburg, Västra Götaland",
 					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "other"
+				},
+				{
+					"slug": "robotics-programming-for-quality-testing-internship-1525da55",
+					"company": "EssilorLuxottica",
+					"title": "Robotics Programming for Quality Testing Internship",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "other"
+				},
+				{
+					"slug": "junior-buyer-direct-sourcing-intern-5205816d",
+					"company": "EssilorLuxottica",
+					"title": "Junior Buyer & Direct Sourcing Intern",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "operations"
+				},
+				{
+					"slug": "stage-global-brand-manager-assistant-stellest-f-h-4a801c1e",
+					"company": "EssilorLuxottica",
+					"title": "STAGE - Global Brand Manager Assistant Stellest F/H",
+					"city": "Charenton-le-Pont, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "marketing"
+				},
+				{
+					"slug": "quality-laboratory-internship-e3782071",
+					"company": "EssilorLuxottica",
+					"title": "Quality Laboratory Internship",
+					"city": null,
+					"country_code": "IT",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-19",
@@ -42857,6 +43080,61 @@
 					"category": "other"
 				},
 				{
+					"slug": "merchandising-internship-847a81c1",
+					"company": "EssilorLuxottica",
+					"title": "Merchandising Internship",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
+				},
+				{
+					"slug": "stage-cost-controlling-financial-analyst-h-f-6d276aad",
+					"company": "EssilorLuxottica",
+					"title": "STAGE - Cost Controlling - Financial Analyst (H/F)",
+					"city": "Créteil, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
+				},
+				{
+					"slug": "middle-office-business-intelligence-intern-89321e66",
+					"company": "Bunge",
+					"title": "Middle Office & Business Intelligence Intern",
+					"city": "Sant Just Desvern, Catalonia",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "stage-ingenieur-etude-du-process-de-decoupe-a-la-forme-de-23c49aae",
+					"company": "EssilorLuxottica",
+					"title": "STAGE - Ingénieur (Etude du Process de découpe à la forme de verres ophtalmiques) (H/F)",
+					"city": "Créteil, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "hr-admin-internship-pederobba-f7bcf453",
+					"company": "EssilorLuxottica",
+					"title": "HR Admin Internship- Pederobba",
+					"city": "Sedico, Veneto",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": "€900",
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "summer-placement-quantity-surveyor-ireland-farrans-88790263",
 					"company": "Farrans",
 					"title": "Summer Placement Quantity Surveyor - Ireland",
@@ -43704,17 +43982,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "stazysta-stazystka-ds-zgodnosci-i-bezpieczenstwa-lotniczego-woodward-inc-baee1a73",
-					"company": "Woodward, Inc.",
-					"title": "Stażysta / Stażystka ds. Zgodności i Bezpieczeństwa Lotniczego",
-					"city": "Niepołomice, Lesser Poland",
-					"country_code": "PL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "internship-software-engineering-payments-cards-rabobank-f208b35c",
 					"company": "Rabobank",
 					"title": "Internship Software Engineering Payments Cards",
@@ -44516,262 +44783,21 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "finance"
-				},
+				}
+			],
+			"closed": [
 				{
-					"slug": "architecture-internship-stantec-ff56ac09",
-					"company": "Stantec",
-					"title": "Architecture Internship",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "hydraulic-engineering-internship-stantec-e5b99e35",
-					"company": "Stantec",
-					"title": "Hydraulic Engineering Internship",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "machine-learning-engineer-intern-noialabs-1505eaac",
-					"company": "Noialabs",
-					"title": "Machine Learning Engineer Intern",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "practicas-consultor-a-i-d-tic-ey-2cd6947e",
-					"company": "EY",
-					"title": "Prácticas Consultor/a I+D TIC",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "risk-consulting-intern-process-controls-ey-f225b218",
-					"company": "EY",
-					"title": "Risk Consulting Intern (Process & Controls)",
-					"city": "Bratislava, Bratislava",
-					"country_code": "SK",
-					"work_mode": "On-site",
-					"salary": "€7.50",
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "practicas-consultoria-i-d-energia-barcelona-ey-8264189d",
-					"company": "EY",
-					"title": "Prácticas Consultoría I+D Energía - Barcelona",
-					"city": "Barcelona, Catalonia",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "e-commerce-analyst-internship-essilorluxottica-group-fd535323",
-					"company": "EssilorLuxottica Group",
-					"title": "E-Commerce Analyst Internship",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "fy27-intern-optee-based-drivers-in-kinibi-os-6-months-sophia-qualcomm-e008c145",
-					"company": "Qualcomm",
-					"title": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
-					"city": "Sophia Antipolis, Provence-Alpes-Côte d'Azur",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
-					"slug": "fy27-research-intern-deep-learning-computer-vision-6-months-qualcomm-8efd4b59",
-					"company": "Qualcomm",
-					"title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "fy27-intern-machine-learning-embedded-systems-engineering-qualcomm-fe96482a",
-					"company": "Qualcomm",
-					"title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
-					"city": "Salzburg, Salzburg",
-					"country_code": "AT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "gestionnaire-indemnisation-auto-recours-simple-h-f-stage-d79c1c59",
-					"company": "Abeille IARD Santé",
-					"title": "Gestionnaire Indemnisation Auto - Recours simple (H/F) - Stage",
-					"city": "Mont-Saint-Aignan, Normandy",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-valuation-advisory-hotels-hospitality-h-f-c07ff6cc",
-					"company": "SAU-JLL Saudi Arabia",
-					"title": "Stagiaire | Valuation Advisory Hotels & Hospitality H/F",
-					"city": "Paris, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "stage-ingenieur-cybersecurite-grc-f-h-4a9797e5",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur Cybersécurité GRC F/H",
+					"slug": "stage-pfe-assistant-e-responsable-d-affaire-f-h-eiffage-construction-lorraine-62e95370",
+					"company": "EIFFAGE CONSTRUCTION LORRAINE",
+					"title": "Stage PFE assistant(e) Responsable d’Affaire F/H",
 					"city": "Toulouse, Occitanie",
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-23"
 				},
-				{
-					"slug": "stage-charger-d-amelioration-supply-chain-f-h-d79155fc",
-					"company": "Thales",
-					"title": "STAGE - Charger d'amélioration Supply Chain - F/H",
-					"city": "Orléans, Centre-Val de Loire",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
-					"slug": "stage-cellule-data-kpis-reporting-h-f-178fceae",
-					"company": "Thales",
-					"title": "STAGE – Cellule Data, KPIs & Reporting – H/F",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-data-intelligence-artificielle-h-f-139b728d",
-					"company": "Thales",
-					"title": "Stage – Ingénieur Data & Intelligence Artificielle – (H/F)",
-					"city": "Sophia Antipolis, Provence-Alpes-Côte d'Azur",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-assistant-project-manager-officer-f-h-d04c5bf0",
-					"company": "Thales",
-					"title": "STAGE – Assistant Project Manager Officer - F/H",
-					"city": "Orléans, Centre-Val de Loire",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
-					"slug": "clean-utilities-sustainability-intern-affeb986",
-					"company": "Sanofi Healthcare India Private Limited",
-					"title": "Sustainability & Facilities Intern",
-					"city": "Waterford, Munster",
-					"country_code": "IE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "internship-it-information-security-f295a428",
-					"company": "Hunkemöller Deutschland B.V. Co. KG",
-					"title": "Internship IT - Information Security",
-					"city": null,
-					"country_code": "NL",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "employment-channel-job-madrid-beca-de-planificacin-20098097-eae17416",
-					"company": "ACCIONA ESCO SLU",
-					"title": "Beca de Planificación",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "om-jobs-and-careers-job-eindhoven-data-analyst-intern-366375-d0aeb40a",
-					"company": "Signify",
-					"title": "Data Analyst Intern",
-					"city": "Eindhoven, North Brabant",
-					"country_code": "NL",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "com-coca-cola-careers-job-italy-milan-legal-intern-r-146785-be781f76",
-					"company": "The Coca-Cola Company",
-					"title": "Legal Intern",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "f-de-projet-digitalisation-mthodes-stage-tfe-f-h-jr2026-4824-cef5b9ce",
-					"company": "EIFFAGE CONSTRUCTION LORRAINE",
-					"title": "Chef de Projet Digitalisation & Méthodes - Stage TFE - F/H",
-					"city": "Limeil-Brévannes, Île-de-France",
-					"country_code": "FR",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				}
-			],
-			"closed": [
 				{
 					"slug": "intern-sales-executive-romania-delivery-hero-f2962c36",
 					"company": "Delivery Hero",
