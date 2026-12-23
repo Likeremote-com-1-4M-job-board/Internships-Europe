@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,716 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,717 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -610,7 +610,7 @@ Showing the newest 595 of 739; the full list is in [listings.json](listings.json
 
 ## 🇩🇪 Germany
 
-Showing the newest 427 of 1,137; the full list is in [listings.json](listings.json).
+Showing the newest 427 of 1,138; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |

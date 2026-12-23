@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-225 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+224 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -191,7 +191,6 @@
 | **Chiesi<br>Farmaceutici** | Working Student (all genders) Brand &amp; Customer Management Care | 🇩🇪 Hamburg, Hamburg | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-all-genders-brand-customer-management-care-chiesi-farmaceutici-06ed8cee?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **CTS Eventim** | Working Student Paid Media – Live Entertainment (m/f/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-paid-media-live-entertainment-m-f-d-cts-eventim-d567fe05?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Zalando SE** | Working Student Marketing - Video &amp; Motion Design (all genders) | 🇩🇪 Ansbach, Bavaria | — | Hybrid | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-marketing-video-motion-design-all-genders-zalando-se-cfdb1a03?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Clarios, LLC** | Praktikant/Werkstudent (m/w/d) im Bereich Interne Kommunikation | 🇩🇪 Hannover, Lower Saxony | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-werkstudent-m-w-d-im-bereich-interne-clarios-llc-990ce06d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Clera** | Marketing Intern | 🇩🇪 Berlin, Berlin | €24k–26k | On-site | Dec 14 | 🔒 |
 | **Clera** | Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 12 | 🔒 |
 | **Infineon** | Working Student - Project Management and Content Strategy (f/m/div) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 11 | 🔒 |

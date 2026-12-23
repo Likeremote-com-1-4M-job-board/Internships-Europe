@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-23T06:04:47.143Z",
-		"hash": "9d930bfb59dcb92f30ef5565d3ab1b48e0c7f345bdd0537aa00f4aec487fc5f9",
-		"open_total": 13314,
+		"generated_at": "2026-12-23T13:52:47.752Z",
+		"hash": "24523b60053c8440b000b23063bc182573767540eb3c9e2e70d177a8875d81f7",
+		"open_total": 13316,
 		"regions": {
 			"uk": {
 				"feed_count": 667,
@@ -11,12 +11,12 @@
 				"closed": 595
 			},
 			"de": {
-				"feed_count": 4733,
+				"feed_count": 4737,
 				"listed": 1000,
 				"closed": 688
 			},
 			"eu": {
-				"feed_count": 7914,
+				"feed_count": 7912,
 				"listed": 1000,
 				"closed": 704
 			}
@@ -22572,6 +22572,28 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werkstudent-nachhaltigkeit-m-w-d-enercon-c91152b7",
+					"company": "ENERCON",
+					"title": "Werkstudent Nachhaltigkeit (m/w/d)",
+					"city": "Bremen, Bremen",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€16",
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "working-student-sustainability-m-f-d-enercon-ee11f74b",
+					"company": "ENERCON",
+					"title": "Working Student Sustainability (m/f/d)",
+					"city": "Bremen, Bremen",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": "€16",
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "praktikant-m-w-d-group-accounting-ifrs-center-of-excellence-fresenius-58b85c31",
 					"company": "Fresenius",
 					"title": "Praktikant (m/w/d) Group Accounting – IFRS Center of Excellence",
@@ -25485,28 +25507,6 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
-				},
-				{
-					"slug": "praktikant-strukturmechanik-m-w-d-arianegroup-sas-681e491a",
-					"company": "ArianeGroup SAS",
-					"title": "Praktikant Strukturmechanik (m/w/d)",
-					"city": "Bremen, Bremen",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-werkstudent-m-w-d-im-bereich-interne-clarios-llc-990ce06d",
-					"company": "Clarios, LLC",
-					"title": "Praktikant/Werkstudent (m/w/d) im Bereich Interne Kommunikation",
-					"city": "Hannover, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "marketing"
 				}
 			],
 			"closed": [
