@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-24T06:09:54.977Z",
-		"hash": "cac728fe8e543b2d6daa836730c6d5b54e14d04de6f44bee384af1fe76565b4d",
-		"open_total": 12997,
+		"generated_at": "2026-12-24T13:57:19.293Z",
+		"hash": "431130290919fa9601b18006edd3fa5b289538d26b7dda6e0549813dfdb91df0",
+		"open_total": 12996,
 		"regions": {
 			"uk": {
 				"feed_count": 656,
@@ -16,7 +16,7 @@
 				"closed": 713
 			},
 			"eu": {
-				"feed_count": 7731,
+				"feed_count": 7730,
 				"listed": 1000,
 				"closed": 736
 			}
