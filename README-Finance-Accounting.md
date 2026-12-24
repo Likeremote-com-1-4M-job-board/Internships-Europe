@@ -4,12 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-189 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+190 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Point72** | 🆕 Quantitative Researcher Intern | 🇬🇧 United Kingdom | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantitative-researcher-intern-point72-828d2289?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **LegalAndGeneral** | Intern - Finance - London - 2027 | 🇬🇧 London, England | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-finance-london-2027-legalandgeneral-4bf7dd41?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **LegalAndGeneral** | Intern - Finance - Cardiff - 2027 | 🇬🇧 Cardiff, Wales | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-finance-cardiff-2027-legalandgeneral-ae3f36bf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Travelport** | Finance Intern | 🇬🇧 United Kingdom | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-intern-travelport-acea9a51?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -244,6 +245,9 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Point72** | 🆕 Quantitative Researcher Intern | 🇫🇷 France | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantitative-researcher-intern-point72-828d2289?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **AbbVie** | 🆕 Stagiaire Assurance Qualité, Production – H/F (6 mois) | 🇫🇷 Annecy, Auvergne-Rhône-Alpes | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-assurance-qualite-production-h-f-6-mois-abbvie-e849d9cf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Sopra Steria** | 🆕 Stage - Business Analyst - Services Financiers - Nantes | 🇫🇷 Nantes, Pays de la Loire | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-business-analyst-services-financiers-nantes-sopra-steria-4f5b4add?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Vion Food Group** | 🆕 Hbo-stage Finance &amp; Control | 🇳🇱 Boxtel, North Brabant | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/hbo-stage-finance-control-vion-food-group-dd884987?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Sunrock<br>Investments B.V.** | 🆕 Working Student Enterprise Risk Management | 🇳🇱 Amsterdam, North Holland | €16/hr | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-enterprise-risk-management-sunrock-investments-b-v-ba1c0255?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Drees &amp; Sommer SE** | 🆕 INTERNSHIP – Digital Portfolio Management (DPMO) | 🇪🇸 Málaga, Andalusia | — | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-digital-portfolio-management-dpmo-drees-sommer-se-828397e9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -310,9 +314,6 @@
 | **Marriott<br>International** | Finance Trainee (Becario) | 🇪🇸 Barcelona, Catalonia | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-trainee-becario-marriott-international-c9342814?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Zeekr EU** | Finance Internship | 🇳🇱 Amsterdam, North Holland | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-internship-zeekr-eu-f22c2293?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Sopra Steria** | Stage - Chief of Staff, Bureau du CEO (Services Financiers) | 🇫🇷 Paris, Île-de-France | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-chief-of-staff-bureau-du-ceo-services-financiers-sopra-steria-14808eec?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Rydge** | Stage Expertise Comptable F/H | 🇫🇷 Courbevoie, Île-de-France | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-expertise-comptable-f-h-rydge-2df0531d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Avery Dennison** | Internship: Financial Controlling | 🇳🇱 Oegstgeest, South Holland | €550 | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-financial-controlling-avery-dennison-e2db2b45?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Nordex** | Financial controller intern (m/f/d) | 🇪🇸 Madrid, Madrid | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-controller-intern-m-f-d-nordex-71e3d98d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **EY** | Risk Consulting Intern (Digital Risk) | 🇸🇰 Bratislava, Bratislava | €7.50 | On-site | Dec 18 | 🔒 |
 | **BIP** | Financial Services Stage - Regulatory reporting | 🇮🇹 Milan, Lombardy | €800–1k | On-site | Dec 17 | 🔒 |
 | **Renault Argentina<br>S.A.** | Stage M1-M2 Finance analyste financier Junior | 🇫🇷 Fontenay-sous-Bois, Île-de-France | — | — | Dec 17 | 🔒 |
