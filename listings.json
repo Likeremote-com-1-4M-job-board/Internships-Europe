@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-25T13:53:15.903Z",
-		"hash": "7e54789be5e32e1d808979dcd48dddb6b3287b6c037631b681bc2a508c15bf09",
-		"open_total": 12880,
+		"generated_at": "2026-12-25T22:58:39.081Z",
+		"hash": "ca85ce05df2ef00dcb9c48e556d2155b60f7347232b9371c538f4721bdfb63be",
+		"open_total": 12850,
 		"regions": {
 			"uk": {
 				"feed_count": 651,
@@ -11,12 +11,12 @@
 				"closed": 622
 			},
 			"de": {
-				"feed_count": 4574,
+				"feed_count": 4569,
 				"listed": 1000,
 				"closed": 715
 			},
 			"eu": {
-				"feed_count": 7655,
+				"feed_count": 7630,
 				"listed": 1000,
 				"closed": 750
 			}
@@ -5347,7 +5347,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-19",
-					"category": "other"
+					"category": "finance"
 				},
 				{
 					"slug": "software-engineering-summer-internship-2027-london-dd33ff0a",
@@ -6491,7 +6491,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-03",
-					"category": "other"
+					"category": "finance"
 				},
 				{
 					"slug": "12-month-placement-programme-audit-birmingham-july-2027-719b6090",
@@ -6502,7 +6502,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-03",
-					"category": "other"
+					"category": "finance"
 				},
 				{
 					"slug": "12-month-placement-programme-audit-bristol-july-2027-c31fa278",
@@ -6513,7 +6513,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-03",
-					"category": "other"
+					"category": "finance"
 				},
 				{
 					"slug": "12-month-placement-programme-private-client-tax-southampton-bca9e015",
@@ -6524,7 +6524,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-03",
-					"category": "other"
+					"category": "finance"
 				},
 				{
 					"slug": "strategic-pricing-intern-leeds-united-kingdom-b6d2ec0d",

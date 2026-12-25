@@ -4,11 +4,11 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,727 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,722 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
-Showing the newest 603 of 748; the full list is in [listings.json](listings.json).
+Showing the newest 603 of 743; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -405,7 +405,6 @@ Showing the newest 603 of 748; the full list is in [listings.json](listings.json
 | **EDF UK** | Safety and Emergency Planning Industrial Placement | 🇬🇧 United Kingdom | — | On-site | Nov 20 | 🔒 |
 | **John Deere** | Student Placement - Sales and Marketing | 🇬🇧 United Kingdom | — | On-site | Nov 20 | 🔒 |
 | **John Deere** | Student Placement - Turf &amp; Precision Guidance | 🇬🇧 United Kingdom | — | On-site | Nov 20 | 🔒 |
-| **Welltower** | '27 Summer Analyst (Undergrad) – Real Estate Investments | 🇬🇧 United Kingdom | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/27-summer-analyst-undergrad-real-estate-investments-1b4df01f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Sutherland** | HR Operations (Internship) | 🇬🇧 United Kingdom | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/hr-operations-internship-fabe066b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Ventana Medical<br>Systems, Inc.** | Biostatistics PhD Summer Internship | 🇬🇧 United Kingdom | — | — | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/biostatistics-phd-summer-internship-cdba9631?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Hitachi Vantara** | TB TEST HEU UK JR INTERN | 🇬🇧 Remote | — | Remote | Nov 19 | 🔒 |
@@ -585,10 +584,6 @@ Showing the newest 603 of 748; the full list is in [listings.json](listings.json
 | **Bosch Group** | Undergraduate Placement Year 2027 –Development Engineering - Gas/Hydrogen Intern | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Olsson** | Student Internship - Construction Materials Testing | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – HSE Intern | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
-| **SW Group** | 12-Month Placement Programme, Audit - Southampton (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-southampton-july-2027-915fd510?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SW Group** | 12-Month Placement Programme, Audit, Birmingham (July 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-birmingham-july-2027-719b6090?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SW Group** | 12-Month Placement Programme, Audit - Bristol (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-bristol-july-2027-c31fa278?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SW Group** | 12-Month Placement Programme, Private Client Tax - Southampton (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-private-client-tax-southampton-bca9e015?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **CMA Fortrea<br>Patient Access<br>Inc.** | Strategic Pricing Intern (Leeds, United Kingdom) | 🇬🇧 Remote | — | Remote | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-pricing-intern-leeds-united-kingdom-b6d2ec0d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Honeywell** | Intern Channel Excellence Analyst | 🇬🇧 United Kingdom | — | Hybrid | Nov 3 | 🔒 |
 | **KION Group** | Campus visit Dematic @ Manchester University - Placement student | 🇬🇧 United Kingdom | — | On-site | Nov 3 | 🔒 |
@@ -615,6 +610,11 @@ Showing the newest 603 of 748; the full list is in [listings.json](listings.json
 | **Barclays** | 2027 Compliance Analyst Summer Internship Programme London | 🇬🇧 United Kingdom | — | — | Nov 2 | 🔒 |
 | **Jj** | Clinical Study Administration - Student Placement 2027 | 🇬🇧 United Kingdom | — | Hybrid | Nov 2 | 🔒 |
 | **Vertex<br>Pharmaceuticals<br>Inc (US)** | Data, Technology and Engineering Industrial Placement Student (12 months) | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
+| **CrowdStrike Israel<br>RD Ltd** | Sales Excellence Elite Intern - Summer 2027 (Reading, GBR) | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
+| **Phaidra** | PhD Research Intern, Causal Inference and Calibration for Physical Simulators | 🇬🇧 Remote | — | Remote | Oct 31 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/phd-research-intern-causal-inference-and-calibration-for-5b01ceb3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Phaidra** | PhD Research Intern, Scientific Library of HVAC Simulators | 🇬🇧 Remote | — | Remote | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/phd-research-intern-scientific-library-of-hvac-simulators-4067aaac?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Meta** | Research Scientist Intern, Photorealistic Telepresence (PhD) | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/research-scientist-intern-photorealistic-telepresence-phd-69395752?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Medpace** | Feasibility &amp; Proposals Internship (12-months) London | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/feasibility-proposals-internship-12-months-london-eb8717c2?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇩🇪 Germany
 

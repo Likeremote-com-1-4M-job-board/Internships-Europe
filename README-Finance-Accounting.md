@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-192 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+197 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -81,6 +81,7 @@
 | **AIG** | 2027 Underwriting Summer Internship - Lex London US Casualty Construction | 🇬🇧 London, England | — | On-site | Nov 23 | 🔒 |
 | **Electrosonic** | Finance Intern - ERP Support (Temporary \| Part Time) | 🇬🇧 Remote | — | Remote | Nov 23 | 🔒 |
 | **Ardian** | Corporate Finance Intern - January 2027 \| London | 🇬🇧 United Kingdom | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/corporate-finance-intern-january-2027-london-8ec35e8f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Welltower** | '27 Summer Analyst (Undergrad) – Real Estate Investments | 🇬🇧 United Kingdom | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/27-summer-analyst-undergrad-real-estate-investments-1b4df01f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Schonfeld** | 2027 PhD Quantitative Research Intern | 🇬🇧 London, England | — | On-site | Nov 19 | 🔒 |
 | **Belmond** | Finance Intern (12 months) | 🇬🇧 United Kingdom | — | Hybrid | Nov 18 | 🔒 |
 | **Ryan** | Intern, Tax Technology - Summer 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-tax-technology-summer-2027-98681f1b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -111,6 +112,10 @@
 | **Iwoca.co.uk** | M&amp;A Intern | 🇬🇧 United Kingdom | — | Hybrid | Nov 5 | 🔒 |
 | **Hasbro** | 2027 Summer Internships - Finance - \[LONDON, UK\] | 🇬🇧 London, England | — | Hybrid | Nov 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-internships-finance-london-uk-c787321c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SW Group** | Internship Programme, Private Client Tax - Salisbury (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-programme-private-client-tax-salisbury-july-2027-96ce2223?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **SW Group** | 12-Month Placement Programme, Audit - Southampton (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-southampton-july-2027-915fd510?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **SW Group** | 12-Month Placement Programme, Audit, Birmingham (July 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-birmingham-july-2027-719b6090?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **SW Group** | 12-Month Placement Programme, Audit - Bristol (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-audit-bristol-july-2027-c31fa278?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **SW Group** | 12-Month Placement Programme, Private Client Tax - Southampton (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/12-month-placement-programme-private-client-tax-southampton-bca9e015?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **LSEG** | Intern - Finance Engineer | 🇬🇧 United Kingdom | — | Hybrid | Nov 3 | 🔒 |
 | **LSEG** | Intern - Quantitative Services | 🇬🇧 United Kingdom | — | Hybrid | Nov 3 | 🔒 |
 | **Glencore** | Glencore – 2027 Industrial Placement Programme – Marine Assurance &amp; Shipping Operations | 🇬🇧 London, England | — | On-site | Nov 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/glencore-2027-industrial-placement-programme-marine-dc1bec51?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
