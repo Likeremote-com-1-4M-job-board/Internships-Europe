@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-25T06:05:21.878Z",
-		"hash": "bdbffa423d0a57e68b31f26a1cf23b80233852e859c2346d79df9c0e7107d5c7",
-		"open_total": 12915,
+		"generated_at": "2026-12-25T13:53:15.903Z",
+		"hash": "7e54789be5e32e1d808979dcd48dddb6b3287b6c037631b681bc2a508c15bf09",
+		"open_total": 12880,
 		"regions": {
 			"uk": {
-				"feed_count": 652,
-				"listed": 652,
+				"feed_count": 651,
+				"listed": 651,
 				"closed": 622
 			},
 			"de": {
-				"feed_count": 4586,
+				"feed_count": 4574,
 				"listed": 1000,
 				"closed": 715
 			},
 			"eu": {
-				"feed_count": 7677,
+				"feed_count": 7655,
 				"listed": 1000,
 				"closed": 750
 			}
@@ -7184,17 +7184,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "publisher-development-intern-b819ff99",
-					"company": "Connexity | Skimlinks, a Taboola company",
-					"title": "Publisher Development Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-26",
 					"category": "other"
 				}
 			],
