@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-26T13:09:28.619Z",
-		"hash": "4744c5cb400e5654f809656c85205894a5aac03427a3e10a316b5ca99ce68d16",
-		"open_total": 12689,
+		"generated_at": "2026-12-26T21:52:32.154Z",
+		"hash": "5418ea088f2b4bd4b2845c664b5f8472a7feb35f1dbf9cbc1711420ad9ebb44d",
+		"open_total": 12656,
 		"regions": {
 			"uk": {
-				"feed_count": 649,
-				"listed": 649,
+				"feed_count": 648,
+				"listed": 648,
 				"closed": 627
 			},
 			"de": {
-				"feed_count": 4545,
+				"feed_count": 4541,
 				"listed": 1000,
 				"closed": 716
 			},
 			"eu": {
-				"feed_count": 7495,
+				"feed_count": 7467,
 				"listed": 1000,
 				"closed": 752
 			}
@@ -7152,17 +7152,6 @@
 					"salary": null,
 					"posted": "2026-10-28",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "summer-internship-2027-9a40714a",
-					"company": "Tudor Group",
-					"title": "Summer Internship 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "$35 – $55",
-					"posted": "2026-10-27",
-					"category": "other"
 				}
 			],
 			"closed": [
