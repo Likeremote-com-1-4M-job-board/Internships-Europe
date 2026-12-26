@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-26T05:57:21.970Z",
-		"hash": "f03eaae3817e7e80b1396f483326648504c4560345b16ddbcfc3b6385ef3cb44",
-		"open_total": 12732,
+		"generated_at": "2026-12-26T13:09:28.619Z",
+		"hash": "4744c5cb400e5654f809656c85205894a5aac03427a3e10a316b5ca99ce68d16",
+		"open_total": 12689,
 		"regions": {
 			"uk": {
-				"feed_count": 652,
-				"listed": 652,
+				"feed_count": 649,
+				"listed": 649,
 				"closed": 627
 			},
 			"de": {
-				"feed_count": 4560,
+				"feed_count": 4545,
 				"listed": 1000,
 				"closed": 716
 			},
 			"eu": {
-				"feed_count": 7520,
+				"feed_count": 7495,
 				"listed": 1000,
 				"closed": 752
 			}
@@ -7161,39 +7161,6 @@
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": "$35 – $55",
-					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "summer-internship-digital-design-engineer-2ae01880",
-					"company": "lowRISC CIC",
-					"title": "Summer internship – Digital Design Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "mba-intern-2027-english-bahasa-indonesia-6f7d82e0",
-					"company": "Google",
-					"title": "MBA Intern, 2027 (English, Bahasa Indonesia)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-27",
-					"category": "other"
-				},
-				{
-					"slug": "business-intern-2027-english-bahasa-indonesia-11a9f953",
-					"company": "Google",
-					"title": "Business Intern, 2027 (English, Bahasa Indonesia)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
 					"posted": "2026-10-27",
 					"category": "other"
 				}
