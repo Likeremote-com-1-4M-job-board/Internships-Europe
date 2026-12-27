@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-27T13:22:27.912Z",
-		"hash": "1a185eaf019395b8c798aacb5496856b944239f6933c72da04f5b8dd26ade1cd",
-		"open_total": 12539,
+		"generated_at": "2026-12-27T22:19:05.766Z",
+		"hash": "f7aa9ed0f2640193ef2e1228203f80cc0b1050e9beac89c8d2dcc8db6862eef6",
+		"open_total": 12501,
 		"regions": {
 			"uk": {
-				"feed_count": 642,
-				"listed": 642,
+				"feed_count": 641,
+				"listed": 641,
 				"closed": 629
 			},
 			"de": {
-				"feed_count": 4521,
+				"feed_count": 4513,
 				"listed": 1000,
 				"closed": 717
 			},
 			"eu": {
-				"feed_count": 7376,
+				"feed_count": 7347,
 				"listed": 1000,
 				"closed": 756
 			}
@@ -7074,17 +7074,6 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "intern-infrastructure-major-projects-team-8e57f1b6",
-					"company": "Gardiner and Theobald LLP",
-					"title": "Intern - Infrastructure & Major Projects Team",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
 					"category": "other"
 				}
 			],
