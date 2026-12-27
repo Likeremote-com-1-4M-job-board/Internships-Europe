@@ -1,30 +1,52 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-26T21:52:32.154Z",
-		"hash": "5418ea088f2b4bd4b2845c664b5f8472a7feb35f1dbf9cbc1711420ad9ebb44d",
-		"open_total": 12656,
+		"generated_at": "2026-12-27T05:49:39.193Z",
+		"hash": "2c2699404e396c713098393916d1ca3b0d4557831c3b3096cb1a4c2353982478",
+		"open_total": 12578,
 		"regions": {
 			"uk": {
-				"feed_count": 648,
-				"listed": 648,
-				"closed": 627
+				"feed_count": 642,
+				"listed": 642,
+				"closed": 629
 			},
 			"de": {
-				"feed_count": 4541,
+				"feed_count": 4539,
 				"listed": 1000,
-				"closed": 716
+				"closed": 717
 			},
 			"eu": {
-				"feed_count": 7467,
+				"feed_count": 7397,
 				"listed": 1000,
-				"closed": 752
+				"closed": 756
 			}
 		}
 	},
 	"regions": {
 		"uk": {
 			"open": [
+				{
+					"slug": "environmental-health-safety-12-month-placement-scheme-caterpillar-d953c4da",
+					"company": "Caterpillar",
+					"title": "Environmental Health & Safety (12 Month Placement Scheme)",
+					"city": "Belfast, Northern Ireland",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "engineering-and-project-management-12-month-industrial-caterpillar-ecc78892",
+					"company": "Caterpillar",
+					"title": "Engineering and Project Management 12 Month Industrial Placement Scheme",
+					"city": "Shrewsbury, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
 				{
 					"slug": "operations-analyst-internship-helical-17add4a6",
 					"company": "Helical",
@@ -730,17 +752,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "ft-operations-intern-6-month-starting-january-2027-financial-times-610cb489",
-					"company": "Financial Times",
-					"title": "FT Operations Intern (6 month, starting January 2027)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
 					"slug": "cs-intern-sv2-5-hapag-lloyd-6a681991",
 					"company": "Hapag-Lloyd",
 					"title": "CS intern SV2/5",
@@ -767,17 +778,6 @@
 					"company": "TikTok",
 					"title": "Scaled Client Solutions Program - Intern (GBS) - 2027 Start",
 					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "customer-service-intern-cl4-hapag-lloyd-f9636850",
-					"company": "Hapag-Lloyd",
-					"title": "Customer Service Intern CL4",
-					"city": "Liverpool, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -1861,6 +1861,17 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
+				},
+				{
+					"slug": "software-development-intern-omterra-ac76444d",
+					"company": "Omterra",
+					"title": "Software Development Intern",
+					"city": "Bournemouth, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "software-engineering"
 				},
 				{
 					"slug": "continuous-improvement-intern-omterra-44cca5bd",
@@ -7075,86 +7086,33 @@
 					"salary": null,
 					"posted": "2026-10-28",
 					"category": "other"
-				},
-				{
-					"slug": "summer-intern-software-engineering-javelin-global-commodities-8e19023a",
-					"company": "Javelin Global Commodities",
-					"title": "Summer Intern: Software Engineering",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "member-of-technical-staff-intern-27dbe641",
-					"company": "Axiom Math",
-					"title": "Member of Technical Staff Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "industrial-placement-supportability-engineer-003eb626",
-					"company": "Leonardo SpA",
-					"title": "Industrial Placement - Supportability Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "industrial-placement-systems-engineer-c13be6b8",
-					"company": "Leonardo SpA",
-					"title": "Industrial Placement - Systems Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "quantitative-analyst-intern-digital-assets-market-making-hft-f7106d1e",
-					"company": "Keyrock",
-					"title": "Quantitative Analyst Intern - Digital Assets Market Making (HFT)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "other"
-				},
-				{
-					"slug": "defi-quant-research-intern-digital-assets-market-making-bb5eb2a7",
-					"company": "Keyrock",
-					"title": "DeFi Quant Research Intern - Digital Assets Market Making",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "finance"
-				},
-				{
-					"slug": "internship-fpga-hardware-design-engineer-f21bda40",
-					"company": "Altera",
-					"title": "Internship – FPGA Hardware Design Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-28",
-					"category": "hardware-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "ft-operations-intern-6-month-starting-january-2027-financial-times-610cb489",
+					"company": "Financial Times",
+					"title": "FT Operations Intern (6 month, starting January 2027)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "operations",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "customer-service-intern-cl4-hapag-lloyd-f9636850",
+					"company": "Hapag-Lloyd",
+					"title": "Customer Service Intern CL4",
+					"city": "Liverpool, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
 				{
 					"slug": "residential-surveying-intern-london-july-2027-start-344ebdff",
 					"company": "SAU-JLL Saudi Arabia",
@@ -14684,6 +14642,39 @@
 		"de": {
 			"open": [
 				{
+					"slug": "achabiturs-fos-wirtschaft-und-verwaltung-2027-m-w-d-30210009-3c23c722",
+					"company": "Carrier",
+					"title": "Jahrespraktikum im Rahmen des Fachabiturs (FOS) Wirtschaft und Verwaltung 2027 (m/w/d)",
+					"city": "Allendorf, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-im-bereich-sustainability-m-w-d-ventana-medical-systems-inc-ca667ac7",
+					"company": "Ventana Medical Systems, Inc.",
+					"title": "Praktikum im Bereich Sustainability (m/w/d)",
+					"city": "Mannheim, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-organische-synthese-ventana-medical-systems-inc-5a4af3be",
+					"company": "Ventana Medical Systems, Inc.",
+					"title": "Praktikum organische Synthese",
+					"city": "Penzberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-in-marketing-m-w-d-18-20-std-pro-woche-intilion-a097cd08",
 					"company": "Intilion",
 					"title": "Werkstudent:in Marketing (m|w|d) - 18-20 Std. pro Woche",
@@ -19799,17 +19790,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "werkstudent-content-brand-m-w-d-clera-95e551a2",
-					"company": "Clera",
-					"title": "Werkstudent Content & Brand (m/w/d)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-19",
-					"category": "marketing"
-				},
-				{
 					"slug": "rmany-fos-praktikant-in-maschinenbau-elektrotechnik-30218523-f1f2d736",
 					"company": "Carrier",
 					"title": "FOS Praktikant/in Maschinenbau & Elektrotechnik 2027",
@@ -19819,6 +19799,17 @@
 					"salary": null,
 					"posted": "2026-12-19",
 					"category": "hardware-engineering"
+				},
+				{
+					"slug": "internship-implementation-of-digital-solutions-in-process-metso-884038b3",
+					"company": "Metso",
+					"title": "Internship - Implementation of Digital Solutions in process industry (m/w/d)",
+					"city": "Oberursel, Hesse",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": "€5.30",
+					"posted": "2026-12-18",
+					"category": "other"
 				},
 				{
 					"slug": "praktikant-w-m-d-energiewende-wasserstoff-innovative-drees-sommer-se-a1cb3191",
@@ -23627,6 +23618,17 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werkstudent-w-m-d-konfigurationsmanagement-turbinenschaufeln-omterra-e5cca31a",
+					"company": "Omterra",
+					"title": "Werkstudent (w/m/d) Konfigurationsmanagement Turbinenschaufeln für Gasturbinen",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-w-m-d-planung-mit-schwerpunkt-digitalisierung-omterra-700dfec0",
 					"company": "Omterra",
 					"title": "Werkstudent (w/m/d) - Planung mit Schwerpunkt Digitalisierung",
@@ -25638,53 +25640,21 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "bachelorarbeit-semesterarbeit-automatisierungspotenzialen-fraunhofer-gesellschaft-9b9c2cf2",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Bachelorarbeit/Semesterarbeit: Automatisierungspotenzialen - Where to automate?",
-					"city": "Augsburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "bachelor-masterarbeit-im-bereich-nachhaltige-fraunhofer-gesellschaft-1a56d3bd",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Bachelor-/Masterarbeit im Bereich »Nachhaltige Materiallieferkette und Life Cycle Engineering«",
-					"city": "Braunschweig, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "schulerpraktikant-m-w-d-getinge-34d9ea18",
-					"company": "Getinge",
-					"title": "Schülerpraktikant (m/w/d)",
-					"city": "Hechingen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-in-account-management-vertriebsassistenz-adesso-4cd94bfe",
-					"company": "adesso",
-					"title": "Werkstudent/-in Account Management / Vertriebsassistenz Versicherungen (all genders)",
-					"city": "Köln, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "werkstudent-content-brand-m-w-d-clera-95e551a2",
+					"company": "Clera",
+					"title": "Werkstudent Content & Brand (m/w/d)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "marketing",
+					"closed_at": "2026-12-27"
+				},
 				{
 					"slug": "intern-d-f-m-aftermarket-procurement-for-aerostructure-airbus-helicopters-inc-10b48ce9",
 					"company": "Airbus Helicopters, Inc.",
@@ -34282,6 +34252,50 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "intern-space-infrastructure-novaspace-bf247f0c",
+					"company": "Novaspace",
+					"title": "Intern Space Infrastructure",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
+					"slug": "stage-commercial-ultrasons-poc-cvus-ile-de-france-ge-medical-systems-polska-sp-z-fa247e19",
+					"company": "GE Medical Systems Polska Sp. z o.o.",
+					"title": "Stage Commercial Ultrasons POC/CVUS – Île-de-France",
+					"city": "Buc, Île-de-France",
+					"country_code": "FR",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
+					"slug": "stage-assistant-e-store-planning-h-f-richemont-edc5b130",
+					"company": "Richemont",
+					"title": "STAGE - Assistant(e) Store Planning H/F",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
+					"slug": "sales-stylist-stage-levis-c8544d42",
+					"company": "Levis",
+					"title": "Sales Stylist - Stage",
+					"city": null,
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "other"
+				},
+				{
 					"slug": "retail-operations-internship-audemars-piguet-be91187e",
 					"company": "Audemars Piguet",
 					"title": "Retail Operations Internship",
@@ -34291,17 +34305,6 @@
 					"salary": null,
 					"posted": "2026-12-25",
 					"category": "operations"
-				},
-				{
-					"slug": "category-management-intern-delivery-hero-4ecff84c",
-					"company": "Delivery Hero",
-					"title": "Category Management Intern",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-25",
-					"category": "other"
 				},
 				{
 					"slug": "corporate-communications-intern-f-m-x-accorcorpo-0879773c",
@@ -34553,17 +34556,6 @@
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-24",
-					"category": "other"
-				},
-				{
-					"slug": "responsibility-intern-ace-tate-42e53fb9",
-					"company": "Ace & Tate",
-					"title": "Responsibility Intern",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": "€650",
 					"posted": "2026-12-24",
 					"category": "other"
 				},
@@ -35899,17 +35891,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "finance-intern-hilton-bbc3bb75",
-					"company": "Hilton",
-					"title": "Finance Intern",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "finance"
-				},
-				{
 					"slug": "stage-legal-kpn-95f3e87f",
 					"company": "KPN",
 					"title": "Stage Legal",
@@ -36018,17 +35999,6 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "finance"
-				},
-				{
-					"slug": "front-office-intern-hilton-e9a37a51",
-					"company": "Hilton",
-					"title": "Front Office Intern",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "other"
 				},
 				{
 					"slug": "stage-consultant-scientifique-en-innovation-specialisation-abgi-02c7e7b8",
@@ -45283,6 +45253,54 @@
 				}
 			],
 			"closed": [
+				{
+					"slug": "category-management-intern-delivery-hero-4ecff84c",
+					"company": "Delivery Hero",
+					"title": "Category Management Intern",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "responsibility-intern-ace-tate-42e53fb9",
+					"company": "Ace & Tate",
+					"title": "Responsibility Intern",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": "€650",
+					"posted": "2026-12-24",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "finance-intern-hilton-bbc3bb75",
+					"company": "Hilton",
+					"title": "Finance Intern",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "finance",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "front-office-intern-hilton-e9a37a51",
+					"company": "Hilton",
+					"title": "Front Office Intern",
+					"city": "Amsterdam, North Holland",
+					"country_code": "NL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
 				{
 					"slug": "becario-2-mutua-dc3b3259",
 					"company": "Mutua",

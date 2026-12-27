@@ -4,13 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-127 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+126 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Caterpillar** | 🆕 Electrical Systems Engineering - 12 Month Industrial Placement Scheme | 🇬🇧 Peterborough, England | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electrical-systems-engineering-12-month-industrial-placement-caterpillar-a03eb306?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Caterpillar** | Electrical Systems Engineering - 12 Month Industrial Placement Scheme | 🇬🇧 Peterborough, England | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electrical-systems-engineering-12-month-industrial-placement-caterpillar-a03eb306?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Lactalis** | Student - Quality Technician Intern - Summer 2027 (4 or 8 month) | 🇬🇧 United Kingdom | $24–29 | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/student-quality-technician-intern-summer-2027-4-or-8-month-lactalis-e64304ff?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **The Focusrite<br>Group** | Mechanical Designer (12-month placement) | 🇬🇧 High Wycombe, England | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mechanical-designer-12-month-placement-the-focusrite-group-9a1585ee?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Fortescue** | Industrial Placement (2027-2028) - Powertrain - Jaguar TCS Racing | 🇬🇧 Kidlington, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/industrial-placement-2027-2028-powertrain-jaguar-tcs-racing-fortescue-efa0455b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -71,7 +71,6 @@
 | **Honeywell** | Electronics Engineer Intern (m/f/d) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electronics-engineer-intern-m-f-d-c1098ada?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **MBDA** | Navigation Electronic Warfare Engineer - Summer Placement 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/navigation-electronic-warfare-engineer-summer-placement-2027-3fae7eed?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **MBDA** | Safety and Reliability Engineer - Summer Placement 2027 | 🇬🇧 United Kingdom | — | Hybrid | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/safety-and-reliability-engineer-summer-placement-2027-bf610f49?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Altera** | Internship – FPGA Hardware Design Engineer | 🇬🇧 United Kingdom | — | On-site | Oct 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-fpga-hardware-design-engineer-f21bda40?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Aerospace<br>Corporation** | Intern - Systems &amp; Electronic Engineer | 🇬🇧 United Kingdom | — | Hybrid | Oct 28 | 🔒 |
 | **Renesas<br>Electronics** | Intern, Analog | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **Honeywell** | Intern Bachelors - Mechanical Engineer (m/f/d) | 🇬🇧 United Kingdom | — | Hybrid | Oct 23 | 🔒 |
