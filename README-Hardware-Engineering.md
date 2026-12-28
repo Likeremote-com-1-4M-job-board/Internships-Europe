@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-126 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+124 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -69,8 +69,6 @@
 | **Google** | Silicon Manufacturing Intern, 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – Manufacturing Engineering Intern | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Honeywell** | Electronics Engineer Intern (m/f/d) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electronics-engineer-intern-m-f-d-c1098ada?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **MBDA** | Navigation Electronic Warfare Engineer - Summer Placement 2027 | 🇬🇧 United Kingdom | — | On-site | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/navigation-electronic-warfare-engineer-summer-placement-2027-3fae7eed?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **MBDA** | Safety and Reliability Engineer - Summer Placement 2027 | 🇬🇧 United Kingdom | — | Hybrid | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/safety-and-reliability-engineer-summer-placement-2027-bf610f49?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Aerospace<br>Corporation** | Intern - Systems &amp; Electronic Engineer | 🇬🇧 United Kingdom | — | Hybrid | Oct 28 | 🔒 |
 | **Renesas<br>Electronics** | Intern, Analog | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **Honeywell** | Intern Bachelors - Mechanical Engineer (m/f/d) | 🇬🇧 United Kingdom | — | Hybrid | Oct 23 | 🔒 |

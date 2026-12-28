@@ -60,6 +60,7 @@
 | **Thermo Fisher<br>Scientific** | Engineering Operations Intern | 🇬🇧 Swindon, England | — | On-site | Nov 18 | 🔒 |
 | **Bosch Group** | ETAS Agile Product Delivery Intern | 🇬🇧 United Kingdom | — | On-site | Nov 18 | 🔒 |
 | **GlaxoSmithKline<br>Services Unlimited** | Procurement Industrial Placement, 2027 | 🇬🇧 United Kingdom | — | Hybrid | Nov 17 | 🔒 |
+| **Omterra** | Supply Chain Intern (13 Months) | 🇬🇧 Warwick, England | — | On-site | Nov 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-intern-13-months-omterra-781a5e09?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cummins** | Placement Student- Supply Chain Logistics | 🇬🇧 United Kingdom | — | On-site | Nov 16 | 🔒 |
 | **Cummins** | Placement Student- Supply Chain Logistics | 🇬🇧 United Kingdom | — | On-site | Nov 16 | 🔒 |
 | **Cummins** | Placement Student- Transportation Analyst | 🇬🇧 United Kingdom | — | On-site | Nov 16 | 🔒 |
@@ -82,7 +83,6 @@
 | **Pixi Beauty** | Operations Intern - UK | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
 | **Cawood Scientific** | Operational Excellence Intern - Summer 2027 - Bracknell | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-intern-summer-2027-bracknell-8e0d087d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cawood Scientific** | Operational Excellence Intern - Summer 2027 - Selby | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-intern-summer-2027-selby-d11bd2db?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Cawood Scientific** | Operational Excellence Intern - Summer 2027 - Manchester | 🇬🇧 United Kingdom | — | On-site | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-intern-summer-2027-manchester-54831a1b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Image Frame<br>Investment (UK)<br>Limited** | Games Research Operations Intern | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **TikTok** | (Chinese Speaker) Shopping Center Operations Project Intern (TikTok Shop Italy) - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **TikTok** | LIVE Operations Project Intern (TikTok Shop) - 2026 Start - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |

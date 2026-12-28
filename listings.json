@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-28T06:41:32.665Z",
-		"hash": "1ebdd86587c2c970449746a4cb1720561aab30ee33917f181eaaa32d589599b4",
-		"open_total": 12445,
+		"generated_at": "2026-12-28T22:30:34.879Z",
+		"hash": "5010377e7655af9a212f1aeb1db787d48ccc2e37c5dad0e90e331e591cd92ca8",
+		"open_total": 12330,
 		"regions": {
 			"uk": {
-				"feed_count": 641,
-				"listed": 641,
-				"closed": 629
+				"feed_count": 627,
+				"listed": 627,
+				"closed": 632
 			},
 			"de": {
-				"feed_count": 4514,
+				"feed_count": 4501,
 				"listed": 1000,
 				"closed": 718
 			},
 			"eu": {
-				"feed_count": 7290,
+				"feed_count": 7202,
 				"listed": 1000,
 				"closed": 756
 			}
@@ -1654,6 +1654,17 @@
 					"category": "operations"
 				},
 				{
+					"slug": "technical-marketing-intern-strategic-student-program-siemens-87059075",
+					"company": "Siemens",
+					"title": "Technical Marketing Intern - Strategic Student Program",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "marketing"
+				},
+				{
 					"slug": "architecture-and-innovation-software-engineering-internship-g-research-f35918c3",
 					"company": "G-Research",
 					"title": "Architecture and Innovation Software Engineering Internship",
@@ -1858,6 +1869,17 @@
 					"city": "Nottingham, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "talent-development-engagement-intern-strategic-student-siemens-9c096b33",
+					"company": "Siemens",
+					"title": "Talent Development & Engagement Intern - Strategic Student Program",
+					"city": "Solihull, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
@@ -2318,6 +2340,17 @@
 					"company": "University of Birmingham",
 					"title": "Learning and Engagement Intern - Barber Institute of Fine Art - 55335 - Grade 2",
 					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "other"
+				},
+				{
+					"slug": "sales-engineering-intern-bids-omterra-26e52161",
+					"company": "Omterra",
+					"title": "Sales Engineering Intern (Bids)",
+					"city": "Newcastle upon Tyne, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
@@ -3524,17 +3557,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-equity-research-off-cycle-internship-program-london-jpmorgan-chase-161e478f",
-					"company": "JPMorgan Chase",
-					"title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-08",
-					"category": "finance"
-				},
-				{
 					"slug": "year-in-industry-installation-optimization-and-contract-rwe-96bb41a2",
 					"company": "RWE",
 					"title": "Year In Industry Installation Optimization and Contract Management",
@@ -3728,6 +3750,17 @@
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "software-engineer-intern-strategic-student-program-siemens-968780f9",
+					"company": "Siemens",
+					"title": "Software Engineer Intern - Strategic Student Program",
+					"city": "Altrincham, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-07",
 					"category": "software-engineering"
@@ -4910,6 +4943,17 @@
 					"category": "finance"
 				},
 				{
+					"slug": "business-intern-12-months-siemens-112b33ee",
+					"company": "Siemens",
+					"title": "Business Intern (12 months)",
+					"city": "Manchester, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "other"
+				},
+				{
 					"slug": "customer-experience-summer-internship-2027-nationwide-building-society-9f255691",
 					"company": "Nationwide Building Society",
 					"title": "Customer Experience Summer Internship 2027",
@@ -5196,17 +5240,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-machine-learning-center-of-excellence-time-series-and-04044815",
-					"company": "JPMorgan Chase",
-					"title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-23",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "placement-student-customer-order-management-scp-6b9ebd38",
 					"company": "Cummins",
 					"title": "Placement Student - Customer Order Management SCP",
@@ -5433,6 +5466,17 @@
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-19",
+					"category": "other"
+				},
+				{
+					"slug": "sustainability-intern-12-months-siemens-fc5e0b1f",
+					"company": "Siemens",
+					"title": "Sustainability Intern (12 Months)",
+					"city": "Manchester, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-11-19",
 					"category": "other"
@@ -5735,6 +5779,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "supply-chain-intern-13-months-omterra-781a5e09",
+					"company": "Omterra",
+					"title": "Supply Chain Intern (13 Months)",
+					"city": "Warwick, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "operations"
+				},
+				{
 					"slug": "eh-s-industrial-placement-student-85cdb9c1",
 					"company": "RTX",
 					"title": "EH&S Industrial Placement Student",
@@ -5777,17 +5832,6 @@
 					"salary": null,
 					"posted": "2026-11-14",
 					"category": "other"
-				},
-				{
-					"slug": "2027-quantitative-research-markets-associate-program-off-9a0fb7df",
-					"company": "JPMorgan Chase",
-					"title": "2027 Quantitative Research Markets Associate Program – Off-Cycle Internship – London",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-13",
-					"category": "finance"
 				},
 				{
 					"slug": "finance-rotational-placement-12-month-ftc-coopercompanies-d2166acf",
@@ -6714,6 +6758,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "hr-intern-people-skills-12-months-siemens-5285888c",
+					"company": "Siemens",
+					"title": "HR Intern - People & Skills (12 Months)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-02",
+					"category": "other"
+				},
+				{
 					"slug": "software-engineer-intern-c0f0d00d",
 					"company": "Aries Global",
 					"title": "Software Engineer Intern",
@@ -6866,218 +6921,45 @@
 					"salary": null,
 					"posted": "2026-10-29",
 					"category": "software-engineering"
-				},
+				}
+			],
+			"closed": [
 				{
-					"slug": "research-scientist-intern-ai-core-machine-learning-phd-7fde42cd",
-					"company": "Meta",
-					"title": "Research Scientist Intern, AI Core Machine Learning (PhD)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "research-scientist-intern-muse-rl-and-agents-team-phd-52c3af42",
-					"company": "Meta",
-					"title": "Research Scientist Intern, Muse RL and Agents Team (PhD)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "industrial-placement-student-highways-and-streets-london-st-d5ae10ea",
-					"company": "AECOM",
-					"title": "Industrial Placement Student – Highways and Streets – London/St. Albans (2027 start)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "product-manager-intern-2027-london-uk-e2159c4b",
-					"company": "Cloudflare",
-					"title": "Product Manager Intern (2027) - London, UK",
+					"slug": "2027-equity-research-off-cycle-internship-program-london-jpmorgan-chase-161e478f",
+					"company": "JPMorgan Chase",
+					"title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
+					"posted": "2026-12-08",
+					"category": "finance",
+					"closed_at": "2026-12-28"
 				},
 				{
-					"slug": "communications-intern-3439f174",
-					"company": "Westinghouse Electric Company",
-					"title": "Communications Intern",
+					"slug": "2027-machine-learning-center-of-excellence-time-series-and-04044815",
+					"company": "JPMorgan Chase",
+					"title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "software-engineering",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "2027-quantitative-research-markets-associate-program-off-9a0fb7df",
+					"company": "JPMorgan Chase",
+					"title": "2027 Quantitative Research Markets Associate Program – Off-Cycle Internship – London",
 					"city": null,
 					"country_code": "UK",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-10-29",
-					"category": "marketing"
+					"posted": "2026-11-13",
+					"category": "finance",
+					"closed_at": "2026-12-28"
 				},
-				{
-					"slug": "computer-vision-and-artificial-intelligence-engineer-summer-1637a5ae",
-					"company": "MBDA",
-					"title": "Computer Vision and Artificial Intelligence Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "complex-warheads-lethality-engineer-summer-placement-2027-ac7f55ef",
-					"company": "MBDA",
-					"title": "Complex Warheads: Lethality Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "navigation-electronic-warfare-engineer-summer-placement-2027-3fae7eed",
-					"company": "MBDA",
-					"title": "Navigation Electronic Warfare Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "project-management-control-agile-summer-placement-2027-2eecf9a0",
-					"company": "MBDA",
-					"title": "Project Management, Control & Agile – Summer placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "radio-frequency-systems-engineer-summer-placement-2027-7f2224bc",
-					"company": "MBDA",
-					"title": "Radio Frequency Systems Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "safety-and-reliability-engineer-summer-placement-2027-bf610f49",
-					"company": "MBDA",
-					"title": "Safety and Reliability Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "software-engineer-summer-placement-2027-0f9de798",
-					"company": "MBDA",
-					"title": "Software Engineer - Summer Placement 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "hr-placement-year-fb40e3d1",
-					"company": "G-Research",
-					"title": "HR Placement Year",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				},
-				{
-					"slug": "machine-learning-engineer-internship-96671865",
-					"company": "G-Research",
-					"title": "Machine Learning Engineer Internship",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "operational-excellence-intern-summer-2027-manchester-54831a1b",
-					"company": "Cawood Scientific",
-					"title": "Operational Excellence Intern - Summer 2027 - Manchester",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "operations"
-				},
-				{
-					"slug": "internship-fpga-software-design-engineer-09e12c6c",
-					"company": "Altera",
-					"title": "Internship – FPGA Software Design Engineer",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "innovation-quant-developer-intern-defi-corporate-development-b8620209",
-					"company": "Keyrock",
-					"title": "Innovation Quant Developer: Intern - DeFi/Corporate Development",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "defi-quant-trader-intern-credit-f7b082c1",
-					"company": "Keyrock",
-					"title": "DeFi Quant Trader Intern (Credit)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "finance"
-				},
-				{
-					"slug": "public-policy-manager-intern-q2-2027-eu-public-policy-team-a18f0ea1",
-					"company": "Amazon",
-					"title": "Public Policy Manager Intern – Q2 2027, EU Public Policy team",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-10-29",
-					"category": "other"
-				}
-			],
-			"closed": [
 				{
 					"slug": "ft-operations-intern-6-month-starting-january-2027-financial-times-610cb489",
 					"company": "Financial Times",
@@ -15671,7 +15553,7 @@
 					"city": "Düsseldorf, North Rhine-Westphalia",
 					"country_code": "DE",
 					"work_mode": "Hybrid",
-					"salary": "€1",
+					"salary": null,
 					"posted": "2026-12-23",
 					"category": "other"
 				},
@@ -16062,7 +15944,7 @@
 				},
 				{
 					"slug": "werkstudentin-working-student-facility-management-m-w-d-ws-audiology-apac-52b4caa2",
-					"company": "WS Audiology APAC",
+					"company": "WS Audiology",
 					"title": "WerkstudentIn / Working Student Facility Management (m/w/d)",
 					"city": "Erlangen, Bavaria",
 					"country_code": "DE",
@@ -19807,7 +19689,7 @@
 					"city": "Oberursel, Hesse",
 					"country_code": "DE",
 					"work_mode": "Hybrid",
-					"salary": "€5.30",
+					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
 				},
@@ -24334,7 +24216,7 @@
 				},
 				{
 					"slug": "werkstudent-im-bereich-marketing-kommunikation-all-genders-accenture-federal-services-74a86226",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Werkstudent im Bereich Marketing & Kommunikation (all genders)",
 					"city": "Kronberg, Hesse",
 					"country_code": "DE",
@@ -24345,7 +24227,7 @@
 				},
 				{
 					"slug": "werkstudent-in-account-based-marketing-all-genders-accenture-federal-services-f7e80560",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Werkstudent:in Account Based Marketing (all genders)",
 					"city": "Kronberg, Hesse",
 					"country_code": "DE",
@@ -34253,6 +34135,17 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "stagiaire-non-indemnise-h-f-icf-habitat-218fc06e",
+					"company": "ICF Habitat",
+					"title": "Stagiaire non indemnisé H/F",
+					"city": "Lyon, Auvergne-Rhône-Alpes",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
 					"slug": "praktykant-ka-w-zespole-obslugi-bankowosci-korporacyjnej-erste-bank-polska-e0220b98",
 					"company": "Erste Bank Polska",
 					"title": "Praktykant(-ka) w Zespole Obsługi Bankowości Korporacyjnej",
@@ -35502,7 +35395,7 @@
 					"city": "Paris La Defense",
 					"country_code": "FR",
 					"work_mode": "On-site",
-					"salary": "€4.50",
+					"salary": null,
 					"posted": "2026-12-23",
 					"category": "other"
 				},
@@ -37037,7 +36930,7 @@
 				},
 				{
 					"slug": "rust-developer-internship-program-she-he-they-accenture-federal-services-5b0ad00d",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Rust Developer Internship Program (She/He/They)",
 					"city": "Wrocław, Lower Silesia",
 					"country_code": "PL",
@@ -37048,7 +36941,7 @@
 				},
 				{
 					"slug": "cloud-operations-database-administration-intern-she-he-they-accenture-federal-services-404c128f",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Cloud Operations & Database Administration Intern (She/He/They)",
 					"city": "Warsaw, Mazovia",
 					"country_code": "PL",
@@ -37059,7 +36952,7 @@
 				},
 				{
 					"slug": "stage-per-neodiplomati-e-o-neolaureati-in-area-industry-accenture-federal-services-d7ce921a",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Stage per neodiplomati e/o neolaureati in area Industry&Process",
 					"city": "Potenza, Basilicate",
 					"country_code": "IT",
@@ -39291,6 +39184,28 @@
 					"category": "operations"
 				},
 				{
+					"slug": "werkstudent-in-fur-support-in-rams-management-siemens-302e19f0",
+					"company": "Siemens",
+					"title": "Werkstudent:in für Support in RAMS Management",
+					"city": "Vienna, Vienna",
+					"country_code": "AT",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-people-culture-mit-schwerpunkt-learning-a1-group-b75ff8a0",
+					"company": "A1 Group",
+					"title": "Praktikum People & Culture mit Schwerpunkt Learning & Development (w/m/d)",
+					"city": "Vienna, Vienna",
+					"country_code": "AT",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "working-student-digital-grid-tendering-support-omterra-17348579",
 					"company": "Omterra",
 					"title": "Working Student – Digital Grid Tendering Support",
@@ -40370,7 +40285,7 @@
 				},
 				{
 					"slug": "consultant-stagiaire-financial-services-insurance-f-h-accenture-federal-services-d40fce81",
-					"company": "Accenture Federal Services",
+					"company": "Accenture",
 					"title": "Consultant stagiaire Financial Services - Insurance - F/H",
 					"city": "Paris, Île-de-France",
 					"country_code": "FR",
@@ -40392,7 +40307,7 @@
 				},
 				{
 					"slug": "praktykant-w-dziale-personalnym-k-m-jabil-inc-dbf6cdbd",
-					"company": "Jabil Inc.",
+					"company": "Jabil",
 					"title": "Praktykant w Dziale Personalnym (k/m)",
 					"city": "Kwidzyn, Pomerania",
 					"country_code": "PL",
@@ -40452,7 +40367,7 @@
 					"city": null,
 					"country_code": "AT",
 					"work_mode": "Hybrid",
-					"salary": "€1",
+					"salary": null,
 					"posted": "2026-12-22",
 					"category": "marketing"
 				},
@@ -40463,7 +40378,7 @@
 					"city": null,
 					"country_code": "AT",
 					"work_mode": "On-site",
-					"salary": "€1",
+					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
 				},
@@ -42168,7 +42083,7 @@
 					"city": "Paris, Île-de-France",
 					"country_code": "FR",
 					"work_mode": "On-site",
-					"salary": "€4.50 – €5.00",
+					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
 				},
@@ -43653,7 +43568,7 @@
 					"city": "Milan, Lombardy",
 					"country_code": "IT",
 					"work_mode": "On-site",
-					"salary": "€1",
+					"salary": null,
 					"posted": "2026-12-21",
 					"category": "finance"
 				},
@@ -43664,7 +43579,7 @@
 					"city": "Milan, Lombardy",
 					"country_code": "IT",
 					"work_mode": "On-site",
-					"salary": "€1",
+					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
 				},
@@ -45171,7 +45086,7 @@
 					"city": "Wageningen, Gelderland",
 					"country_code": "NL",
 					"work_mode": "On-site",
-					"salary": "€6.95",
+					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
 				},
@@ -45216,39 +45131,6 @@
 					"country_code": "FR",
 					"work_mode": "On-site",
 					"salary": "€11 – €42",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "mbo-stage-analytische-chemie-eurofins-1fcbdecd",
-					"company": "Eurofins",
-					"title": "MBO Stage Analytische Chemie",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "mbo-stage-chemie-asfalt-uitloog-eurofins-564b511a",
-					"company": "Eurofins",
-					"title": "MBO Stage Chemie - Asfalt & Uitloog",
-					"city": "Amsterdam, North Holland",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": "€300",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "mbo-stage-fysisch-laboratorium-eurofins-93e5cd69",
-					"company": "Eurofins",
-					"title": "MBO Stage Fysisch Laboratorium",
-					"city": "Amersfoort, Utrecht",
-					"country_code": "NL",
-					"work_mode": "On-site",
-					"salary": "€6.95",
 					"posted": "2026-12-18",
 					"category": "other"
 				}
