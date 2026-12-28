@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-148 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+149 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -191,6 +191,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Grifols** | 🆕 Internship Support Operations (Lean) | 🇪🇸 Parets del Vallès, Catalonia | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-support-operations-lean-grifols-3587d419?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Audemars Piguet** | Retail Operations Internship | 🇪🇸 Madrid, Madrid | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/retail-operations-internship-audemars-piguet-be91187e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Helical** | Operations Analyst - Internship | 🇱🇺 Luxembourg | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-analyst-internship-helical-17add4a6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Urban Arrow** | Stage Supply Chain @ Urban Arrow | 🇳🇱 Amsterdam, North Holland | €400/mo | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-supply-chain-urban-arrow-1db5e8e3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

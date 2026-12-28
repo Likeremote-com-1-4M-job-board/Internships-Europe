@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-27T22:19:05.766Z",
-		"hash": "f7aa9ed0f2640193ef2e1228203f80cc0b1050e9beac89c8d2dcc8db6862eef6",
-		"open_total": 12501,
+		"generated_at": "2026-12-28T06:41:32.665Z",
+		"hash": "1ebdd86587c2c970449746a4cb1720561aab30ee33917f181eaaa32d589599b4",
+		"open_total": 12445,
 		"regions": {
 			"uk": {
 				"feed_count": 641,
@@ -11,12 +11,12 @@
 				"closed": 629
 			},
 			"de": {
-				"feed_count": 4513,
+				"feed_count": 4514,
 				"listed": 1000,
-				"closed": 717
+				"closed": 718
 			},
 			"eu": {
-				"feed_count": 7347,
+				"feed_count": 7290,
 				"listed": 1000,
 				"closed": 756
 			}
@@ -14631,6 +14631,17 @@
 		"de": {
 			"open": [
 				{
+					"slug": "werkstudent-content-brand-m-w-d-clera-9ac60e5a",
+					"company": "Clera",
+					"title": "Werkstudent Content & Brand (m/w/d)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
 					"slug": "achabiturs-fos-wirtschaft-und-verwaltung-2027-m-w-d-30210009-3c23c722",
 					"company": "Carrier",
 					"title": "Jahrespraktikum im Rahmen des Fachabiturs (FOS) Wirtschaft und Verwaltung 2027 (m/w/d)",
@@ -14639,6 +14650,17 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-ki-prozessautomatisierung-m-w-d-teilzeit-it-nunweiler-82b5a77b",
+					"company": "IT Nunweiler",
+					"title": "Werkstudent KI & Prozessautomatisierung (m/w/d) | Teilzeit",
+					"city": "Hannover, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-26",
 					"category": "other"
 				},
 				{
@@ -15706,17 +15728,6 @@
 					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-23",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-ki-prozessautomatisierung-m-w-d-teilzeit-it-nunweiler-9012af93",
-					"company": "IT Nunweiler",
-					"title": "Werkstudent KI & Prozessautomatisierung (m/w/d) | Teilzeit",
-					"city": "Hannover, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
 					"category": "other"
 				},
 				{
@@ -25618,20 +25629,21 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "praktikum-machine-learning-fur-energieeffiziente-mahle-e193a9e0",
-					"company": "MAHLE",
-					"title": "Praktikum Machine Learning für energieeffiziente Fahrzeugregelung und Thermomanagement (m/w/d)",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "software-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "werkstudent-ki-prozessautomatisierung-m-w-d-teilzeit-it-nunweiler-9012af93",
+					"company": "IT Nunweiler",
+					"title": "Werkstudent KI & Prozessautomatisierung (m/w/d) | Teilzeit",
+					"city": "Hannover, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-28"
+				},
 				{
 					"slug": "werkstudent-content-brand-m-w-d-clera-95e551a2",
 					"company": "Clera",
@@ -34240,6 +34252,50 @@
 		},
 		"eu": {
 			"open": [
+				{
+					"slug": "praktykant-ka-w-zespole-obslugi-bankowosci-korporacyjnej-erste-bank-polska-e0220b98",
+					"company": "Erste Bank Polska",
+					"title": "Praktykant(-ka) w Zespole Obsługi Bankowości Korporacyjnej",
+					"city": "Białystok, Podlasie",
+					"country_code": "PL",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "finance"
+				},
+				{
+					"slug": "praktik-social-media-community-svea-solar-e8f8f282",
+					"company": "Svea Solar",
+					"title": "Praktik - Social media & community",
+					"city": "Bromma, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
+					"slug": "internship-support-operations-lean-grifols-3587d419",
+					"company": "Grifols",
+					"title": "Internship Support Operations (Lean)",
+					"city": "Parets del Vallès, Catalonia",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "operations"
+				},
+				{
+					"slug": "dier-careers-job-luxembourg-business-support-intern-r0007283-067fd24c",
+					"company": "Lombard Odier (Europe) SA , Succursale de Belgique",
+					"title": "Internship - Corporate Governance & Business Management (6 months)",
+					"city": null,
+					"country_code": "LU",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
 				{
 					"slug": "intern-space-infrastructure-novaspace-bf247f0c",
 					"company": "Novaspace",
@@ -45193,50 +45249,6 @@
 					"country_code": "NL",
 					"work_mode": "On-site",
 					"salary": "€6.95",
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-depouillement-d-essais-et-optimisation-de-technicatome-948b73df",
-					"company": "TechnicAtome",
-					"title": "Stage Ingénieur - Dépouillement d'essais et optimisation de simulations numériques de fonctionnement générateur de vapeur (F/H)",
-					"city": "Aix-en-Provence, Provence-Alpes-Côte d'Azur",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-e-verification-et-validation-defense-sopra-steria-2dd9e6a7",
-					"company": "Sopra Steria",
-					"title": "Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis",
-					"city": "Le Plessis-Robinson, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "stage-pfe-ingenieur-it-optimisation-ia-f-h-rte-5497fa38",
-					"company": "RTE",
-					"title": "Stage PFE - Ingénieur IT - Optimisation IA F/H",
-					"city": "Lyon, Auvergne-Rhône-Alpes",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "intern-digital-campaign-management-m-f-d-bertelsmann-jobs-807d059d",
-					"company": "Bertelsmann-Jobs",
-					"title": "Intern Digital Campaign Management (m/f/d)",
-					"city": "Vienna, Vienna",
-					"country_code": "AT",
-					"work_mode": "On-site",
-					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
 				}

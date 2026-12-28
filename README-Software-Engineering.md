@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-238 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+236 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -248,7 +248,6 @@
 | **Clera** | AI Engineering Intern | 🇩🇪 Munich, Bavaria | €20k–30k | On-site | Dec 17 | 🔒 |
 | **KUKA** | Praktikum im Bereich Software Development von Reibschweiß- und Magnetarc-Schweißcontrollern (m/w/d) | 🇩🇪 Augsburg, Bavaria | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-bereich-software-development-von-reibschweiss-kuka-216993ae?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **MAHLE** | Internship Machine Learning for Energy-Efficient Vehicle Control and Thermal Management (m/f/d) | 🇩🇪 Stuttgart, Baden-Wurttemberg | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-machine-learning-for-energy-efficient-vehicle-mahle-36ae5608?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **MAHLE** | Praktikum Machine Learning für energieeffiziente Fahrzeugregelung und Thermomanagement (m/w/d) | 🇩🇪 Stuttgart, Baden-Wurttemberg | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-machine-learning-fur-energieeffiziente-mahle-e193a9e0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ROHM HAAS<br>CHEMICALS LLC** | Working Student Digital Transformation &amp; AI | 🇩🇪 Germany | — | Hybrid | Dec 16 | 🔒 |
 | **Aumovio** | Internship - Digital Business Transformation (AI &amp; Analytics) | 🇩🇪 Frankfurt am Main, Hesse | — | Hybrid | Dec 16 | 🔒 |
 | **Mercedes-Benz Tech<br>Innovation** | Pflichtpraktikum Backend Development &amp; DevOps (m/w/d/x) | 🇩🇪 Stuttgart, Baden-Wurttemberg | — | On-site | Dec 16 | 🔒 |
@@ -410,7 +409,6 @@
 | **Homa Games** | AI Strategic Project Manager Intern | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-strategic-project-manager-intern-homa-8f81848f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Akamai** | Software Engineering Intern | 🇪🇸 Madrid, Madrid | €500 | Remote | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-akamai-ca6c3f7b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Wavestone** | Consultant·e AI Strategy &amp; Solutions (H/F) \| CDI ou Stage | 🇫🇷 Puteaux, Île-de-France | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/consultant-e-ai-strategy-solutions-h-f-cdi-ou-stage-wavestone-c507e175?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **RTE** | Stage PFE - Ingénieur IT - Optimisation IA F/H | 🇫🇷 Lyon, Auvergne-Rhône-Alpes | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-pfe-ingenieur-it-optimisation-ia-f-h-rte-5497fa38?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Talan** | Stage de fin d'études - Développeur Solutions digitales &amp; IA - F/H | 🇫🇷 Lyon, Auvergne-Rhône-Alpes | — | On-site | Dec 18 | 🔒 |
 | **Red Bull** | Internship AI Product Engineering | 🇦🇹 Elsbethen, Salzburg | €2.2k | On-site | Dec 18 | 🔒 |
 | **KPN** | Stage AI Governance bij KPN | 🇳🇱 Amsterdam, North Holland | €600 | Hybrid | Dec 18 | 🔒 |

@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,709 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,707 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -622,13 +622,14 @@ Showing the newest 607 of 736; the full list is in [listings.json](listings.json
 
 ## 🇩🇪 Germany
 
-Showing the newest 431 of 1,148; the full list is in [listings.json](listings.json).
+Showing the newest 432 of 1,149; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Carrier** | 🆕 Jahrespraktikum im Rahmen des Fachabiturs (FOS) Wirtschaft und Verwaltung 2027 (m/w/d) | 🇩🇪 Allendorf, Hesse | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/achabiturs-fos-wirtschaft-und-verwaltung-2027-m-w-d-30210009-3c23c722?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Ventana Medical<br>Systems, Inc.** | 🆕 Praktikum im Bereich Sustainability (m/w/d) | 🇩🇪 Mannheim, Baden-Wurttemberg | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-bereich-sustainability-m-w-d-ventana-medical-systems-inc-ca667ac7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Ventana Medical<br>Systems, Inc.** | 🆕 Praktikum organische Synthese | 🇩🇪 Penzberg, Bavaria | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-organische-synthese-ventana-medical-systems-inc-5a4af3be?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **IT Nunweiler** | Werkstudent KI &amp; Prozessautomatisierung (m/w/d) \| Teilzeit | 🇩🇪 Hannover, Lower Saxony | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-ki-prozessautomatisierung-m-w-d-teilzeit-it-nunweiler-82b5a77b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Ventana Medical<br>Systems, Inc.** | Praktikum im Bereich Sustainability (m/w/d) | 🇩🇪 Mannheim, Baden-Wurttemberg | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-bereich-sustainability-m-w-d-ventana-medical-systems-inc-ca667ac7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Ventana Medical<br>Systems, Inc.** | Praktikum organische Synthese | 🇩🇪 Penzberg, Bavaria | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-organische-synthese-ventana-medical-systems-inc-5a4af3be?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Freudenberg** | Intern Human Resources (f/m/d) | 🇩🇪 Weinheim, Baden-Wurttemberg | — | — | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-human-resources-f-m-d-freudenberg-26c9bcbb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **HANS Brainfood<br>GmbH** | Werkstudent Vertriebsinnendienst und Kundenbetreuung B2B (m/w/d) | 🇩🇪 Regensburg, Bavaria | €14.60/hr | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-vertriebsinnendienst-und-kundenbetreuung-b2b-m-w-hans-brainfood-gmbh-d76d74e9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Via** | Business Development Working Student (German-speaking) | 🇩🇪 Berlin, Berlin | €15–1.2k | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-development-working-student-german-speaking-via-9ca83e74?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -683,7 +684,6 @@ Showing the newest 431 of 1,148; the full list is in [listings.json](listings.js
 | **Bayer** | Intern Breeding R&amp;D Field Testing - Borken, DE (All Genders) | 🇩🇪 Germany | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-breeding-r-d-field-testing-borken-de-all-genders-5ac2da41?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bayer** | Intern Breeding R&amp;D Field Testing - Künzing, DE (All Genders) | 🇩🇪 Germany | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-breeding-r-d-field-testing-borken-oder-kunzing-de-all-44f3d8f1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **enercity AG** | Werkstudent:in Reporting Netzservice | 🇩🇪 Hannover, Lower Saxony | — | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-reporting-netzservice-bf33952f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **IT Nunweiler** | Werkstudent KI &amp; Prozessautomatisierung (m/w/d) \| Teilzeit | 🇩🇪 Hannover, Lower Saxony | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-ki-prozessautomatisierung-m-w-d-teilzeit-it-nunweiler-9012af93?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Ramboll** | Copy of Werkstudent:in Verkehrsanlagenplanung (m/w/d) | 🇩🇪 Munich, Bavaria | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/copy-of-werkstudent-in-verkehrsanlagenplanung-m-w-d-ramboll-f4993645?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Ramboll** | Werkstudent:in Verkehrsanlagenplanung (m/w/d) | 🇩🇪 Karlsruhe, Baden-Wurttemberg | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-verkehrsanlagenplanung-m-w-d-ramboll-d920939a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Celonis** | Working Student - Query Engine / Database Systems | 🇩🇪 Munich, Bavaria | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-query-engine-database-systems-celonis-76c8874a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -795,6 +795,7 @@ Showing the newest 431 of 1,148; the full list is in [listings.json](listings.js
 | **MYNE Homes** | Werkstudent Owner Experience (m/w/d) | 🇩🇪 Germany | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-owner-experience-m-w-d-myne-homes-3851fa0a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Clariant** | Bioeconomy Intern (m/f/d) - Group Function Sustainability Affairs | 🇩🇪 Frankfurt am Main, Hesse | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/bioeconomy-intern-m-f-d-group-function-sustainability-clariant-32383eb8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Carrier** | Schülerpraktikum im kaufmännischen Bereich (m/w/d) | 🇩🇪 Allendorf, Hesse | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/many-schlerpraktikum-im-kaufmnnischen-bereich-m-w-d-30217605-4d05d45d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **IT Nunweiler** | Werkstudent KI &amp; Prozessautomatisierung (m/w/d) \| Teilzeit | 🇩🇪 Hannover, Lower Saxony | — | On-site | Dec 22 | 🔒 |
 | **Bertelsmann** | Initiativbewerbung Praktikant:innen für die Bertelsmann Stiftung (m/w/d) | 🇩🇪 Gütersloh, North Rhine-Westphalia | — | On-site | Dec 22 | 🔒 |
 | **Bertelsmann** | Praktikant:in im Bereich Corporate Responsibility - Schwerpunkt Gesundheit &amp; Well-being (m/w/d) | 🇩🇪 Gütersloh, North Rhine-Westphalia | — | On-site | Dec 22 | 🔒 |
 | **Bertelsmann** | Initiativbewerbung Praktikum (m/w/d) | 🇩🇪 Gütersloh, North Rhine-Westphalia | — | On-site | Dec 22 | 🔒 |
@@ -1060,14 +1061,15 @@ Showing the newest 431 of 1,148; the full list is in [listings.json](listings.js
 
 ## 🇪🇺 Rest of the EU
 
-Showing the newest 447 of 1,177; the full list is in [listings.json](listings.json).
+Showing the newest 447 of 1,175; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Novaspace** | 🆕 Intern Space Infrastructure | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-space-infrastructure-novaspace-bf247f0c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **GE Medical Systems<br>Polska Sp. z o.o.** | 🆕 Stage Commercial Ultrasons POC/CVUS – Île-de-France | 🇫🇷 Buc, Île-de-France | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-commercial-ultrasons-poc-cvus-ile-de-france-ge-medical-systems-polska-sp-z-fa247e19?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Richemont** | 🆕 STAGE - Assistant(e) Store Planning H/F | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-assistant-e-store-planning-h-f-richemont-edc5b130?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Levis** | 🆕 Sales Stylist - Stage | 🇮🇹 Italy | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/sales-stylist-stage-levis-c8544d42?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Lombard Odier<br>(Europe) SA ,<br>Succursale de<br>Belgique** | 🆕 Internship - Corporate Governance &amp; Business Management (6 months) | 🇱🇺 Luxembourg | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/dier-careers-job-luxembourg-business-support-intern-r0007283-067fd24c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Novaspace** | Intern Space Infrastructure | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-space-infrastructure-novaspace-bf247f0c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **GE Medical Systems<br>Polska Sp. z o.o.** | Stage Commercial Ultrasons POC/CVUS – Île-de-France | 🇫🇷 Buc, Île-de-France | — | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-commercial-ultrasons-poc-cvus-ile-de-france-ge-medical-systems-polska-sp-z-fa247e19?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Richemont** | STAGE - Assistant(e) Store Planning H/F | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-assistant-e-store-planning-h-f-richemont-edc5b130?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Levis** | Sales Stylist - Stage | 🇮🇹 Italy | — | On-site | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/sales-stylist-stage-levis-c8544d42?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Marriott<br>International** | Stagiaire Housekeeping (H/F) | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-housekeeping-h-f-marriott-international-25c819b0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ServiceNow** | Intern - Outbound Product Manager - Product Mgmt Mgr - Outbound | 🇳🇱 Amsterdam, North Holland | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-outbound-product-manager-product-mgmt-mgr-outbound-servicenow-2d27e5b0?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Delivery Hero** | Category Management Intern | 🇪🇸 Madrid, Madrid | — | On-site | Dec 25 | 🔒 |
@@ -1510,6 +1512,5 @@ Showing the newest 447 of 1,177; the full list is in [listings.json](listings.js
 | **AmerisourceBergen<br>Drug Corporation** | Intern, Business Services | 🇮🇪 Cork, Munster | — | On-site | Dec 22 | 🔒 |
 | **Mutua** | BECARIO TRANSFORMACION | 🇪🇸 Madrid, Madrid | — | On-site | Dec 22 | 🔒 |
 | **Bertelsmann** | Prácticas - Mejora Continua | 🇪🇸 Cerdanyola del Vallès, Catalonia | — | On-site | Dec 22 | 🔒 |
-| **UNICEF Sverige** | Praktikant VT-27 - event &amp; projektledning | 🇸🇪 Stockholm, Stockholm | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikant-vt-27-event-projektledning-unicef-sverige-93fc81bb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 Not what you are looking for? [See every category](README.md), or [browse all internships on likeremote.com](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe).

@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-222 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+224 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -94,6 +94,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Clera** | 🆕 Werkstudent Content &amp; Brand (m/w/d) | 🇩🇪 Berlin, Berlin | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-content-brand-m-w-d-clera-9ac60e5a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Intilion** | Werkstudent:in Marketing (m\|w\|d) - 18-20 Std. pro Woche | 🇩🇪 Paderborn, North Rhine-Westphalia | — | — | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-in-marketing-m-w-d-18-20-std-pro-woche-intilion-a097cd08?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **United Nations<br>Development<br>Programme** | Communications, Social Media and Graphic Design Intern | 🇩🇪 Bonn, North Rhine-Westphalia | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/communications-social-media-and-graphic-design-intern-united-nations-development-770ef2b7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ELATEC** | Werkstudent Marketing – Content, PR &amp; Events (m/w/d) | 🇩🇪 Puchheim, Bavaria | — | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-marketing-content-pr-events-m-w-d-elatec-23b6c5e4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -251,6 +252,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Svea Solar** | 🆕 Praktik - Social media &amp; community | 🇸🇪 Bromma, Stockholm | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktik-social-media-community-svea-solar-e8f8f282?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **AccorCorpo** | Corporate Communications Intern F/M/X | 🇫🇷 Issy-les-Moulineaux, Île-de-France | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/corporate-communications-intern-f-m-x-accorcorpo-0879773c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Ayming** | Stagiaire Marketing International H/F | 🇫🇷 Levallois-Perret, Île-de-France | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-marketing-international-h-f-ayming-bf2d119b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Le Collectionist** | Content &amp; Social Media Assistant (H/F/X) - Internship - Paris | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/content-social-media-assistant-h-f-x-internship-paris-le-collectionist-df6cb33e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |

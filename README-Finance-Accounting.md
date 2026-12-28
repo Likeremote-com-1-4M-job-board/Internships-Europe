@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-198 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+199 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -254,6 +254,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Erste Bank Polska** | 🆕 Praktykant(-ka) w Zespole Obsługi Bankowości Korporacyjnej | 🇵🇱 Białystok, Podlasie | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktykant-ka-w-zespole-obslugi-bankowosci-korporacyjnej-erste-bank-polska-e0220b98?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Point72** | Quantitative Researcher Intern | 🇫🇷 France | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantitative-researcher-intern-point72-828d2289?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **AbbVie** | Stagiaire Assurance Qualité, Production – H/F (6 mois) | 🇫🇷 Annecy, Auvergne-Rhône-Alpes | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-assurance-qualite-production-h-f-6-mois-abbvie-e849d9cf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Sopra Steria** | Stage - Business Analyst - Services Financiers - Nantes | 🇫🇷 Nantes, Pays de la Loire | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-business-analyst-services-financiers-nantes-sopra-steria-4f5b4add?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
