@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-146 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+144 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -81,8 +81,6 @@
 | **Bosch Group** | Undergraduate Placement Year 2027 – BPS Lean Operations &amp; Planning Intern | 🇬🇧 United Kingdom | — | On-site | Nov 3 | 🔒 |
 | **Egis Group** | Intern, Transportation | 🇬🇧 United Kingdom | — | On-site | Nov 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-transportation-b8fe6704?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Pixi Beauty** | Operations Intern - UK | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
-| **Cawood Scientific** | Operational Excellence Intern - Summer 2027 - Bracknell | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-intern-summer-2027-bracknell-8e0d087d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Cawood Scientific** | Operational Excellence Intern - Summer 2027 - Selby | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-intern-summer-2027-selby-d11bd2db?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Image Frame<br>Investment (UK)<br>Limited** | Games Research Operations Intern | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **TikTok** | (Chinese Speaker) Shopping Center Operations Project Intern (TikTok Shop Italy) - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |
 | **TikTok** | LIVE Operations Project Intern (TikTok Shop) - 2026 Start - 2027 Start | 🇬🇧 United Kingdom | — | On-site | Oct 26 | 🔒 |

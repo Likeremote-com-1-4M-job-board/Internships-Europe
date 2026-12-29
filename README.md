@@ -10,10 +10,10 @@
 
 <p align="center"><a href="https://likeremote.com/jobs?internships=1&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>Browse all internships</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/jobs?internships=1&amp;work_arrangement=Remote&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>Remote internships</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/jobs?internships=1&amp;country=UK&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>🇬🇧 United Kingdom</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/jobs?internships=1&amp;country=DE&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>🇩🇪 Germany</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/jobs?internships=1&amp;country=FR&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>🇫🇷 France</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/jobs?internships=1&amp;country=NL&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>🇳🇱 Netherlands</b></a> &nbsp;·&nbsp; <a href="https://likeremote.com/sign-up?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>Get new internships by email</b></a> &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/mafigepobbpcbplggdjcjeabpjafcnig?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-europe"><b>Add the Chrome extension</b></a> &nbsp;·&nbsp; <a href="https://github.com/Likeremote-com-1-4M-job-board/Internships-US"><b>🇺🇸 Internships in the US (GitHub)</b></a></p>
 
-## Browse 2,627 internships by category
+## Browse 2,623 internships by category
 
-- 💻 [**Software Engineering**](README-Software-Engineering.md) (230)
-- ⚙️ [**Operations & Management**](README-Operations-Management.md) (146)
+- 💻 [**Software Engineering**](README-Software-Engineering.md) (228)
+- ⚙️ [**Operations & Management**](README-Operations-Management.md) (144)
 - 📣 [**Marketing & Content**](README-Marketing-Content.md) (224)
 - 🔧 [**Hardware Engineering**](README-Hardware-Engineering.md) (135)
 - 💰 [**Finance & Accounting**](README-Finance-Accounting.md) (196)
@@ -21,7 +21,7 @@
 
 ## Internships in Europe
 
-[![open internships](https://img.shields.io/badge/open_internships-12%2C324-1d5a91)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/Internships-Europe?label=updated&color=1f7a3a)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/Internships-Europe?label=stars&color=2b3b48)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe)
+[![open internships](https://img.shields.io/badge/open_internships-12%2C251-1d5a91)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/Internships-Europe?label=updated&color=1f7a3a)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/Internships-Europe?label=stars&color=2b3b48)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-europe)
 
 Every internship anywhere in Europe: the UK (London, Manchester, Edinburgh), Germany (Berlin, Munich, Hamburg; Praktikum and Werkstudent roles), France (stage), the Netherlands, Ireland, Spain (prácticas), Italy (tirocinio), Poland, Sweden and the rest of the EU, plus remote internships. Paid internships, graduate and student jobs in software engineering, data, finance, marketing, hardware, design and every other industry. We find them in 1.4M live jobs, list the newest first, and this list updates by itself every 6 hours.
 
@@ -35,10 +35,17 @@ Press **Apply** to open the job on likeremote.com. In the US? See [Internships-U
 
 **Internships in the UK:** paid internships, student jobs and graduate internships in London, Manchester, Birmingham, Bristol, Leeds, Edinburgh, Glasgow, Cambridge and Oxford, plus remote internships across the United Kingdom.
 
-Showing the newest 491 of 1,259; the full list is in [listings.json](listings.json).
+Showing the newest 488 of 1,254; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **103 Musarubra<br>Ireland Limited** | 🆕 Undergraduate Intern - Technical | 🇬🇧 Aylesbury, England | — | Hybrid | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/undergraduate-intern-technical-103-musarubra-ireland-limited-b4b9be8c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Mondelez<br>International** | 🆕 R&amp;D Product Internship - Taste The Future Program UK | 🇬🇧 Birmingham, England | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/r-d-product-internship-taste-the-future-program-uk-mondelez-international-fdbbb2d8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Polyflow, LLC** | 🆕 Intern – Finance – 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-finance-2027-37c02f66?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Polyflow, LLC** | 🆕 Intern - Modelling and Data Analytics - 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-modelling-and-data-analytics-2027-a9679d11?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Johnson &amp; Johnson** | 🆕 Key Account Sales - Student Placement | 🇬🇧 Maidenhead, England | — | Hybrid | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/united-kingdom-key-account-sales-student-placement-r-100740-775aaceb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Boeing** | 🆕 Talent Acquisition Intern - 12 Month Placement | 🇬🇧 Bristol, England | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/uk-talent-acquisition-intern-12-month-placement-jr2026524412-a8a177dd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Boeing** | 🆕 Human Resources Services Specialist Intern - 12 Months Placement | 🇬🇧 Bristol, England | — | Hybrid | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/services-specialist-intern-12-months-placement-jr2026523025-432582a9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Caterpillar** | Environmental Health &amp; Safety (12 Month Placement Scheme) | 🇬🇧 Belfast, Northern Ireland | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/environmental-health-safety-12-month-placement-scheme-caterpillar-d953c4da?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Caterpillar** | Engineering and Project Management 12 Month Industrial Placement Scheme | 🇬🇧 Shrewsbury, England | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/engineering-and-project-management-12-month-industrial-caterpillar-ecc78892?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Helical** | Operations Analyst - Internship | 🇬🇧 United Kingdom | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-analyst-internship-helical-17add4a6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -106,7 +113,6 @@ Showing the newest 491 of 1,259; the full list is in [listings.json](listings.js
 | **Oracle** | Business Operations Analyst Intern | 🇬🇧 Reading, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-operations-analyst-intern-oracle-602bbd95?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Fortescue** | Industrial Placement (2027-2028) - Powertrain - Jaguar TCS Racing | 🇬🇧 Kidlington, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/industrial-placement-2027-2028-powertrain-jaguar-tcs-racing-fortescue-efa0455b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Microsoft** | Applied Scientist Intern - Multi-Person Tracking | 🇬🇧 Cambridge, England | — | Hybrid | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/applied-scientist-intern-multi-person-tracking-microsoft-2385ea21?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Hapag-Lloyd** | CS intern SV2/5 | 🇬🇧 Liverpool, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cs-intern-sv2-5-hapag-lloyd-6a681991?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Oxford Nanopore<br>Technologies** | Research Chemistry Intern (12-Months) | 🇬🇧 Oxford, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/research-chemistry-intern-12-months-oxford-nanopore-technologies-58e20202?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **TikTok** | Scaled Client Solutions Program - Intern (GBS) - 2027 Start | 🇬🇧 London, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/scaled-client-solutions-program-intern-gbs-2027-start-tiktok-471a222f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **JPMorgan Chase** | 2027 Applied Research Internship - Associate Program | 🇬🇧 London, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-applied-research-internship-associate-program-jpmorgan-chase-9c436f1b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -125,6 +131,7 @@ Showing the newest 491 of 1,259; the full list is in [listings.json](listings.js
 | **Carl Zeiss, Inc.** | HR Intern | 🇬🇧 United Kingdom | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/hr-intern-carl-zeiss-inc-63e6c322?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Vertex<br>Pharmaceuticals<br>Inc (US)** | UK and Ireland Marketing Industrial Placement (12 Months) | 🇬🇧 United Kingdom | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/uk-and-ireland-marketing-industrial-placement-12-months-01124681?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **The<br>Toronto-Dominion<br>Bank (Canada)** | 2027 Summer Internship - Investment Banking (Global Energy, Power and Utilities Team) | 🇬🇧 London, England | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mlname-2027-summer-internship-investment-banking-r-1513486-1-6e0d4cb1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Hapag-Lloyd** | CS intern SV2/5 | 🇬🇧 Liverpool, England | — | On-site | Dec 21 | 🔒 |
 | **Financial Times** | FT Operations Intern (6 month, starting January 2027) | 🇬🇧 United Kingdom | — | On-site | Dec 21 | 🔒 |
 | **Hapag-Lloyd** | Customer Service Intern CL4 | 🇬🇧 Liverpool, England | — | On-site | Dec 21 | 🔒 |
 | **Oracle** | Oracle Heath Business Support Intern | 🇬🇧 London, England | — | On-site | Dec 21 | 🔒 |
@@ -467,7 +474,6 @@ Showing the newest 491 of 1,259; the full list is in [listings.json](listings.js
 | **Teza Technologies** | Teza 2027 "Quantitative Research" Internship | 🇬🇧 United Kingdom | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/teza-2027-quantitative-research-internship-f8bd12e1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Thermo Fisher<br>Scientific** | Digital Sales Intern - 12 months | 🇬🇧 Loughborough, England | — | On-site | Dec 4 | 🔒 |
 | **The Coca-Cola<br>Company** | Coca-Cola Ignite Intern, People &amp; Culture | 🇬🇧 London, England | — | On-site | Dec 4 | 🔒 |
-| **Polyflow, LLC** | Intern – Finance – 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 4 | 🔒 |
 | **Blackrock** | 2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London | 🇬🇧 London, England | — | Hybrid | Dec 4 | 🔒 |
 | **TikTok** | Project - Project Intern (Physical Security) - 2027 Start | 🇬🇧 London, England | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/project-project-intern-physical-security-2027-start-tiktok-79c338cd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Glencore** | Glencore – 2027 Industrial Placement Programme – Commercial Engineering | 🇬🇧 London, England | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/glencore-2027-industrial-placement-programme-commercial-afbba187?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -521,15 +527,6 @@ Showing the newest 491 of 1,259; the full list is in [listings.json](listings.js
 | **Life Technologies<br>SAS** | EMEA Marketing Operations Intern | 🇬🇧 Paisley, Scotland | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/emea-marketing-operations-intern-a99048af?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Maki** | Assessment Science Intern | 🇬🇧 United Kingdom | — | Hybrid | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/assessment-science-intern-b7e121ca?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - Manchester (July 2027 Start) | 🇬🇧 Manchester, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/building-surveying-intern-manchester-july-2027-start-2b4c4a23?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - Bristol (July 2027 Start) | 🇬🇧 Bristol, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/building-surveying-intern-bristol-july-2027-start-432a3c62?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - Glasgow (July 2027 Start) | 🇬🇧 Glasgow, Scotland | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/building-surveying-intern-glasgow-july-2027-start-14b10960?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Quantity Surveying Intern - London (July 2027 Start) | 🇬🇧 London, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantity-surveying-intern-london-july-2027-start-d1681c56?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - Birmingham (July 2027 Start) | 🇬🇧 Birmingham, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/building-surveying-intern-birmingham-july-2027-start-f3933cc7?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - Leeds (July 2027 Start) | 🇬🇧 Leeds, England | — | On-site | Dec 1 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/building-surveying-intern-leeds-july-2027-start-ebff7258?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **SAU-JLL Saudi<br>Arabia** | Residential Surveying Intern - London (July 2027 Start) | 🇬🇧 London, England | — | On-site | Dec 1 | 🔒 |
-| **SAU-JLL Saudi<br>Arabia** | Building Surveying Intern - London (July 2027 Start) | 🇬🇧 London, England | — | On-site | Dec 1 | 🔒 |
-| **SAU-JLL Saudi<br>Arabia** | Quantity Surveying Intern - Manchester (July 2027 Start) | 🇬🇧 Manchester, England | — | On-site | Dec 1 | 🔒 |
-| **SAU-JLL Saudi<br>Arabia** | Engineering Operations Intern - London (July 2027 Start) | 🇬🇧 London, England | — | On-site | Dec 1 | 🔒 |
 
 ## 🇩🇪 Germany
 
@@ -979,7 +976,7 @@ Showing the newest 426 of 1,726; the full list is in [listings.json](listings.js
 - **Österreich – Praktikum in Österreich:** Praktikum und Werkstudent in Wien, Graz und Linz.
 - **Ireland, Belgium, Sweden, Denmark and the rest of the EU:** internships in Dublin, Brussels, Stockholm, Copenhagen and more.
 
-Showing the newest 438 of 1,775; the full list is in [listings.json](listings.json).
+Showing the newest 439 of 1,775; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1421,6 +1418,7 @@ Showing the newest 438 of 1,775; the full list is in [listings.json](listings.js
 | **Nokia** | Working Student - 5G SW Engineer | 🇬🇷 Athens, Attica | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-5g-sw-engineer-nokia-f32708e3?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Ferialpraktikum HTL Pasching (w/m/div.) | 🇦🇹 Pasching | €1.5k | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ferialpraktikum-htl-pasching-w-m-div-bosch-group-73aceb78?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Bosch Group** | Ferialpraktikum TU/FH Wien (w/m/div.) | 🇦🇹 Vienna, Vienna | €2k | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ferialpraktikum-tu-fh-wien-w-m-div-bosch-group-96be0d1c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Bosch Group** | Praktikum im technischen Projekt- &amp; Qualitätsmanagement (w/m/div.) | 🇦🇹 Vienna, Vienna | €39k | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/praktikum-im-technischen-projekt-qualitatsmanagement-w-m-div-bosch-group-329e5f35?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## Frequently asked questions
 

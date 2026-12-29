@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-230 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+228 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -137,11 +137,9 @@
 | **Barclays** | 2027 Technology Developer Summer Internship Programme London | 🇬🇧 United Kingdom | — | — | Nov 2 | 🔒 |
 | **Electronic Arts** | Software Engineer Intern - Gameplay/UI | 🇬🇧 United Kingdom | — | Hybrid | Nov 2 | 🔒 |
 | **Barclays** | 2027 Technology Developer Summer Internship Programme Glasgow | 🇬🇧 United Kingdom | — | Hybrid | Nov 2 | 🔒 |
-| **Gevernova** | Software Engineering Intern | 🇬🇧 United Kingdom | — | Hybrid | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-7ee71c1f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Aspect Capital** | IT Support Analyst Placement Student | 🇬🇧 United Kingdom | — | Hybrid | Oct 30 | 🔒 |
 | **Microsoft** | Cambridge Internship Program Azure Research, Security and Privacy | 🇬🇧 United Kingdom | — | Hybrid | Oct 30 | 🔒 |
 | **CAN Thornton<br>Tomasetti Canada,<br>Inc.** | Structural Engineer Intern | 🇬🇧 United Kingdom | — | On-site | Oct 30 | 🔒 |
-| **Apple** | Intern - Swift Runtimes Engineer | 🇬🇧 United Kingdom | — | On-site | Oct 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-swift-runtimes-engineer-5d7f6d2c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Apple** | Internship - Machine Learning Research - Speech-to-Speech Translation | 🇬🇧 United Kingdom | — | On-site | Oct 29 | 🔒 |
 | **STERIS** | Software Engineering Intern - Summer 2027 | 🇬🇧 United Kingdom | $22–26 | On-site | Oct 29 | 🔒 |
 | **Javelin Global<br>Commodities** | Summer Intern: Software Engineering | 🇬🇧 United Kingdom | — | On-site | Oct 28 | 🔒 |

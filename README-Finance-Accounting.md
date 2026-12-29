@@ -10,6 +10,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Polyflow, LLC** | 🆕 Intern – Finance – 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-finance-2027-37c02f66?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Caterpillar** | Finance - 12 Month Placement Student | 🇬🇧 Peterborough, England | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-12-month-placement-student-caterpillar-08c8ed7f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Point72** | Quantitative Researcher Intern | 🇬🇧 United Kingdom | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quantitative-researcher-intern-point72-828d2289?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **S&amp;P Global** | Summer Intern - Equity Research, EMEA Dividend Forecasting | 🇬🇧 London, England | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-intern-equity-research-emea-dividend-forecasting-s-p-global-5a177ab8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -58,7 +59,6 @@
 | **Cummins** | Placement Student- Finance, Costing and Inventory | 🇬🇧 Daventry, England | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-student-finance-costing-and-inventory-8713421e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SAS** | Insurance Industry Consultant Intern\| CareerStart Internship Program 2027 | 🇬🇧 London, England | — | — | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/insurance-industry-consultant-intern-careerstart-internship-d1b6aaff?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Teza Technologies** | Teza 2027 "Quantitative Research" Internship | 🇬🇧 United Kingdom | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/teza-2027-quantitative-research-internship-f8bd12e1?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Polyflow, LLC** | Intern – Finance – 2027 | 🇬🇧 United Kingdom | — | On-site | Dec 4 | 🔒 |
 | **Blackrock** | 2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London | 🇬🇧 London, England | — | Hybrid | Dec 4 | 🔒 |
 | **MHA** | Audit Junior (Industrial Placement) - Colchester-September 2027 | 🇬🇧 Colchester, England | — | Remote | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/audit-junior-industrial-placement-colchester-september-2027-mha-ca334794?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Deloitte Ireland<br>LLP** | 2027 Audit &amp; Assurance Summer Internship Programme - NI | 🇬🇧 Belfast, Northern Ireland | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-audit-assurance-summer-internship-programme-ni-4fc2df02?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -125,7 +125,6 @@
 | **Cummins** | Placement Student- Treasury | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
 | **Thomsonreuters** | Reuters News Internship Program 2027 - Finance &amp; Markets, London | 🇬🇧 United Kingdom | — | Hybrid | Nov 2 | 🔒 |
 | **Aries Global** | Investment Intern | 🇬🇧 United Kingdom | — | On-site | Nov 2 | 🔒 |
-| **Jain Global** | Quant Research Intern (Summer 2027 – London) | 🇬🇧 United Kingdom | — | On-site | Oct 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quant-research-intern-summer-2027-london-23a5c37c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **BAE Systems** | Finance/Accounting Internship-Summer 2027 | 🇬🇧 United Kingdom | 41k–55k | Hybrid | Oct 28 | 🔒 |
 | **Glencore** | Glencore – 2027 Industrial Placement Programme – Asset Management and ERM (Enterprise Risk Management) | 🇬🇧 United Kingdom | — | On-site | Oct 23 | 🔒 |
 | **CRMC Capital<br>Research Mgmt** | MBA Fixed Income Investment Analyst Summer Associate (Europe) | 🇬🇧 United Kingdom | — | On-site | Oct 22 | 🔒 |
