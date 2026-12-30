@@ -1,22 +1,22 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-30T06:33:53.342Z",
-		"hash": "f19a32a1d4e5ee262a48e7edc5cc754f727f3eb021833de15b24597e8c6573a5",
-		"open_total": 12223,
+		"generated_at": "2026-12-30T19:35:37.336Z",
+		"hash": "d482926e926f60ebd9190ab43c7d358bb6348f397f520439a76317c91d5ab3cc",
+		"open_total": 12635,
 		"regions": {
 			"uk": {
-				"feed_count": 623,
-				"listed": 623,
-				"closed": 631
+				"feed_count": 625,
+				"listed": 625,
+				"closed": 633
 			},
 			"de": {
-				"feed_count": 4504,
+				"feed_count": 4888,
 				"listed": 1000,
 				"closed": 737
 			},
 			"eu": {
-				"feed_count": 7096,
+				"feed_count": 7122,
 				"listed": 1000,
 				"closed": 797
 			}
@@ -25,6 +25,61 @@
 	"regions": {
 		"uk": {
 			"open": [
+				{
+					"slug": "protection-intern-united-nations-high-2877bd4a",
+					"company": "United Nations High Commissioner for Refugees",
+					"title": "Protection Intern",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "external-relations-intern-united-nations-high-596c7a64",
+					"company": "United Nations High Commissioner for Refugees",
+					"title": "External Relations Intern",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "s-p-global-energy-summer-intern-commercial-and-cx-team-9ffd17b6",
+					"company": "S&P Global",
+					"title": "S&P Global Energy Summer Intern - (Commercial and CX team) - London",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "operational-innovation-intern-omterra-23314408",
+					"company": "Omterra",
+					"title": "Operational Innovation Intern",
+					"city": "Manchester, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "operations"
+				},
+				{
+					"slug": "operations-human-resources-partner-intern-3-months-2027-amazon-1c389c89",
+					"company": "Amazon",
+					"title": "Operations Human Resources Partner Intern (3 Months) - 2027",
+					"city": "North Ferriby, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
 				{
 					"slug": "undergraduate-intern-technical-103-musarubra-ireland-limited-b4b9be8c",
 					"company": "103 Musarubra Ireland Limited",
@@ -1418,7 +1473,7 @@
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": "€37",
+					"salary": null,
 					"posted": "2026-12-18",
 					"category": "finance"
 				},
@@ -2595,7 +2650,7 @@
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": "$12",
+					"salary": null,
 					"posted": "2026-12-14",
 					"category": "other"
 				},
@@ -2606,7 +2661,7 @@
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": "$12",
+					"salary": null,
 					"posted": "2026-12-14",
 					"category": "other"
 				},
@@ -2650,7 +2705,7 @@
 					"city": "London, England",
 					"country_code": "UK",
 					"work_mode": "On-site",
-					"salary": "$12",
+					"salary": null,
 					"posted": "2026-12-14",
 					"category": "operations"
 				},
@@ -3997,17 +4052,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "marketing-intern-a75fe9ff",
-					"company": "SW Logistics",
-					"title": "Marketing Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": "SGD 800 – SGD 1,100 / month",
-					"posted": "2026-12-04",
-					"category": "marketing"
-				},
-				{
 					"slug": "insurance-industry-consultant-intern-careerstart-internship-d1b6aaff",
 					"company": "SAS",
 					"title": "Insurance Industry Consultant Intern| CareerStart Internship Program 2027",
@@ -5051,17 +5095,6 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "2027-london-bloomberg-customer-support-internship-french-fb711e93",
-					"company": "Bloomberg",
-					"title": "2027 London Bloomberg Customer Support Internship - French, Spanish, Italian, Portuguese or Japanese speakers",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "other"
 				},
 				{
 					"slug": "electrical-engineer-intern-m-f-d-bb98207b",
@@ -6813,6 +6846,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "application-engineer-student-placement-hyster-yale-be712d4f",
+					"company": "Hyster-Yale",
+					"title": "Application Engineer (Student Placement)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-02",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "hr-intern-people-skills-12-months-siemens-5285888c",
 					"company": "Siemens",
 					"title": "HR Intern - People & Skills (12 Months)",
@@ -6855,31 +6899,33 @@
 					"salary": null,
 					"posted": "2026-11-02",
 					"category": "other"
-				},
-				{
-					"slug": "phd-research-intern-causal-inference-and-calibration-for-5b01ceb3",
-					"company": "Phaidra",
-					"title": "PhD Research Intern, Causal Inference and Calibration for Physical Simulators",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-31",
-					"category": "other"
-				},
-				{
-					"slug": "phd-research-intern-scientific-library-of-hvac-simulators-4067aaac",
-					"company": "Phaidra",
-					"title": "PhD Research Intern, Scientific Library of HVAC Simulators",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-10-30",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "marketing-intern-a75fe9ff",
+					"company": "SW Logistics",
+					"title": "Marketing Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": "SGD 800 – SGD 1,100 / month",
+					"posted": "2026-12-04",
+					"category": "marketing",
+					"closed_at": "2026-12-30"
+				},
+				{
+					"slug": "2027-london-bloomberg-customer-support-internship-french-fb711e93",
+					"company": "Bloomberg",
+					"title": "2027 London Bloomberg Customer Support Internship - French, Spanish, Italian, Portuguese or Japanese speakers",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "other",
+					"closed_at": "2026-12-30"
+				},
 				{
 					"slug": "cs-intern-sv2-5-hapag-lloyd-6a681991",
 					"company": "Hapag-Lloyd",
@@ -14457,6 +14503,28 @@
 		"de": {
 			"open": [
 				{
+					"slug": "werkstudent-kurs-fitnesstraining-w-m-x-fitx-367282e2",
+					"company": "FitX",
+					"title": "Werkstudent Kurs- & Fitnesstraining (w/m/x)",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-30",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-projekt-und-prozessmanagement-hih-invest-real-estate-1625e202",
+					"company": "HIH Invest Real Estate",
+					"title": "Werkstudent (m/w/d) Projekt- und Prozessmanagement",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-30",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-in-marketing-m-w-d-mischok-gmbh-2a307023",
 					"company": "Mischok GmbH",
 					"title": "Werkstudent:in Marketing (m/w/d)",
@@ -14490,10 +14558,65 @@
 					"category": "marketing"
 				},
 				{
+					"slug": "werkstudent-fondsbuchhaltung-datenmanagement-onboarding-m-w-intreal-c7a1d559",
+					"company": "INTREAL",
+					"title": "Werkstudent Fondsbuchhaltung / Datenmanagement Onboarding (m/w/d)",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
 					"slug": "working-student-m-f-d-customer-operations-support-automotive-texas-instruments-de12984d",
 					"company": "Texas Instruments",
 					"title": "Working Student (m/f/d) – Customer Operations Support Automotive",
 					"city": "Garching bei Muenchen, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-client-success-management-m-w-d-vr-payment-a207cd48",
+					"company": "VR Payment",
+					"title": "Werkstudent Client Success Management (m/w/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-client-delivery-management-m-w-d-vr-payment-208b3c53",
+					"company": "VR Payment",
+					"title": "Werkstudent Client Delivery Management (m/w/d)",
+					"city": "Frankfurt am Main, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "operations"
+				},
+				{
+					"slug": "praktikant-psychologie-bqt-iii-m-w-d-m-i-klinikgruppe-enzensberg-1c6e5ee9",
+					"company": "m&i-Klinikgruppe Enzensberg",
+					"title": "Praktikant Psychologie BQT III (m/w/d)",
+					"city": "Bad Wildungen, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-dokumentation-in-der-projektabwicklung-w-m-d-sunfire-5ab96ead",
+					"company": "Sunfire",
+					"title": "Werkstudent Dokumentation in der Projektabwicklung (w/m/d)",
+					"city": "Dresden, Saxony",
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": null,
@@ -14721,6 +14844,138 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudenten-m-w-d-conduct-clinic-nuvisan-1eacb3f5",
+					"company": "NUVISAN",
+					"title": "Werkstudenten (m/w/d) Conduct Clinic",
+					"city": "Neu-Ulm, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-m-w-d-im-praktikum-phip-krankenhausapotheke-krankenhaus-nordwest-0e7e57b6",
+					"company": "Krankenhaus Nordwest",
+					"title": "Pharmazeut (m/w/d) im Praktikum - (PhiP) - Krankenhausapotheke",
+					"city": "Frankfurt am Main, Hesse",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-als-technischer-produktdesigner-m-w-d-vogelsang-3e3d38df",
+					"company": "Vogelsang",
+					"title": "Praktikum als Technischer Produktdesigner (m/w/d)",
+					"city": "Essen, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-als-fachinformatiker-m-w-d-fur-die-bereiche-vogelsang-36d057b8",
+					"company": "Vogelsang",
+					"title": "Praktikum als Fachinformatiker (m/w/d) für die Bereiche Anwendungsentwicklung und Systemintegration",
+					"city": "Essen, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikant-bei-vogelsang-m-w-d-f24ca9ce",
+					"company": "Vogelsang",
+					"title": "Praktikant bei Vogelsang (m/w/d)",
+					"city": "Essen, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikanten-m-w-d-hormann-kommunikation-netze-25658672",
+					"company": "HÖRMANN Gruppe",
+					"title": "Praktikanten (m/w/d)",
+					"city": "Ginsheim-Gustavsburg, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-lohmann-ff210030",
+					"company": "Lohmann",
+					"title": "Praktikum",
+					"city": "Altendorf, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-in-bei-lohmann-m-w-d-0a699f01",
+					"company": "Lohmann",
+					"title": "Praktikant*in bei Lohmann (m/w/d)",
+					"city": "Neuwied, Rheinland-Pfalz",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-mitarbeiter-m-w-d-gewerblich-leipa-2032e840",
+					"company": "LEIPA",
+					"title": "Praktikant/Mitarbeiter (m/w/d) gewerblich",
+					"city": "Schrobenhausen, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-mitarbeiter-m-w-d-kaufmannisch-leipa-690b818a",
+					"company": "LEIPA",
+					"title": "Praktikant/Mitarbeiter (m/w/d) kaufmännisch",
+					"city": "Schrobenhausen, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-service-fc-schalke-04-4e65bcb6",
+					"company": "FC Schalke 04",
+					"title": "Werkstudent (m/w/d) Service",
+					"city": "Gelsenkirchen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-im-elektrogrosshandel-obeta-cbfd2ca0",
+					"company": "Obeta",
+					"title": "Praktikum im Elektrogroßhandel",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "hardware-engineering"
+				},
+				{
 					"slug": "praktikant-in-social-media-m-w-d-gocomo-df28ed04",
 					"company": "gocomo",
 					"title": "Praktikant:in Social Media (m/w/d)",
@@ -14752,6 +15007,17 @@
 					"salary": null,
 					"posted": "2026-12-28",
 					"category": "operations"
+				},
+				{
+					"slug": "werkstudent-rechnungsteam-m-w-d-intreal-c4d8ce69",
+					"company": "INTREAL",
+					"title": "Werkstudent Rechnungsteam (m/w/d)",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
 				},
 				{
 					"slug": "f-b-allrounder-working-student-m-w-d-radisson-hotel-group-7e328b54",
@@ -14829,6 +15095,17 @@
 					"salary": null,
 					"posted": "2026-12-28",
 					"category": "marketing"
+				},
+				{
+					"slug": "werkstudent-dialogmarketing-14-18uhr-m-w-d-schulerhilfe-5ccf1d90",
+					"company": "Schülerhilfe",
+					"title": "Werkstudent Dialogmarketing (14-18Uhr) (m/w/d)",
+					"city": "Gelsenkirchen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
 				},
 				{
 					"slug": "working-student-procurement-all-genders-digitalservice-a6eb018f",
@@ -15084,6 +15361,94 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikum-bachelorarbeit-masterarbeit-ganter-group-f328a34e",
+					"company": "Ganter Group",
+					"title": "Praktikum, Bachelorarbeit, Masterarbeit",
+					"city": "Waldkirch, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-business-intelligence-automation-im-bereich-envanio-cc35d6e0",
+					"company": "Envanio",
+					"title": "Werkstudent Business Intelligence & Automation im Bereich Installed Base Management (m/w/d)",
+					"city": "Bietigheim-Bissingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-fur-die-sap-entwicklung-octavia-4d9442bc",
+					"company": "OctaVIA",
+					"title": "Werkstudent (m/w/d) für die SAP Entwicklung",
+					"city": "Kassel, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "werkstudent-m-w-d-fur-die-sap-beratung-octavia-3b2b870e",
+					"company": "OctaVIA",
+					"title": "Werkstudent (m/w/d) für die SAP Beratung",
+					"city": "Kassel, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikumstelle-in-der-sporttherapie-rehaklinik-m-w-d-m-i-klinikgruppe-enzensberg-4a1a395f",
+					"company": "m&i-Klinikgruppe Enzensberg",
+					"title": "Praktikumstelle in der Sporttherapie / Rehaklinik (m/w/d)",
+					"city": "Bad Heilbrunn, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-einkauf-controlling-thuga-9652febc",
+					"company": "Thüga",
+					"title": "Werkstudent (m/w/d) Einkauf — Controlling",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "operations"
+				},
+				{
+					"slug": "schulerpraktikant-zum-kaufmann-frau-fur-dialogmarketing-m-w-wvv-66c09567",
+					"company": "WVV",
+					"title": "Schülerpraktikant zum Kaufmann/-frau für Dialogmarketing (m/w/d)",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-social-media-fc-schalke-04-4978737d",
+					"company": "FC Schalke 04",
+					"title": "Praktikant (m/w/d) Social Media",
+					"city": "Gelsenkirchen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
 					"slug": "werkstudent-content-brand-m-w-d-clera-9ac60e5a",
 					"company": "Clera",
 					"title": "Werkstudent Content & Brand (m/w/d)",
@@ -15139,6 +15504,50 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikant-im-bereich-human-resources-personalentwicklung-kerckhoff-klinik-cbed9266",
+					"company": "Kerckhoff-Klinik",
+					"title": "Praktikant im Bereich Human Resources, Personalentwicklung, Betriebliches Gesundheitsmanagement (m/w/d)",
+					"city": "Bad Nauheim, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-im-verkauf-backerei-und-konditorei-voigt-386d1ccf",
+					"company": "Bäckerei und Konditorei Voigt",
+					"title": "Praktikum im Verkauf",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-in-kunstliche-intelligenz-ai-prozessoptimierung-xsuite-5d28afdd",
+					"company": "xSuite",
+					"title": "Werkstudent:in Künstliche Intelligenz (AI) & Prozessoptimierung (m/w/d)",
+					"city": "Ahrensburg, Schleswig-Holstein",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikum-bei-radio-energy-sachsen-regiocast-2bad8110",
+					"company": "REGIOCAST",
+					"title": "Praktikum bei RADIO ENERGY Sachsen",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-in-marketing-m-w-d-18-20-std-pro-woche-intilion-a097cd08",
 					"company": "Intilion",
 					"title": "Werkstudent:in Marketing (m|w|d) - 18-20 Std. pro Woche",
@@ -15159,6 +15568,149 @@
 					"salary": "€20,000 – €30,000",
 					"posted": "2026-12-25",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikant-im-bereich-social-media-m-w-d-kerckhoff-klinik-908e0188",
+					"company": "Kerckhoff-Klinik",
+					"title": "Praktikant im Bereich Social Media (m/w/d)",
+					"city": "Bad Nauheim, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "marketing"
+				},
+				{
+					"slug": "praktikum-m-w-d-im-hotel-victory-therme-erding-f4d7944d",
+					"company": "Therme Erding",
+					"title": "Praktikum (m/w/d) im Hotel Victory Therme Erding",
+					"city": "Erding, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-richard-kostner-501c5276",
+					"company": "Richard Köstner",
+					"title": "Praktikum",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-und-abschlussarbeit-fur-studierende-hennig-arzneimittel-05eb3cfd",
+					"company": "Hennig Arzneimittel",
+					"title": "Praktikum und Abschlussarbeit für Studierende",
+					"city": "Flörsheim am Main, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-mechanical-engineering-aufgabenmanagement-w-m-d-sunfire-94c27412",
+					"company": "Sunfire",
+					"title": "Werkstudent Mechanical Engineering Aufgabenmanagement (w/m/d)",
+					"city": "Dresden, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "werkstudent-mechanical-engineering-wissensmanagement-w-m-d-sunfire-73e874e4",
+					"company": "Sunfire",
+					"title": "Werkstudent Mechanical Engineering Wissensmanagement (w/m/d)",
+					"city": "Dresden, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "praktikant-m-w-d-im-technischen-bereich-wvv-57c861e6",
+					"company": "WVV",
+					"title": "Praktikant (m/w/d) im technischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-im-kaufmannischen-bereich-wvv-9641dd82",
+					"company": "WVV",
+					"title": "Werkstudent (m/w/d) im kaufmännischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-im-kaufmannischen-bereich-wvv-943b614a",
+					"company": "WVV",
+					"title": "Praktikant (m/w/d) im kaufmännischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-im-technischen-bereich-wvv-2d287f82",
+					"company": "WVV",
+					"title": "Werkstudent (m/w/d) im technischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "abschlussarbeiten-im-kaufmannischen-bereich-wvv-1ddcb218",
+					"company": "WVV",
+					"title": "Abschlussarbeiten im kaufmännischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "abschlussarbeiten-im-technischen-bereich-wvv-e01f015d",
+					"company": "WVV",
+					"title": "Abschlussarbeiten im technischen Bereich",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-rechnungswesen-fc-schalke-04-624b7535",
+					"company": "FC Schalke 04",
+					"title": "Werkstudent (m/w/d) Rechnungswesen",
+					"city": "Gelsenkirchen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
 				},
 				{
 					"slug": "werkstudent-operations-m-w-d-foodvibez-04730bac",
@@ -15260,6 +15812,17 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werk-praxissemesterstudent-m-w-d-recruiting-newtec-fb6c51d2",
+					"company": "NewTec",
+					"title": "Werk-/Praxissemesterstudent (m/w/d) Recruiting",
+					"city": "Neu-Ulm, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
 					"slug": "masterarbeit-ai-governance-by-design-fur-ki-systeme-m-w-d-trusteq-gmbh-5b7c57bd",
 					"company": "Trusteq Gmbh",
 					"title": "Masterarbeit AI - Governance by Design für KI-Systeme (m/w/d)",
@@ -15282,6 +15845,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikanten-m-w-d-in-vielen-bereichen-classic-oil-3a48b6bf",
+					"company": "CLASSIC Oil",
+					"title": "Praktikanten (m/w/d) in vielen Bereichen",
+					"city": "Hoya, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
 					"slug": "masterarbeit-ai-ki-und-ki-agenten-im-bereich-financial-trusteq-gmbh-a176b15f",
 					"company": "Trusteq Gmbh",
 					"title": "Masterarbeit AI - KI und KI Agenten im Bereich Financial Services (m/w/d)",
@@ -15291,6 +15865,138 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "praktika-abschlussarbeiten-initiativ-universa-versicherungen-49862f42",
+					"company": "uniVersa Versicherungen",
+					"title": "Praktika, Abschlussarbeiten - initiativ",
+					"city": "Nuremberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-in-ludenscheid-pluspunkt-apotheke-c358621b",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke in Lüdenscheid",
+					"city": "Lüdenscheid, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-pluspunkt-apotheke-478f4ef1",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke",
+					"city": "Krefeld, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-pluspunkt-apotheke-a5a462a4",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke",
+					"city": "Neu-Isenburg, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-pluspunkt-apotheke-77ec75bd",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke",
+					"city": "Essen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-in-magdeburg-pluspunkt-apotheke-97234367",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke in Magdeburg",
+					"city": "Magdeburg, Saxony-Anhalt",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "pharmazeut-im-praktikum-phip-m-w-d-apotheke-pluspunkt-apotheke-254b8bd3",
+					"company": "Pluspunkt Apotheke",
+					"title": "Pharmazeut im Praktikum / Phip (m/w/d) Apotheke",
+					"city": "Hof, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-als-arbeitspadagoge-m-w-d-bbw-sudhessen-e5c3f2d0",
+					"company": "bbw Südhessen",
+					"title": "Praktikum als Arbeitspädagoge (m/w/d)",
+					"city": "Karben, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "praktikumsanfrage-klinikum-siegen-81fd667a",
+					"company": "Klinikum Siegen",
+					"title": "Praktikumsanfrage",
+					"city": "Siegen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-technische-normen-qualitatssicherung-butting-3d4f4eb0",
+					"company": "BUTTING",
+					"title": "Werkstudent Technische Normen & Qualitätssicherung",
+					"city": "Burgkirchen an der Alz, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-qualitats-und-umweltmanagement-schwerpunkt-wieland-electric-600955da",
+					"company": "Wieland Electric",
+					"title": "Werkstudent (m/w/d) Qualitäts- und Umweltmanagement - Schwerpunkt Product Compliance",
+					"city": "Bamberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-m-w-d-bei-chancenwerk-e-v-bf67fa6c",
+					"company": "Chancenwerk",
+					"title": "Praktikum (m/w/d) bei Chancenwerk e.V.",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
 				},
 				{
 					"slug": "pflichtpraktikant-im-bereich-transport-inbound-supply-live-fast-die-young-2ce032c1",
@@ -15348,6 +16054,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-fondsbuchhaltung-m-w-d-intreal-0ef58d45",
+					"company": "INTREAL",
+					"title": "Werkstudent Fondsbuchhaltung (m/w/d)",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
 					"slug": "praktikum-wirtschaftsrecht-international-hr-arbeitsrecht-aumovio-e1dd1f31",
 					"company": "Aumovio",
 					"title": "Praktikum - Wirtschaftsrecht (International HR, Arbeitsrecht & Corporate Governance)",
@@ -15365,6 +16082,17 @@
 					"city": "Stuttgart, Baden-Wurttemberg",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "phip-pharmazeut-im-praktikum-m-w-d-kliniken-landkreis-heidenheim-84d72944",
+					"company": "Kliniken Landkreis Heidenheim",
+					"title": "PhiP - Pharmazeut im Praktikum (m/w/d)",
+					"city": "Heidenheim an der Brenz, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "other"
@@ -15467,6 +16195,28 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "finance"
+				},
+				{
+					"slug": "werkstudent-in-human-resources-m-w-d-hormann-kommunikation-netze-3696bd18",
+					"company": "HÖRMANN Gruppe",
+					"title": "Werkstudent:in Human Resources (m/w/d)",
+					"city": "Kirchseeon, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "studierende-fur-ein-praxissemester-oder-pflichtpraktikum-im-vds-schadenverhutung-fe16f1ce",
+					"company": "VdS Schadenverhütung",
+					"title": "Studierende für ein Praxissemester oder Pflichtpraktikum im Brandschutz (m/w/d)",
+					"city": "Empfingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": "€603 / month",
+					"posted": "2026-12-23",
+					"category": "other"
 				},
 				{
 					"slug": "praktikum-im-projekt-prozessmanagement-bei-bosch-ebike-bosch-group-1d598112",
@@ -15629,6 +16379,17 @@
 					"city": "Bamberg, Bavaria",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-im-rahmen-des-studentischen-praxissemesters-m-w-d-kjf-augsburg-55f10ad4",
+					"company": "KJF Augsburg",
+					"title": "Praktikant im Rahmen des Studentischen Praxissemesters m/w/d",
+					"city": "Bad Hindelang, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "other"
@@ -16294,6 +17055,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikum-im-kaufmannischen-oder-technischen-bereich-m-w-d-schoeller-werk-f6c758ef",
+					"company": "Schoeller Werk",
+					"title": "Praktikum im kaufmännischen oder technischen Bereich (m/w/d)",
+					"city": "Hellenthal, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-personalwesen-hr-m-w-d-sopra-steria-b292080e",
 					"company": "Sopra Steria",
 					"title": "Werkstudent Personalwesen / HR (m/w/d)",
@@ -16437,6 +17209,28 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikum-energiewende-digitalisierung-fernwarme-und-thuga-647dba1f",
+					"company": "Thüga",
+					"title": "Praktikum Energiewende & Digitalisierung - Fernwärme und Datenanalyse (m/w/d)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-bauingenieurwesen-m-w-d-b-o-gruppe-a0ced6d7",
+					"company": "B&O Gruppe",
+					"title": "Werkstudent Bauingenieurwesen (m/w/d)",
+					"city": "Offenbach, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "insurance-intern-germany-sungrow-emea-3b961f3d",
 					"company": "Sungrow Emea",
 					"title": "Insurance Intern - Germany",
@@ -16487,6 +17281,17 @@
 					"city": "Erlangen, Bavaria",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-bauingenieurwesen-m-w-d-b-o-gruppe-91d6e034",
+					"company": "B&O Gruppe",
+					"title": "Werkstudent Bauingenieurwesen (m/w/d)",
+					"city": "Raunheim, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
@@ -16613,6 +17418,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-in-legal-m-w-d-occhio-fe221237",
+					"company": "Occhio",
+					"title": "Werkstudent:in Legal (m/w/d)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "internship-quantitative-trading-market-making-m-f-x-scalable-gmbh-2e96b852",
 					"company": "Scalable GmbH",
 					"title": "Internship Quantitative Trading (Market Making) (m/f/x)",
@@ -16624,6 +17440,28 @@
 					"category": "finance"
 				},
 				{
+					"slug": "werkstudent-m-w-d-technische-organisation-gebaudemanagement-trox-group-25a647fc",
+					"company": "TROX GROUP",
+					"title": "Werkstudent (m/w/d) - Technische Organisation & Gebäudemanagement",
+					"city": "Neukirchen-Vluyn, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": "€18.32 / hour",
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-im-praxissemester-m-w-d-kjf-augsburg-83d2576c",
+					"company": "KJF Augsburg",
+					"title": "Praktikant im Praxissemester m/w/d",
+					"city": "Scheidegg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "working-student-brand-and-communications-usercentrics-56397684",
 					"company": "Usercentrics",
 					"title": "Working Student, Brand and Communications",
@@ -16633,6 +17471,17 @@
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "marketing"
+				},
+				{
+					"slug": "werkstudent-bauwesen-innendienst-m-w-d-b-o-gruppe-28ce9e9a",
+					"company": "B&O Gruppe",
+					"title": "Werkstudent Bauwesen Innendienst (m/w/d)",
+					"city": "Dresden, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
 				},
 				{
 					"slug": "werkstudent-m-w-d-internationaler-sales-stepstone-group-0b6f7c72",
@@ -16756,6 +17605,28 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-in-in-der-softwareentwicklung-m-w-d-exxcellent-solutions-5635284f",
+					"company": "exxcellent solutions",
+					"title": "Werkstudent:in in der Softwareentwicklung (m/w/d)",
+					"city": "Ulm, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikumsplatze-2027-kaufmannischer-bereich-universitatsklinikum-des-1c39d815",
+					"company": "Universitätsklinikum des Saarlandes",
+					"title": "Praktikumsplätze 2027 – Kaufmännischer Bereich / Gesundheitswesen (ID: 381/26)",
+					"city": "Homburg, Saarland",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "working-student-content-media-production-m-f-d-quantum-systems-49b38b97",
 					"company": "Quantum-Systems",
 					"title": "Working Student Content & Media Production (m/f/d)",
@@ -16861,6 +17732,17 @@
 					"city": "Renningen, Baden-Wurttemberg",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-sommersemester-2027-soziale-arbeit-in-diakonie-munchen-und-ae576d94",
+					"company": "Diakonie München und Oberbayern",
+					"title": "Praktikant (m/w/d) Sommersemester 2027 | Soziale Arbeit in Penzberg",
+					"city": "Penzberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
@@ -18483,6 +19365,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikum-zum-umwelttechnologen-m-w-d-fur-kreislauf-und-wvv-2046d016",
+					"company": "WVV",
+					"title": "Praktikum zum Umwelttechnologen (m/w/d) für Kreislauf- und Abfallwirtschaft",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
 					"slug": "internship-cellular-protocol-1bc131b8",
 					"company": "Apple",
 					"title": "Internship - Cellular Protocol",
@@ -18501,6 +19394,28 @@
 					"country_code": "DE",
 					"work_mode": "Hybrid",
 					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-dein-spiegel-der-spiegel-f72385b2",
+					"company": "DER SPIEGEL",
+					"title": "Praktikant (m/w/d) DEIN SPIEGEL",
+					"city": "Hamburg, Hamburg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-personal-m-w-d-das-kommunalunternehmen-des-2df6146f",
+					"company": "Das Kommunalunternehmen des Landkreises Würzburg",
+					"title": "Werkstudent Personal (m/w/d)",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": "€16.32 / hour",
 					"posted": "2026-12-21",
 					"category": "other"
 				},
@@ -18604,6 +19519,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-m-w-d-logopadie-sprachtherapie-passauer-wolf-ee2776b1",
+					"company": "Passauer Wolf",
+					"title": "Werkstudent (m/w/d) Logopädie /Sprachtherapie",
+					"city": "Nittenau, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
 					"slug": "ai-intern-m-w-d-vidia-equity-4751b24b",
 					"company": "Vidia Equity",
 					"title": "AI Intern (m/w/d)",
@@ -18665,6 +19591,17 @@
 					"city": "Hamburg, Hamburg",
 					"country_code": "DE",
 					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-praktikantin-m-w-d-fur-kinder-und-diakonie-munchen-und-2b62202f",
+					"company": "Diakonie München und Oberbayern",
+					"title": "Praktikant / Praktikantin (m/w/d) für Kinder- und Jugendhilfeangebot \"LebensRäume\"",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
@@ -18896,6 +19833,17 @@
 					"city": "Berlin, Berlin",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-in-der-kreditorenbuchhaltung-m-w-d-covivio-d2ef145f",
+					"company": "Covivio",
+					"title": "Werkstudent in der Kreditorenbuchhaltung (m/w/d)",
+					"city": "Oberhausen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
@@ -19803,6 +20751,116 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werkstudent-projektierung-m-w-d-envanio-97cede49",
+					"company": "Envanio",
+					"title": "Werkstudent Projektierung (m/w/d)",
+					"city": "Bietigheim-Bissingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-im-schiffbau-handwerk-technik-oder-buro-m-w-d-abeking-rasmussen-05b7280b",
+					"company": "ABEKING & RASMUSSEN",
+					"title": "Praktikum im Schiffbau: Handwerk, Technik oder Büro (m/w/d)",
+					"city": "Lemwerder, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-im-vertriebsinnendienst-mit-franzosisch-knipex-90fb62af",
+					"company": "KNIPEX",
+					"title": "Werkstudent im Vertriebsinnendienst mit Französisch-Kenntnissen (all genders)",
+					"city": "Wuppertal, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-zur-berufsorientierung-hangar-901-94333078",
+					"company": "HANGAR 901",
+					"title": "Praktikum zur Berufsorientierung",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-henrich-baustoffzentrum-4c37bb41",
+					"company": "Henrich Baustoffzentrum",
+					"title": "Praktikant (m/w/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-fur-pflicht-praktikum-im-psychotherapie-studium-m-hescuro-3aace20a",
+					"company": "HESCURO",
+					"title": "Praktikant für (Pflicht-)Praktikum im Psychotherapie-Studium (m/w/d)",
+					"city": "Bad Brückenau, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-it-m-w-d-in-der-medizintechnik-melag-4852396c",
+					"company": "MELAG",
+					"title": "Werkstudent IT (m/w/d) in der Medizintechnik",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-rosier-3f8b9db6",
+					"company": "ROSIER",
+					"title": "Praktikant (m/w/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-gn-hundhausen-3a8e15b4",
+					"company": "Hundhausen",
+					"title": "Praktikant (gn*)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-vertrieb-key-account-management-m-w-d-thuga-smartservice-858a21d6",
+					"company": "Thüga SmartService",
+					"title": "Werkstudent Vertrieb & Key Account Management (m/w/d)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
 					"slug": "praktikum-integrated-management-systems-claas-6f11b3b3",
 					"company": "CLAAS",
 					"title": "Praktikum Integrated Management Systems",
@@ -20009,6 +21067,72 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-im-vertriebsinnendienst-mit-sehr-guten-excel-knipex-fbaae571",
+					"company": "KNIPEX",
+					"title": "Werkstudent im Vertriebsinnendienst mit sehr guten Excel-Kenntnissen im Team Spanien-Lateinamerika (all genders)",
+					"city": "Wuppertal, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-w-m-d-treysta-7eec84cc",
+					"company": "Treysta",
+					"title": "Werkstudent (w/m/d)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-innovation-ki-w-m-d-hisolutions-56773707",
+					"company": "HiSolutions",
+					"title": "Werkstudent Innovation & KI (w/m/d)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-softwareentwicklung-java-w-m-d-axians-0e2eeb63",
+					"company": "Axians",
+					"title": "Werkstudent Softwareentwicklung Java (w/m/d)",
+					"city": "Münster, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "werkstudentin-marketing-communications-m-w-d-bischof-klein-7d28e0eb",
+					"company": "Bischof+Klein",
+					"title": "WerkstudentIn Marketing & Communications (m/w/d)",
+					"city": "Lengerich, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-19",
+					"category": "marketing"
+				},
+				{
+					"slug": "praktikant-im-bereich-personalentwicklung-m-w-d-wvv-4a7c0dcd",
+					"company": "WVV",
+					"title": "Praktikant im Bereich Personalentwicklung (m/w/d)",
+					"city": "Würzburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-19",
 					"category": "other"
 				},
 				{
@@ -20540,6 +21664,17 @@
 					"category": "operations"
 				},
 				{
+					"slug": "werkstudent-qualitatsmanagement-w-m-d-hisolutions-a31d540e",
+					"company": "HiSolutions",
+					"title": "Werkstudent Qualitätsmanagement (w/m/d)",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "event-car-driver-auf-werkstudierenden-basis-region-sudwest-red-bull-2514adba",
 					"company": "Red Bull",
 					"title": "Event Car Driver auf Werkstudierenden-Basis - Region Südwest",
@@ -20549,6 +21684,83 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "operations"
+				},
+				{
+					"slug": "praxissemester-soziale-arbeit-m-w-d-jugendbereich-klee-augsburger-lehmbaugruppe-c21a16ae",
+					"company": "Augsburger Lehmbaugruppe",
+					"title": "Praxissemester Soziale Arbeit (m/w/d) Jugendbereich Klee",
+					"city": "Augsburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "praxissemester-abschlussarbeit-m-w-d-web-tool-development-newtec-a50af129",
+					"company": "NewTec",
+					"title": "Praxissemester/Abschlussarbeit (m/w/d) Web-Tool-Development und Projektmanagement",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-fur-ki-cases-im-controlling-newtec-d9116e75",
+					"company": "NewTec",
+					"title": "Werkstudent (m/w/d) für KI-Cases im Controlling",
+					"city": "Neu-Ulm, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance"
+				},
+				{
+					"slug": "praxissemester-abschlussarbeit-werkstudium-informatik-newtec-6213a396",
+					"company": "NewTec",
+					"title": "Praxissemester/Abschlussarbeit/Werkstudium Informatik/Elektrotechnik & KI",
+					"city": "Freiburg, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "praxissemester-werkstudent-m-w-d-prozess-und-newtec-c71a93a6",
+					"company": "NewTec",
+					"title": "Praxissemester/Werkstudent (m/w/d) Prozess - und Qualitätsmanagement",
+					"city": "Neu-Ulm, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "praxissemester-abschlussarbeit-m-w-d-informatik-newtec-ba529b6f",
+					"company": "NewTec",
+					"title": "Praxissemester/Abschlussarbeit (m/w/d) Informatik",
+					"city": "Neu-Ulm, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "werkstudent-arbeitsvorbereitung-m-w-d-team-industrial-melag-96c2c668",
+					"company": "MELAG",
+					"title": "Werkstudent Arbeitsvorbereitung (m/w/d) Team Industrial Engineering",
+					"city": "Berlin, Berlin",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
 				},
 				{
 					"slug": "anerkennungspraktikum-kita-erzieherin-erzieher-m-w-d-kitarino-service-gmbh-98b83c5e",
@@ -20571,6 +21783,17 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikum-bei-r-sa-regiocast-b398adb3",
+					"company": "REGIOCAST",
+					"title": "Praktikum bei R.SA",
+					"city": "Leipzig, Saxony",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
 				},
 				{
 					"slug": "berufspraktikum-erzieher-m-w-d-kitarino-service-gmbh-2943fb0a",
@@ -20672,6 +21895,28 @@
 					"category": "marketing"
 				},
 				{
+					"slug": "werkstudent-gesellschaftswissenschaften-m-w-d-westermann-gruppe-403fa7ff",
+					"company": "Westermann Gruppe",
+					"title": "Werkstudent Gesellschaftswissenschaften | m/w/d",
+					"city": "Braunschweig, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-naturwissenschaften-m-w-d-westermann-gruppe-db96b611",
+					"company": "Westermann Gruppe",
+					"title": "Werkstudent Naturwissenschaften | m/w/d",
+					"city": "Braunschweig, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-assistenz-der-teamleitung-w-m-div-bosch-group-f51d7ec3",
 					"company": "Bosch Group",
 					"title": "Werkstudent Assistenz der Teamleitung (w/m/div.)",
@@ -20727,6 +21972,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-catering-konzeption-prozessentwicklung-m-w-d-alois-dallmayr-f08a6d9e",
+					"company": "Alois Dallmayr",
+					"title": "Werkstudent Catering - Konzeption & Prozessentwicklung (m|w|d)",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "internship-in-agile-coach-scrum-master-starting-from-daimler-truck-432c132c",
 					"company": "Daimler Truck",
 					"title": "Internship in Agile Coach/Scrum Master starting from February 2027",
@@ -20736,6 +21992,17 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "praktikanten-d-m-w-fur-ein-einjahriges-fos-praktikum-kita-pme-familienservice-20f47999",
+					"company": "pme Familienservice",
+					"title": "Praktikanten (d/m/w) für ein einjähriges FOS-Praktikum KiTa Ideenreich",
+					"city": "Gütersloh, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
 				},
 				{
 					"slug": "werkstudent-marketing-kommunikation-w-m-d-kpmg-germany-b1f12b42",
@@ -20758,6 +22025,17 @@
 					"salary": "€2,000",
 					"posted": "2026-12-18",
 					"category": "finance"
+				},
+				{
+					"slug": "werkstudent-marketing-content-m-w-d-bug-verkehrsbau-e9684b31",
+					"company": "BUG Verkehrsbau",
+					"title": "Werkstudent Marketing & Content (m/w/d)",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "marketing"
 				},
 				{
 					"slug": "praktikant-w-m-d-projektmanagement-hochbau-drees-sommer-se-8e594833",
@@ -21244,6 +22522,17 @@
 					"category": "operations"
 				},
 				{
+					"slug": "praktikant-m-w-d-oder-werkstudent-m-w-d-hbbn-722d60ef",
+					"company": "HBBN",
+					"title": "Praktikant (m/w/d) oder Werkstudent (m/w/d)",
+					"city": "Osnabrück, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "abschlussarbeit-geometrieoptimierung-an-einem-bosch-group-33ae40c7",
 					"company": "Bosch Group",
 					"title": "Abschlussarbeit Geometrieoptimierung an einem Triebwerksbauteil von Axialkolbeneinheiten",
@@ -21266,12 +22555,45 @@
 					"category": "operations"
 				},
 				{
+					"slug": "werkstudent-personal-w-m-d-med-360-119cb269",
+					"company": "Med 360°",
+					"title": "Werkstudent Personal (w/m/d)",
+					"city": "Leverkusen, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-kita-in-dusseldorf-d-m-w-pme-familienservice-76fcfc0f",
+					"company": "pme Familienservice",
+					"title": "Werkstudent Kita in Düsseldorf (d/m/w)",
+					"city": "Düsseldorf, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-m-w-d-property-management-american-tower-1e6b929b",
 					"company": "American Tower",
 					"title": "Werkstudent (m/w/d) Property Management",
 					"city": "Ratingen, North Rhine-Westphalia",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-m-w-d-produktmanagement-installation-safety-wieland-electric-91ffbb9d",
+					"company": "Wieland Electric",
+					"title": "Werkstudent (m/w/d) Produktmanagement Installation & Safety Systems",
+					"city": "Bamberg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -21316,6 +22638,17 @@
 					"city": "Stuttgart, Baden-Wurttemberg",
 					"country_code": "DE",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
+					"slug": "praktikant-m-w-d-einzelhandel-tedox-055d1517",
+					"company": "tedox",
+					"title": "Praktikant (m/w/d) Einzelhandel",
+					"city": null,
+					"country_code": "DE",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -23103,6 +24436,28 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "werkstudent-m-w-d-im-bereich-netzwirtschaft-harz-energie-1ffd80a5",
+					"company": "Harz Energie",
+					"title": "Werkstudent (m/w/d) im Bereich Netzwirtschaft",
+					"city": "Goslar, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-bei-der-m-s-umweltprojekt-gmbh-72c99068",
+					"company": "M&S Umweltprojekt",
+					"title": "Praktikum bei der M&S Umweltprojekt GmbH",
+					"city": "Plauen, Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-w-m-d-projektmanagement-infrastrukturprojekte-drees-sommer-se-ee8806d4",
 					"company": "Drees & Sommer SE",
 					"title": "Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte",
@@ -23112,6 +24467,61 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
+				},
+				{
+					"slug": "werkstudent-im-bereich-legal-w-m-d-quest-one-5f5b17a1",
+					"company": "Quest One",
+					"title": "Werkstudent im Bereich Legal (w/m/d)",
+					"city": "Augsburg, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "jahrespraktikant-in-anerkennung-als-betriebswirt-fur-passauer-wolf-9eefcac3",
+					"company": "Passauer Wolf",
+					"title": "Jahrespraktikant in Anerkennung als Betriebswirt für Ernährungs- und Versorgungsmanagement (m/w/d)",
+					"city": "Neustadt an der Donau, Bavaria",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "operations"
+				},
+				{
+					"slug": "ausbildungsbegleitendes-praktikum-in-der-sprachtherapie-m-i-klinikgruppe-enzensberg-f2872a6d",
+					"company": "m&i-Klinikgruppe Enzensberg",
+					"title": "Ausbildungsbegleitendes Praktikum in der Sprachtherapie",
+					"city": "Bad Urach, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-propotsdam-19fc3986",
+					"company": "ProPotsdam",
+					"title": "Praktikum",
+					"city": "Potsdam, Brandenburg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "bachelorarbeit-masterarbeit-softwareentwicklung-m-w-d-guntner-09ab3bc4",
+					"company": "Güntner",
+					"title": "Bachelorarbeit / Masterarbeit Softwareentwicklung (m/w/d)*",
+					"city": "Schloß Holte-Stukenbrock, North Rhine-Westphalia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "software-engineering"
 				},
 				{
 					"slug": "werkstudent-w-m-d-projektmanagement-hochbau-drees-sommer-se-c8eb18fb",
@@ -23290,6 +24700,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "jahrespraktikant-m-w-d-im-bereich-verwaltung-und-empfang-alloheim-senioren-residenzen-c9950afe",
+					"company": "Alloheim Senioren-Residenzen",
+					"title": "Jahrespraktikant (m/w/d) im Bereich Verwaltung und Empfang",
+					"city": "Niddatal, Hesse",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "praktikum-im-bereich-application-segment-strategy-mb-trucks-daimler-truck-2e6ccbf6",
 					"company": "Daimler Truck",
 					"title": "Praktikum im Bereich Application & Segment Strategy MB Trucks ab April 2027",
@@ -23321,6 +24742,17 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "marketing"
+				},
+				{
+					"slug": "werkstudent-kurs-fitnesstraining-w-m-x-fitx-4b7d4b61",
+					"company": "FitX",
+					"title": "Werkstudent Kurs- & Fitnesstraining (w/m/x)",
+					"city": "Jena, Thuringia",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
 				},
 				{
 					"slug": "praktikum-in-der-warmepumpenentwicklung-bosch-group-aaede048",
@@ -23455,6 +24887,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "praktikant-cfd-simulation-based-engineering-m-w-d-envanio-3c2b3efd",
+					"company": "Envanio",
+					"title": "Praktikant CFD & Simulation-Based Engineering (m/w/d)",
+					"city": "Bietigheim-Bissingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-produktvermarktung-kampagnenmanagement-m-w-d-bertelsmann-jobs-ab408131",
 					"company": "Bertelsmann-Jobs",
 					"title": "Werkstudent Produktvermarktung & Kampagnenmanagement (m/w/d)",
@@ -23497,6 +24940,17 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "marketing"
+				},
+				{
+					"slug": "werkstudent-in-m-w-d-im-studiengang-pflegepadagogik-diakonie-stetten-691339fb",
+					"company": "Diakonie Stetten",
+					"title": "Werkstudent:in (m/w/d) im Studiengang Pflegepädagogik, Gesundheitspädagogik oder ähnlichen Studiengängen",
+					"city": "Waiblingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
 				},
 				{
 					"slug": "praktikum-in-der-technologieentwicklung-bosch-group-780d4d0f",
@@ -23587,6 +25041,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "werkstudent-arbeitssicherheit-m-w-d-froneri-fff6635a",
+					"company": "FRONERI",
+					"title": "Werkstudent Arbeitssicherheit (m/w/d)",
+					"city": "Osnabrück, Lower Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
 					"slug": "werkstudent-in-finance-m-w-d-intense-343cfc2b",
 					"company": "INTENSE",
 					"title": "Werkstudent:in Finance (m/w/d)",
@@ -23649,6 +25114,17 @@
 					"country_code": "DE",
 					"work_mode": "On-site",
 					"salary": "€20 / hour",
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "werkstudent-legal-procurement-m-w-d-komsa-e406f819",
+					"company": "KOMSA",
+					"title": "Werkstudent Legal & Procurement (m/w/d)",
+					"city": "Hartmannsdorf, Saxony",
+					"country_code": "DE",
+					"work_mode": null,
+					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
 				},
@@ -24025,1436 +25501,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-datengetriebene-ki-unterstutzte-mahle-8054ee78",
-					"company": "MAHLE",
-					"title": "Praktikum datengetriebene & KI-unterstützte Batteriemodellierung & -simulation (m/w/d)",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-pilot-production-octapharma-744c3581",
-					"company": "Octapharma",
-					"title": "Werkstudent (m/w/d) Pilot Production",
-					"city": "Heidelberg, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "master-s-thesis-evaluation-of-the-regional-icon-force-fraunhofer-gesellschaft-fe5941ac",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Master's Thesis - Evaluation of the Regional ICON-FORCE Reanalysis for Wind Energy Applications",
-					"city": "Kassel, Hesse",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-marketing-unternehmensgruppe-theo-muller-d3590fb5",
-					"company": "Unternehmensgruppe Theo Müller",
-					"title": "Praktikum Marketing",
-					"city": "Aretsried, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€1,500",
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "working-student-productmanagement-cybex-c7c32a83",
-					"company": "CYBEX",
-					"title": "Working Student Productmanagement",
-					"city": "Bayreuth, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-produktmanagement-m-w-d-cybex-a7a8a0f1",
-					"company": "CYBEX",
-					"title": "Werkstudent Produktmanagement (m/w/d)",
-					"city": "Bayreuth, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-cash-market-services-ai-automation-f-m-d-deutsche-borse-d731de97",
-					"company": "Deutsche Börse",
-					"title": "Praktikum - Cash Market Services - AI & Automation (f/m/d)",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "masterarbeit-entwicklung-eines-materialversorgungskonzepts-siemens-8e1303a5",
-					"company": "Siemens",
-					"title": "Masterarbeit: Entwicklung eines Materialversorgungskonzepts für die THT-Elektronikfertigung",
-					"city": "Rastatt, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "pflichtpraktikum-digitale-fabrikplanung-und-siemens-748f68d9",
-					"company": "Siemens",
-					"title": "Pflichtpraktikum Digitale Fabrikplanung und Materialflusssimulation in der Elektronikfertigung",
-					"city": "Rastatt, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-w-m-d-fabrikplanung-digital-factory-siemens-ca4692cf",
-					"company": "Siemens",
-					"title": "Werkstudent (w/m/d) Fabrikplanung / Digital Factory",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-auftragsabwicklung-fur-die-produktion-von-siemens-8edf6285",
-					"company": "Siemens",
-					"title": "Werkstudent (w/m/d) Auftragsabwicklung für die Produktion von Schaltanlagen",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-w-m-d-auftragsvorbereitung-fur-die-produktion-siemens-dfd18395",
-					"company": "Siemens",
-					"title": "Werkstudent (w/m/d) Auftragsvorbereitung für die Produktion von Schaltanlagen",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-w-m-d-konfigurationsmanagement-turbinenschaufeln-omterra-e5cca31a",
-					"company": "Omterra",
-					"title": "Werkstudent (w/m/d) Konfigurationsmanagement Turbinenschaufeln für Gasturbinen",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-planung-mit-schwerpunkt-digitalisierung-omterra-700dfec0",
-					"company": "Omterra",
-					"title": "Werkstudent (w/m/d) - Planung mit Schwerpunkt Digitalisierung",
-					"city": "Nuremberg, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-cost-value-engineering-omterra-2eaa0229",
-					"company": "Omterra",
-					"title": "Werkstudent (w/m/d) Cost Value Engineering",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-prozessoptimierung-energie-omterra-1ec24c1b",
-					"company": "Omterra",
-					"title": "Werkstudent (w/m/d) Prozessoptimierung, Energie - & Umweltmanagement",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-nachhaltigkeit-m-w-d-enercon-c91152b7",
-					"company": "ENERCON",
-					"title": "Werkstudent Nachhaltigkeit (m/w/d)",
-					"city": "Bremen, Bremen",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€16",
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-sustainability-m-f-d-enercon-ee11f74b",
-					"company": "ENERCON",
-					"title": "Working Student Sustainability (m/f/d)",
-					"city": "Bremen, Bremen",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": "€16",
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-m-w-d-group-accounting-ifrs-center-of-excellence-fresenius-58b85c31",
-					"company": "Fresenius",
-					"title": "Praktikant (m/w/d) Group Accounting – IFRS Center of Excellence",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "werkstudent-corporate-communications-m-w-d-peek-cloppenburg-63112da8",
-					"company": "Peek & Cloppenburg",
-					"title": "Werkstudent Corporate Communications (m/w/d)",
-					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "praktikum-crm-marketing-digital-print-promotion-m-w-d-peek-cloppenburg-fe11f368",
-					"company": "Peek & Cloppenburg",
-					"title": "Praktikum CRM Marketing – Digital, Print & Promotion (m/w/d)",
-					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "werkstudent-data-science-operations-im-spare-parts-sma-solar-technology-8e1c9461",
-					"company": "SMA Solar Technology",
-					"title": "Werkstudent Data Science & Operations im Spare Parts Management (m/w/d)",
-					"city": "Kassel, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-batteriestrategie-w-m-d-volkswagen-group-1454457e",
-					"company": "Volkswagen Group",
-					"title": "Praktikum Batteriestrategie (w/m/d)",
-					"city": "Salzgitter, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-elektrischer-antrieb-steuergerateentwicklung-w-m-d-volkswagen-group-9d2bd1c0",
-					"company": "Volkswagen Group",
-					"title": "Praktikum Elektrischer Antrieb & Steuergeräteentwicklung (w/m/d)",
-					"city": "Wolfsburg, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "praktikum-ki-gestutzte-achsen-fahrwerksentwicklung-w-m-d-volkswagen-group-9ca09c14",
-					"company": "Volkswagen Group",
-					"title": "Praktikum KI-gestützte Achsen- & Fahrwerksentwicklung (w/m/d)",
-					"city": "Wolfsburg, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-in-im-bereich-erhaltung-maschinentechnik-w-m-d-salzgitter-695c7556",
-					"company": "Salzgitter",
-					"title": "Werkstudent:in im Bereich Erhaltung Maschinentechnik (w/m/d)",
-					"city": "Salzgitter, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-hr-talent-management-learning-d-w-m-rwe-7e181509",
-					"company": "RWE",
-					"title": "Werkstudent HR Talent Management & Learning d/w/m",
-					"city": "Essen",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-recruiting-services-d-w-m-rwe-56e46097",
-					"company": "RWE",
-					"title": "Werkstudent Recruiting Services d/w/m",
-					"city": "Essen",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-projektentwicklung-onshore-windund-photovoltaik-rwe-628af6c4",
-					"company": "RWE",
-					"title": "Werkstudent Projektentwicklung Onshore Windund Photovoltaik d/w/m",
-					"city": "Essen",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-im-bereich-experience-d-w-m-ottobock-50df3b89",
-					"company": "Ottobock",
-					"title": "Werkstudent im Bereich Experience (d/w/m)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€15.50",
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-werkstudent-employee-services-m-w-d-sose-2027-draxlmaier-group-22b233bd",
-					"company": "DRÄXLMAIER Group",
-					"title": "Praktikant / Werkstudent Employee Services (m/w/d) - SoSe 2027",
-					"city": "Vilsbiburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "schulerpraktikum-m-w-d-2027-draxlmaier-group-08c05c1f",
-					"company": "DRÄXLMAIER Group",
-					"title": "Schülerpraktikum (m/w/d) 2027",
-					"city": "Vilsbiburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-im-recruiting-human-resources-m-w-d-dsv-gruppe-b8b04946",
-					"company": "DSV-Gruppe",
-					"title": "Praktikum im Recruiting / Human Resources (m/w/d)",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-lokalisierung-esri-deutschland-390f6376",
-					"company": "Esri Deutschland",
-					"title": "Werkstudent (m/w/d) - Lokalisierung",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-onlinemarketing-redaktion-m-w-d-nestle-2da3ea37",
-					"company": "Nestlé",
-					"title": "Praktikum Onlinemarketing & Redaktion (m/w/d)",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "initiativbewerbung-fur-ein-praktikum-am-standort-leipzig-fraunhofer-gesellschaft-8c62cb65",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Initiativbewerbung für ein Praktikum am Standort Leipzig",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "unsolicited-application-for-a-bachelor-s-or-master-s-thesis-fraunhofer-gesellschaft-afcf6aa2",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Unsolicited Application for a Bachelor's or Master's Thesis",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "initiativbewerbung-fur-eine-bachelor-oder-masterarbeit-fraunhofer-gesellschaft-0f2ad4a7",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Initiativbewerbung für eine Bachelor- oder Masterarbeit",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-m-w-d-im-bereich-konzern-risikocontrolling-dz-bank-c47c30ad",
-					"company": "DZ BANK",
-					"title": "Praktikum (m/w/d) im Bereich Konzern-Risikocontrolling, Marktrisikomanagement Frankfurt 2027",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-m-w-d-aptar-menden-gmbh-aptargroup-06ce9109",
-					"company": "AptarGroup",
-					"title": "Praktikant (m/w/d) Aptar Menden GmbH",
-					"city": "Menden, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-m-w-d-aptar-dortmund-gmbh-aptargroup-b9d4a993",
-					"company": "AptarGroup",
-					"title": "Praktikant (m/w/d) Aptar Dortmund GmbH",
-					"city": "Dortmund, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "masterarbeit-umweltmanagement-nachhaltigkeit-m-w-d-vetter-0e02511d",
-					"company": "Vetter",
-					"title": "Masterarbeit Umweltmanagement / Nachhaltigkeit (m/w/d)",
-					"city": "Ravensburg, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "bachelor-masterarbeit-ki-gestutzte-produktionsplanung-m-w-d-mahle-6caba963",
-					"company": "MAHLE",
-					"title": "Bachelor-/Masterarbeit - KI-gestützte Produktionsplanung (m/w/d)",
-					"city": "Mühlacker, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "unsolicited-application-for-an-internship-at-the-rostock-fraunhofer-gesellschaft-245e5e68",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Unsolicited Application for an Internship at the Rostock Site",
-					"city": "Rostock, Mecklenburg-Vorpommern",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "initiativbewerbung-fur-ein-praktikum-am-standort-rostock-fraunhofer-gesellschaft-89172b9d",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Initiativbewerbung für ein Praktikum am Standort Rostock",
-					"city": "Rostock, Mecklenburg-Vorpommern",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "unsolicited-application-for-an-internship-at-the-leipzig-fraunhofer-gesellschaft-de80e845",
-					"company": "Fraunhofer-Gesellschaft",
-					"title": "Unsolicited Application for an Internship at the Leipzig Site",
-					"city": "Leipzig, Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "schulerpraktikum-kaufmann-fur-versicherungen-und-huk-coburg-2caf9ecb",
-					"company": "HUK-COBURG",
-					"title": "Schülerpraktikum Kaufmann für Versicherungen und Finanzanlagen (w/m/d) vom 22.-26.02.27 in Coburg",
-					"city": "Coburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "working-student-go-to-market-m-f-d-cybex-7c6d4f50",
-					"company": "CYBEX",
-					"title": "Working Student Go-To-Market (m/f/d)",
-					"city": "Bayreuth, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-go-to-market-m-w-d-cybex-df618930",
-					"company": "CYBEX",
-					"title": "Werkstudent Go-To-Market (m/w/d)",
-					"city": "Bayreuth, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "growth-management-intern-w-m-d-liqid-34f047cb",
-					"company": "LIQID",
-					"title": "Growth Management Intern (w/m/d)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-controlling-e-mobilitat-w-m-d-remote-moglich-enbw-d6413405",
-					"company": "EnBW",
-					"title": "Werkstudent Controlling E-Mobilität (w/m/d) - remote möglich",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": "€16",
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "werkstudent-m-w-d-global-sales-service-excellence-rolls-royce-1d74e198",
-					"company": "Rolls-Royce",
-					"title": "Werkstudent (m/w/d) Global Sales & Service Excellence",
-					"city": "Friedrichshafen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-marketing-elringklinger-d48c64eb",
-					"company": "ElringKlinger",
-					"title": "Werkstudent (m/w/d) Marketing",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "werkstudent-m-w-d-marketing-schwerpunkt-social-media-elringklinger-983c2595",
-					"company": "ElringKlinger",
-					"title": "Werkstudent (m/w/d) Marketing – Schwerpunkt Social Media",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "working-student-product-management-covetrus-north-america-llc-b2e04270",
-					"company": "Covetrus North America LLC",
-					"title": "Working Student Product Management",
-					"city": "Darmstadt, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-datenschutz-data-privacy-m-w-d-resmed-pty-ltd-85b54c9c",
-					"company": "ResMed Pty Ltd",
-					"title": "Werkstudent Datenschutz / Data Privacy (m/w/d)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-hr-zeppelin-rental-osterreich-ca548eb9",
-					"company": "Zeppelin Rental Österreich GmbH Co. KG",
-					"title": "Werkstudent (m/w/d) HR",
-					"city": "Garching, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-hr-management-m-w-d-zeppelin-rental-osterreich-e53a6d56",
-					"company": "Zeppelin Rental Österreich GmbH Co. KG",
-					"title": "Werkstudent HR Management (m/w/d)",
-					"city": "Garching, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-prozessmanagement-auditkoordination-m-w-d-zeppelin-rental-osterreich-0473c8d6",
-					"company": "Zeppelin Rental Österreich GmbH Co. KG",
-					"title": "Werkstudent Prozessmanagement & Auditkoordination (m/w/d)",
-					"city": "Garching, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "werkstudent-safety-environmental-management-m-w-d-ksb-78d5a5b2",
-					"company": "KSB",
-					"title": "Werkstudent Safety & Environmental Management (m/w/d)",
-					"city": "Frankenthal, Rheinland-Pfalz",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "intern-m-f-d-in-battery-testing-and-data-analysis-clarios-llc-eccaf5fb",
-					"company": "Clarios, LLC",
-					"title": "Intern (m/f/d) in Battery Testing and Data Analysis",
-					"city": "Hannover, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "intern-working-student-m-f-d-in-fem-simulation-battery-clarios-llc-5fa38e3e",
-					"company": "Clarios, LLC",
-					"title": "Intern/Working Student (m/f/d) in FEM Simulation & Battery Development",
-					"city": "Hannover, Lower Saxony",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "intern-bayer-9aec2084",
-					"company": "Bayer",
-					"title": "Intern",
-					"city": "Grenzach-Wyhlen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-bayer-3b3ed160",
-					"company": "Bayer",
-					"title": "Werkstudent",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-euv-product-engineering-technical-analysis-asml-ea9f9657",
-					"company": "ASML",
-					"title": "Working Student EUV Product Engineering – Technical Analysis & Engineering (no internship)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-technology-coating-and-bonding-no-internship-asml-941a2991",
-					"company": "ASML",
-					"title": "Working Student Technology - Coating and bonding (no internship)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "working-student-m-w-d-office-management-team-heidelberg-materials-ag-1eaa423d",
-					"company": "Heidelberg Materials AG",
-					"title": "Working Student (m/w/d) Office Management Team",
-					"city": "Heidelberg, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "intern-coating-development-analysis-f-m-x-carl-zeiss-inc-a67ad57a",
-					"company": "Carl Zeiss, Inc.",
-					"title": "Intern Coating Development & Analysis (f/m/x)",
-					"city": "Oberkochen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "internship-global-organizational-development-f-m-x-carl-zeiss-inc-34194ddb",
-					"company": "Carl Zeiss, Inc.",
-					"title": "Internship – Global Organizational Development (f/m/x)",
-					"city": "Oberkochen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-produktionsmanagement-und-ki-all-genders-philips-8bf7dcf8",
-					"company": "Philips",
-					"title": "Werkstudent Produktionsmanagement und KI (all genders)",
-					"city": "Hamburg, Hamburg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "internship-business-support-projects-wx-key-markets-sanofi-healthcare-india-0555c717",
-					"company": "Sanofi Healthcare India Private Limited",
-					"title": "Internship - Business Support & Projects, WX Key Markets",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-in-im-bereich-audit-inspektion-team-sanofi-healthcare-india-54e8e0c6",
-					"company": "Sanofi Healthcare India Private Limited",
-					"title": "Praktikant*in im Bereich Audit & Inspektion Team",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "praktikant-werkstudent-m-w-d-marketing-digital-innovation-glaxosmithkline-services-8b7a502d",
-					"company": "GlaxoSmithKline Services Unlimited",
-					"title": "Praktikant/Werkstudent (m/w/d) Marketing & Digital Innovation",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "praktikant-m-w-d-in-der-klinischen-forschung-intervet-international-gm-e2794e50",
-					"company": "Intervet International Gm",
-					"title": "Praktikant (m/w/d) in der klinischen Forschung",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-im-bereich-qualitat-intervet-international-gm-b872bbe2",
-					"company": "Intervet International Gm",
-					"title": "Werkstudent (m/w/d) im Bereich Qualität",
-					"city": "Unterschleißheim, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-total-rewards-m-w-d-fresenius-medical-care-8859a27e",
-					"company": "Fresenius Medical Care",
-					"title": "Werkstudent Total Rewards (m/w/d)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-r-d-komponentenentwicklung-m-w-d-fresenius-medical-care-d0a4c85c",
-					"company": "Fresenius Medical Care",
-					"title": "Praktikum - R&D Komponentenentwicklung (m/w/d)",
-					"city": "Schweinfurt, Bavaria",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-im-bereich-marketing-kommunikation-all-genders-accenture-federal-services-74a86226",
-					"company": "Accenture",
-					"title": "Werkstudent im Bereich Marketing & Kommunikation (all genders)",
-					"city": "Kronberg, Hesse",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "werkstudent-in-account-based-marketing-all-genders-accenture-federal-services-f7e80560",
-					"company": "Accenture",
-					"title": "Werkstudent:in Account Based Marketing (all genders)",
-					"city": "Kronberg, Hesse",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "working-student-m-f-d-in-the-field-of-circuit-breaker-abb-ae53790f",
-					"company": "ABB",
-					"title": "Working student (m/f/d) in the field of Circuit Breaker Product Development",
-					"city": "Ratingen, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "working-student-m-f-d-mechanical-testing-laboratory-abb-277f92b5",
-					"company": "ABB",
-					"title": "Working Student (m/f/d) – Mechanical Testing Laboratory",
-					"city": "Ratingen, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "master-s-thesis-m-f-d-model-predictive-control-in-rolling-abb-3fdb3fe2",
-					"company": "ABB",
-					"title": "Master's Thesis (m/f/d) - Model Predictive Control in Rolling Mill Processes",
-					"city": "Mannheim, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-test-development-thales-d3798f4b",
-					"company": "Thales",
-					"title": "Werkstudent (m/w/d) Test Development",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-business-intelligence-thales-1e5e5424",
-					"company": "Thales",
-					"title": "Werkstudent (m/w/d) Business Intelligence",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-in-marketing-gastroenterologie-m-w-d-neuss-jj-f04e8442",
-					"company": "Johnson & Johnson",
-					"title": "Praktikant/in – Marketing Gastroenterologie (m/w/d) - Neuss",
-					"city": "Neuss, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "praktikum-im-qualitatsmanagement-und-digitale-prozesse-hella-b75d236f",
-					"company": "HELLA",
-					"title": "PRAKTIKUM IM QUALITÄTSMANAGEMENT UND DIGITALE PROZESSE",
-					"city": "Lippstadt, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-service-delivery-airbus-helicopters-inc-7c8eabf6",
-					"company": "Airbus Helicopters, Inc.",
-					"title": "Werkstudent (m/w/d) Service Delivery",
-					"city": "Sulzbach",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "operations"
-				},
-				{
-					"slug": "master-thesis-in-the-field-of-electrical-systems-engineering-airbus-helicopters-inc-9d7a6500",
-					"company": "Airbus Helicopters, Inc.",
-					"title": "Master Thesis in the field of Electrical Systems Engineering (d/f/m)",
-					"city": "Hamburg, Hamburg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-m-w-d-it-operations-airbus-helicopters-inc-64620eb5",
-					"company": "Airbus Helicopters, Inc.",
-					"title": "Werkstudent (m/w/d) IT Operations",
-					"city": "Sulzbach",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "intern-m-f-d-product-development-applications-ohb-system-ag-e0b931f8",
-					"company": "OHB System AG",
-					"title": "Intern (m/f/d): Product Development Applications",
-					"city": "Bremen, Bremen",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-human-resources-m-w-d-archer-daniels-midland-303cc00f",
-					"company": "Archer Daniels Midland",
-					"title": "Werkstudent Human Resources (m/w/d)",
-					"city": "Hamburg, Hamburg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "internship-marketing-events-m-f-d-bliro-a9f82a94",
-					"company": "Bliro",
-					"title": "Internship - Marketing & Events (m/f/d)",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "fy27-intern-product-security-6-months-germany-qualcomm-2e2c5d4f",
-					"company": "Qualcomm",
-					"title": "FY27 Intern - Product Security - 6 months, Germany",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "software-dev-engineer-intern-amazon-9039a1b7",
-					"company": "Amazon",
-					"title": "Software Dev Engineer Intern",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "sourcing-recruiter-intern-deu2027-amazon-31ef4227",
-					"company": "Amazon",
-					"title": "Sourcing Recruiter Intern DEU2027",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-commercial-readiness-m-w-d-the-businesses-of-merck-kgaa-6203d8af",
-					"company": "The businesses of Merck KGaA, Darmstadt, Germany",
-					"title": "Werkstudent - Commercial Readiness (m/w/d)",
-					"city": "Darmstadt, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-the-businesses-of-merck-kgaa-f58dd3b5",
-					"company": "The businesses of Merck KGaA, Darmstadt, Germany",
-					"title": "Werkstudent (m/w/d)",
-					"city": "Darmstadt, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "campus-internship-2027-advanced-digital-science-and-rohm-haas-chemicals-llc-e1ac368f",
-					"company": "ROHM HAAS CHEMICALS LLC",
-					"title": "Campus internship 2027 – Advanced Digital Science and Engineering",
-					"city": "Wiesbaden, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-facitlity-management-m-w-d-9f0cbc24",
-					"company": "Fresenius Medical Care",
-					"title": "Werkstudent Facitlity Management (m/w/d)",
-					"city": null,
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-business-analyst-im-controlling-m-w-d-arag-b86e5a2b",
-					"company": "ARAG",
-					"title": "Werkstudent Business Analyst im Controlling (m/w/d)",
-					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "finance"
-				},
-				{
-					"slug": "werkstudent-datenanalyst-im-controlling-m-w-d-arag-643cf981",
-					"company": "ARAG",
-					"title": "Werkstudent Datenanalyst im Controlling (m/w/d)",
-					"city": "Düsseldorf, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-metrology-in-der-halbleiterfertigung-bosch-group-dbc0274b",
-					"company": "Bosch Group",
-					"title": "Praktikum Metrology in der Halbleiterfertigung",
-					"city": "Reutlingen, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "werkstudent-all-genders-in-der-rechtsabteilung-abbvie-92d099e3",
-					"company": "AbbVie",
-					"title": "Werkstudent (all genders) in der Rechtsabteilung",
-					"city": "Wiesbaden, Hesse",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-in-ki-entwicklung-und-automatisierung-sinus-buro-fur-kommunikation-5fd74f71",
-					"company": "Sinus - Büro für Kommunikation GmbH",
-					"title": "Werkstudent:in KI-Entwicklung und Automatisierung",
-					"city": "Köln, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-in-marketing-m-w-d-durr-a0d0636e",
-					"company": "Dürr",
-					"title": "Werkstudent/-in Marketing (m/w/d)",
-					"city": "Püttlingen, Saarland",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "marketing"
-				},
-				{
-					"slug": "praktikum-im-bereich-der-digitalisierung-im-gerresheimer-253c2407",
-					"company": "Gerresheimer",
-					"title": "Praktikum im Bereich der Digitalisierung im Werkzeugentstehungsprozess (m/w/d)",
-					"city": "Wackersdorf, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-im-bereich-additive-manufacturing-engineering-m-w-gerresheimer-339c06ff",
-					"company": "Gerresheimer",
-					"title": "Praktikum im Bereich Additive Manufacturing Engineering (m/w/d)",
-					"city": "Wackersdorf, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-small-batch-production-injection-molding-assembly-gerresheimer-a1630aad",
-					"company": "Gerresheimer",
-					"title": "Praktikum - Small Batch Production (Injection Molding / Assembly / Glass)",
-					"city": "Wackersdorf, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikant-plant-supplier-quality-m-w-d-gerresheimer-09883417",
-					"company": "Gerresheimer",
-					"title": "Praktikant - Plant Supplier Quality (m/w/d)",
-					"city": "Pfreimd, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "abschlussarbeit-im-bereich-des-werkzeugbaus-zur-gerresheimer-2dec2634",
-					"company": "Gerresheimer",
-					"title": "Abschlussarbeit im Bereich des Werkzeugbaus zur Ersatzteillagerung (m/w/d)",
-					"city": "Wackersdorf, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-elektronik-vorentwicklung-d-m-w-vitesco-technologies-8e0447fd",
-					"company": "Vitesco Technologies",
-					"title": "Praktikum - Elektronik Vorentwicklung (d/m/w)",
-					"city": "Regensburg, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "experience-center-werkstudent-m-w-d-delta-electronics-205cfb64",
-					"company": "Delta Electronics",
-					"title": "Experience Center - Werkstudent (m/w/d)",
-					"city": "Soest, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-human-resources-w-m-d-durr-3f41f23f",
-					"company": "Dürr",
-					"title": "Praktikum Human Resources (w/m/d)",
-					"city": "Calw-Holzbronn, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-innovations-ventures-m-w-d-axel-springer-news-media-f44242f7",
-					"company": "Axel Springer News Media National",
-					"title": "Werkstudent Innovations & Ventures (m/w/d)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-hr-m-w-d-durr-da3d6442",
-					"company": "Dürr",
-					"title": "Werkstudent HR (m/w/d)",
-					"city": "Calw-Holzbronn, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "abschlussarbeit-epowertrain-integration-powertrain-concept-daimler-truck-01c6ea87",
-					"company": "Daimler Truck",
-					"title": "Abschlussarbeit ePowertrain Integration (Powertrain Concept & Data Analytics) ab Februar 2027",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-in-frauen-und-madchenfussball-dfb-18e6b024",
-					"company": "Deutscher Fußball-Bund",
-					"title": "Praktikant*in Frauen- und Mädchenfußball",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-in-schiedsrichter-innen-dfb-73244093",
-					"company": "Deutscher Fußball-Bund",
-					"title": "Praktikant*in Schiedsrichter*innen",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikant-in-zulassungsverfahren-stadion-infrastruktur-dfb-014369aa",
-					"company": "Deutscher Fußball-Bund",
-					"title": "Praktikant*in Zulassungsverfahren / Stadion & Infrastruktur",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-m-w-d-data-solutions-prozess-optimierung-pension-wtw-536da1de",
-					"company": "WTW",
-					"title": "Werkstudent (m/w/d) – Data Solutions & Prozess-Optimierung (Pension Brokerage)",
-					"city": "Wiesbaden, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "werkstudent-w-m-d-baumanagement-elektrotechnik-drees-sommer-se-dcb9cf38",
-					"company": "Drees & Sommer SE",
-					"title": "Werkstudent (w/m/d) Baumanagement Elektrotechnik",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-operations-management-m-w-d-m-w-d-sinn-power-c9ee04ee",
-					"company": "Sinn Power",
-					"title": "Praktikum Operations Management (m/w/d) (m/w/d)",
-					"city": "Gauting, Bavaria",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "operations"
-				},
-				{
-					"slug": "werkstudent-im-bereich-prozessentwicklung-im-werkzeugbau-w-m-bosch-group-f1d4fbaa",
-					"company": "Bosch Group",
-					"title": "Werkstudent im Bereich Prozessentwicklung im Werkzeugbau (w/m/div.)",
-					"city": "Immenstadt im Allgäu, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "praktikum-vertrieb-automotive-truck-aumovio-123a9347",
-					"company": "Aumovio",
-					"title": "Praktikum - Vertrieb Automotive Truck",
-					"city": "Frankfurt am Main, Hesse",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-sourcing-business-services-deutsche-telekom-25fe9b48",
-					"company": "Deutsche Telekom",
-					"title": "Praktikum Sourcing Business Services",
-					"city": "Bonn, North Rhine-Westphalia",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "operations"
-				},
-				{
-					"slug": "working-student-f-m-d-in-our-business-excellence-team-vattenfall-bf02ad81",
-					"company": "Vattenfall",
-					"title": "Working Student (f/m/d) in our Business Excellence team",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "abschlussarbeit-im-bereich-measurement-engineering-m-w-d-gerresheimer-5f9cc4f3",
-					"company": "Gerresheimer",
-					"title": "Abschlussarbeit im Bereich Measurement Engineering (m/w/d)",
-					"city": "Wackersdorf, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "marketing-events-office-management-werkstudent-internship-m-prenode-f2ef2d09",
-					"company": "Prenode",
-					"title": "Marketing, Events & Office Management – Werkstudent & Internship (m,w,d)",
-					"city": "Karlsruhe, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "marketing"
-				},
-				{
-					"slug": "working-student-product-f-m-d-think-cell-0dcf35b2",
-					"company": "think-cell",
-					"title": "Working Student - Product (f/m/d)",
-					"city": "Berlin, Berlin",
-					"country_code": "DE",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
-					"slug": "praktikum-in-der-entwicklung-und-erprobung-bosch-group-76ab260e",
-					"company": "Bosch Group",
-					"title": "Praktikum in der Entwicklung und Erprobung",
-					"city": "Stuttgart, Baden-Wurttemberg",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "other"
 				}
 			],
 			"closed": [
@@ -35352,6 +35398,17 @@
 					"category": "hardware-engineering"
 				},
 				{
+					"slug": "ferialpraktikum-2027-dein-sommer-in-der-bankenwelt-volksbank-a1568d85",
+					"company": "Volksbank",
+					"title": "Ferialpraktikum 2027 – Dein Sommer in der Bankenwelt",
+					"city": "Vienna, Vienna",
+					"country_code": "AT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "finance"
+				},
+				{
 					"slug": "werkstudent-procurement-assistant-m-w-d-redcare-pharmacy-11728009",
 					"company": "Redcare Pharmacy",
 					"title": "Werkstudent, Procurement Assistant (m/w/d)",
@@ -36395,6 +36452,17 @@
 					"salary": null,
 					"posted": "2026-12-24",
 					"category": "marketing"
+				},
+				{
+					"slug": "stage-business-developer-junior-h-f-groupe-staci-867418f5",
+					"company": "Groupe Staci",
+					"title": "Stage - Business Developer Junior H/F",
+					"city": "Saint-Ouen-l'Aumône, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
 				},
 				{
 					"slug": "stage-ingenieur-process-methodes-moulins-h-f-eurofins-a5d6ff64",
@@ -40269,6 +40337,61 @@
 					"category": "other"
 				},
 				{
+					"slug": "summer-internship-2027-software-development-pango-pango-ai-5a29256d",
+					"company": "Pango (pango.ai)",
+					"title": "Summer Internship 2027 (Software Development)",
+					"city": "Stockholm, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "off-cycle-internship-join-us-now-pango-pango-ai-32531c01",
+					"company": "Pango (pango.ai)",
+					"title": "Off-cycle Internship (Join us now)",
+					"city": "Stockholm, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "forward-deployed-engineer-intern-netter-netter-ai-5eb3c1fe",
+					"company": "Netter (netter.ai)",
+					"title": "Forward Deployed Engineer Intern",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€3,000 / month",
+					"posted": "2026-12-22",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "summer-internship-2027-business-pango-pango-ai-6a8bc77f",
+					"company": "Pango (pango.ai)",
+					"title": "Summer Internship 2027 (Business)",
+					"city": "Stockholm, Stockholm",
+					"country_code": "SE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "founder-associate-intern-netter-netter-ai-04d996ab",
+					"company": "Netter (netter.ai)",
+					"title": "Founder Associate Intern",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€3,000 / month",
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "working-student-office-of-the-cro-usercentrics-8b63cd49",
 					"company": "Usercentrics",
 					"title": "Working Student, Office of the CRO",
@@ -40276,6 +40399,61 @@
 					"country_code": "CZ",
 					"work_mode": "Hybrid",
 					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "consultant-e-stagiaire-banque-services-financiers-f-h-colombus-consulting-fe97ad9a",
+					"company": "Colombus Consulting",
+					"title": "Consultant.e Stagiaire - Banque & Services Financiers (F/H)",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "consultant-e-stagiaire-energie-environnement-transports-et-colombus-consulting-bb029875",
+					"company": "Colombus Consulting",
+					"title": "Consultant.e Stagiaire - Energie Environnement Transports et Industrie",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€1,300 – €1,800 / month",
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "ingenieur-e-ia-stage-colombus-consulting-fe2e0764",
+					"company": "Colombus Consulting",
+					"title": "Ingénieur.e IA - Stage",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€1,300 – €1,800 / month",
+					"posted": "2026-12-22",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "charge-e-rh-generaliste-stage-colombus-consulting-75fc9b96",
+					"company": "Colombus Consulting",
+					"title": "Chargé.e RH Généraliste – Stage",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "consultant-e-stagiaire-strategie-data-colombus-consulting-b5a0618f",
+					"company": "Colombus Consulting",
+					"title": "Consultant.e Stagiaire - Stratégie Data",
+					"city": "Paris, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": "€1,300 – €1,800 / month",
 					"posted": "2026-12-22",
 					"category": "other"
 				},
@@ -40344,6 +40522,17 @@
 					"salary": "€1,000",
 					"posted": "2026-12-22",
 					"category": "other"
+				},
+				{
+					"slug": "praktikum-bachelor-oder-masterarbeit-im-bereich-geislinger-a5fce6f8",
+					"company": "Geislinger",
+					"title": "Praktikum Bachelor- oder Masterarbeit im Bereich Testautomatisierung / Embedded-Software (m/w/x)",
+					"city": "Hallwang bei Salzburg, Salzburg",
+					"country_code": "AT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "software-engineering"
 				},
 				{
 					"slug": "intern-tendering-construction-renewable-gas-kanadevia-inova-257828fe",
@@ -40538,6 +40727,17 @@
 					"title": "Stage BAC+3 - Maitrise d'œuvre travaux - Infrastructures et Aménagements Urbains - H/F",
 					"city": "Balma, Occitanie",
 					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-bachelor-oder-masterarbeit-im-bereich-digitale-geislinger-1330eef2",
+					"company": "Geislinger",
+					"title": "Praktikum Bachelor- oder Masterarbeit im Bereich Digitale Fabrik (m/w/x)",
+					"city": "Hallwang bei Salzburg, Salzburg",
+					"country_code": "AT",
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-22",
@@ -45151,160 +45351,6 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-ingenieur-etudes-integration-de-systemes-sur-drones-f-thales-b31bcc77",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur Études & Intégration de Systèmes sur Drones - F/H",
-					"city": "Gennevilliers, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-data-ia-systemes-agentiques-f-h-thales-9fe77b33",
-					"company": "Thales",
-					"title": "STAGE - Ingénieur Data & IA Systèmes Agentiques - F/H",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-ingenieur-realisation-et-caracterisation-de-thales-2becb501",
-					"company": "Thales",
-					"title": "STAGE – Ingénieur Réalisation et caractérisation de transistors RF en Nitrure de Gallium (GaN) (H/F) - 6 mois",
-					"city": "Palaiseau, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "intern-supply-planning-adhesives-henkel-a238128e",
-					"company": "Henkel",
-					"title": "Intern Supply Planning Adhesives",
-					"city": "Barcelona, Catalonia",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "environmental-specialist-internship-stantec-5ceee026",
-					"company": "Stantec",
-					"title": "Environmental Specialist Internship",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-devsecops-auto-test-de-patch-cybersecurite-hitachi-63b4fbca",
-					"company": "Hitachi",
-					"title": "Stage Ingénieur DEVSECOPS auto test de patch Cybersécurité",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-automatisation-outils-d-offre-ingenierie-h-f-hitachi-2ce1f49f",
-					"company": "Hitachi",
-					"title": "Stage automatisation outils d'offre Ingénierie H/F",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-cybersecurite-algorithmes-post-quantiques-h-f-hitachi-95d27de8",
-					"company": "Hitachi",
-					"title": "Stagiaire Cybersécurité - Algorithmes Post-Quantiques H/F",
-					"city": "Brétigny-sur-Orge, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "stage-systemes-embarques-automatisation-des-tests-h-f-hitachi-8f0b69cc",
-					"company": "Hitachi",
-					"title": "Stage - Systèmes embarqués - Automatisation des tests H/F",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stage-ingenieur-essais-et-mise-en-service-h-f-hitachi-b17a94d6",
-					"company": "Hitachi",
-					"title": "Stage - Ingénieur essais et mise en service H/F",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "stagiaire-ingenieur-developpement-logiciel-embarque-linux-hitachi-376f776c",
-					"company": "Hitachi",
-					"title": "Stagiaire Ingénieur Développement Logiciel Embarqué Linux/GPU H/F",
-					"city": "Vélizy-Villacoublay, Île-de-France",
-					"country_code": "FR",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "internship-finance-talent-z-program-boehringer-ingelheim-d6b1ddb2",
-					"company": "Boehringer Ingelheim",
-					"title": "Internship Finance - Talent Z Program",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
-					"slug": "internship-legal-data-protection-and-ai-boehringer-ingelheim-7ef87e4d",
-					"company": "Boehringer Ingelheim",
-					"title": "Internship Legal, Data Protection and AI",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "internship-business-intelligence-volvo-group-d1c2eb0f",
-					"company": "Volvo Group",
-					"title": "Internship - Business Intelligence",
-					"city": "Oostakker, Flanders",
-					"country_code": "BE",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
 				}
 			],
 			"closed": [
