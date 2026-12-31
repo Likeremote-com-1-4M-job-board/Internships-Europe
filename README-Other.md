@@ -4,14 +4,15 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 **Other**
 
-1,712 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+1,709 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
-Showing the newest 601 of 734; the full list is in [listings.json](listings.json).
+Showing the newest 603 of 735; the full list is in [listings.json](listings.json).
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **The Vanguard<br>Group, Inc.** | 🆕 ISG Economics &amp; Markets Internship - 12-Month Contractor | 🇬🇧 London, England | — | Hybrid | Dec 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/isg-economics-markets-internship-12-month-contractor-the-vanguard-group-inc-d72dafc8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **United Nations<br>High Commissioner<br>for Refugees** | Protection Intern | 🇬🇧 London, England | — | On-site | Dec 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/protection-intern-united-nations-high-2877bd4a?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **United Nations<br>High Commissioner<br>for Refugees** | External Relations Intern | 🇬🇧 London, England | — | On-site | Dec 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/external-relations-intern-united-nations-high-596c7a64?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **S&amp;P Global** | S&amp;P Global Energy Summer Intern - (Commercial and CX team) - London | 🇬🇧 London, England | — | On-site | Dec 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/s-p-global-energy-summer-intern-commercial-and-cx-team-9ffd17b6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -229,7 +230,6 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **Office of<br>Communications** | Economics Intern | 🇬🇧 London, England | — | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/economics-intern-office-of-communications-55ba2613?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Qualcomm** | FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | 🇬🇧 Cambridge, England | — | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fy27-intern-gpu-formal-engineer-6-months-cambridge-qualcomm-3081b15c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Qualcomm** | FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | 🇬🇧 Cambridge, England | — | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fy27-intern-gpu-emulation-engineer-6-months-cambridge-qualcomm-3f7f0860?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Control Risks** | Intern-Control Risks ONE, GROC | 🇬🇧 London, England | — | Hybrid | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-control-risks-one-groc-d4dbef58?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Civic** | Summer Interns 2027 - Edinburgh | 🇬🇧 Edinburgh, Scotland | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-interns-2027-edinburgh-civic-52eb6d88?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Civic** | Summer Interns 2027 - Glasgow | 🇬🇧 Glasgow, Scotland | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-interns-2027-glasgow-civic-a9b28df4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Civic** | Summer Interns 2027 - Leeds | 🇬🇧 Leeds, England | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-interns-2027-leeds-civic-d7f722dd?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -242,6 +242,7 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **Christie's Inc<br>Company** | Video Production Intern (Feb - Jun 2027) | 🇬🇧 United Kingdom | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/video-production-intern-feb-jun-2027-christie-s-inc-company-8cae738f?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Christie's Inc<br>Company** | Products/ Digital Solutions Intern (Feb - Jun 2027) | 🇬🇧 United Kingdom | — | On-site | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/products-digital-solutions-intern-feb-jun-2027-christie-s-inc-company-ef842513?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Barclays** | 2027 Customer and Digital - Data Science Summer Internship Programme Glasgow | 🇬🇧 Glasgow, Scotland | — | Hybrid | Dec 8 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-customer-and-digital-data-science-summer-internship-barclays-4fe10682?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Control Risks** | Intern-Control Risks ONE, GROC | 🇬🇧 London, England | — | Hybrid | Dec 8 | 🔒 |
 | **The TJX Companies,<br>Inc.** | Risk &amp; Compliance Placement Programme | 🇬🇧 Watford, England | — | — | Dec 8 | 🔒 |
 | **Christie's Inc<br>Company** | Assistant(e) département Handbags - Stage 6 mois | 🇬🇧 United Kingdom | — | On-site | Dec 8 | 🔒 |
 | **Nasdaq** | Summer Intern- Product | 🇬🇧 London, England | — | On-site | Dec 8 | 🔒 |
@@ -331,7 +332,7 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **KWS SAAT SE** | Industrial Agricultural Student Placement (m/w/d) | 🇬🇧 Thriplow | — | On-site | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/industrial-agricultural-student-placement-m-w-d-kws-saat-se-1e08f5cf?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Mott MacDonald** | 2027 UK Industrial Placement Programme | 🇬🇧 Belfast, Northern Ireland | — | Hybrid | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-uk-industrial-placement-programme-mott-macdonald-dfe5161e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Mott MacDonald** | 2027 UK Summer Placement Programme | 🇬🇧 Belfast, Northern Ireland | — | Hybrid | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-uk-summer-placement-programme-mott-macdonald-22129193?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Caterpillar** | Job Site Solutions - 12 Month Placement Scheme | 🇬🇧 Solihull, England | — | On-site | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/job-site-solutions-12-month-placement-scheme-66609de6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Caterpillar** | Job Site Solutions - 12 Month Placement Scheme | 🇬🇧 Solihull, England | — | On-site | Nov 29 | 🔒 |
 | **Honeywell** | Quality &amp; Compliance Intern (m/f/d) | 🇬🇧 Poole, England | — | Hybrid | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quality-compliance-intern-m-f-d-fa2e72ba?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cummins** | Placement Student-Quality New Product Introduction | 🇬🇧 Daventry, England | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-student-quality-new-product-introduction-cfde089b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Cummins** | Placement Student - EBU Product Engineering | 🇬🇧 Darlington, England | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/placement-student-ebu-product-engineering-27882786?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -576,8 +577,8 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **Expedia Group** | Applied Science Intern - PhD - 2027 - London | 🇬🇧 United Kingdom | — | On-site | Nov 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/applied-science-intern-phd-2027-london-d42841d8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SOM** | Summer Intern - Sustainable Engineering | 🇬🇧 United Kingdom | — | On-site | Nov 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-intern-sustainable-engineering-ce0ea282?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **SOM** | Summer Intern - Interior Design | 🇬🇧 United Kingdom | — | On-site | Nov 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-intern-interior-design-2e4e44cb?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Gillette U.K.<br>Limited** | Commercial Internship Week 2027 (North) Event | 🇬🇧 United Kingdom | — | — | Nov 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/commercial-internship-week-2027-north-event-7a28f258?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **ZELP** | Imperial College London- 6 Month Design Engineering Internship | 🇬🇧 United Kingdom | — | On-site | Nov 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/imperial-college-london-6-month-design-engineering-8aa3c966?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Gillette U.K.<br>Limited** | Commercial Internship Week 2027 (North) Event | 🇬🇧 United Kingdom | — | — | Nov 5 | 🔒 |
 | **SOM** | Summer Intern - Structural Engineering | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – Quality Projects Intern | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
 | **TTP** | Summer Internship – Chemical Engineering Consultant – 2027 | 🇬🇧 United Kingdom | — | On-site | Nov 5 | 🔒 |
@@ -601,7 +602,7 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **Bosch Group** | Undergraduate Placement Year 2027 –Development Engineering - Gas/Hydrogen Intern | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Olsson** | Student Internship - Construction Materials Testing | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – HSE Intern | 🇬🇧 United Kingdom | — | On-site | Nov 4 | 🔒 |
-| **CMA Fortrea<br>Patient Access<br>Inc.** | Strategic Pricing Intern (Leeds, United Kingdom) | 🇬🇧 Remote | — | Remote | Nov 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-pricing-intern-leeds-united-kingdom-b6d2ec0d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **CMA Fortrea<br>Patient Access<br>Inc.** | Strategic Pricing Intern (Leeds, United Kingdom) | 🇬🇧 Remote | — | Remote | Nov 3 | 🔒 |
 | **Honeywell** | Intern Channel Excellence Analyst | 🇬🇧 United Kingdom | — | Hybrid | Nov 3 | 🔒 |
 | **KION Group** | Campus visit Dematic @ Manchester University - Placement student | 🇬🇧 United Kingdom | — | On-site | Nov 3 | 🔒 |
 | **Loureiro<br>Engineering<br>Associates, Inc.** | Construction Management Intern | 🇬🇧 United Kingdom | $25–27 | On-site | Nov 3 | 🔒 |
@@ -613,6 +614,7 @@ Showing the newest 601 of 734; the full list is in [listings.json](listings.json
 | **SW Group** | Internship Programme, Forensics - London (July 2027) | 🇬🇧 United Kingdom | — | On-site | Nov 3 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – Production Engineering Intern | 🇬🇧 United Kingdom | — | On-site | Nov 3 | 🔒 |
 | **Qube Research &amp;<br>Technologies** | 2027 - Internship, Surveillance | 🇬🇧 London, England | — | On-site | Nov 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-internship-surveillance-2c8d2742?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Qube Research &amp;<br>Technologies** | 2027 - Internship, HR Technology | 🇬🇧 London, England | — | On-site | Nov 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-internship-hr-technology-441789e4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 
 ## 🇩🇪 Germany
 

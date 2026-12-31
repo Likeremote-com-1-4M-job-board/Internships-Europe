@@ -1,17 +1,17 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2026-12-31T06:26:23.561Z",
-		"hash": "db8fd0e56f090adfe6f33f2639ce70abc3803c2b57e9bf0c42004732cb578dce",
-		"open_total": 12553,
+		"generated_at": "2026-12-31T19:52:58.249Z",
+		"hash": "99fe2a05c516573f07bf986da51b80e26a615e9319e42e89456ae96c3e9eaa6d",
+		"open_total": 12546,
 		"regions": {
 			"uk": {
-				"feed_count": 625,
-				"listed": 625,
-				"closed": 633
+				"feed_count": 620,
+				"listed": 620,
+				"closed": 639
 			},
 			"de": {
-				"feed_count": 4851,
+				"feed_count": 4849,
 				"listed": 1000,
 				"closed": 746
 			},
@@ -25,6 +25,17 @@
 	"regions": {
 		"uk": {
 			"open": [
+				{
+					"slug": "isg-economics-markets-internship-12-month-contractor-the-vanguard-group-inc-d72dafc8",
+					"company": "The Vanguard Group, Inc.",
+					"title": "ISG Economics & Markets Internship - 12-Month Contractor",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-30",
+					"category": "other"
+				},
 				{
 					"slug": "protection-intern-united-nations-high-2877bd4a",
 					"company": "United Nations High Commissioner for Refugees",
@@ -1643,17 +1654,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "business-operations-intern-620-intel-israel-74-limited-83e5cb6e",
-					"company": "620 Intel Israel (74) Limited",
-					"title": "Business Operations Intern",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
 					"slug": "onsite-enablement-industrial-placement-ventana-medical-systems-inc-f5db366a",
 					"company": "Ventana Medical Systems, Inc.",
 					"title": "Onsite Enablement - Industrial Placement",
@@ -1861,17 +1861,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
-				},
-				{
-					"slug": "ands-go-finance-accounting-summer-internship-2027-r000160018-12028e6e",
-					"company": "Gillette U.K. Limited",
-					"title": "Finance & Accounting Summer Internship 2027",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
 				},
 				{
 					"slug": "hr-internship-arista-networks-98c6ffab",
@@ -3612,17 +3601,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "intern-control-risks-one-groc-d4dbef58",
-					"company": "Control Risks",
-					"title": "Intern-Control Risks ONE, GROC",
-					"city": "London, England",
-					"country_code": "UK",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-08",
-					"category": "other"
-				},
-				{
 					"slug": "summer-interns-2027-edinburgh-civic-52eb6d88",
 					"company": "Civic",
 					"title": "Summer Interns 2027 - Edinburgh",
@@ -4850,17 +4828,6 @@
 					"city": "Belfast, Northern Ireland",
 					"country_code": "UK",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-29",
-					"category": "other"
-				},
-				{
-					"slug": "job-site-solutions-12-month-placement-scheme-66609de6",
-					"company": "Caterpillar",
-					"title": "Job Site Solutions - 12 Month Placement Scheme",
-					"city": "Solihull, England",
-					"country_code": "UK",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-29",
 					"category": "other"
@@ -6516,17 +6483,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "commercial-internship-week-2027-north-event-7a28f258",
-					"company": "Gillette U.K. Limited",
-					"title": "Commercial Internship Week 2027 (North) Event",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-11-05",
-					"category": "other"
-				},
-				{
 					"slug": "imperial-college-london-6-month-design-engineering-8aa3c966",
 					"company": "ZELP",
 					"title": "Imperial College London- 6 Month Design Engineering Internship",
@@ -6714,17 +6670,6 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "strategic-pricing-intern-leeds-united-kingdom-b6d2ec0d",
-					"company": "CMA Fortrea Patient Access Inc.",
-					"title": "Strategic Pricing Intern (Leeds, United Kingdom)",
-					"city": null,
-					"country_code": "UK",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-11-03",
-					"category": "other"
-				},
-				{
 					"slug": "llm-agent-research-intern-b5422d93",
 					"company": "Image Frame Investment (UK) Limited",
 					"title": "LLM & Agent Research Intern",
@@ -6902,6 +6847,78 @@
 				}
 			],
 			"closed": [
+				{
+					"slug": "business-operations-intern-620-intel-israel-74-limited-83e5cb6e",
+					"company": "620 Intel Israel (74) Limited",
+					"title": "Business Operations Intern",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "operations",
+					"closed_at": "2026-12-31"
+				},
+				{
+					"slug": "ands-go-finance-accounting-summer-internship-2027-r000160018-12028e6e",
+					"company": "Gillette U.K. Limited",
+					"title": "Finance & Accounting Summer Internship 2027",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "finance",
+					"closed_at": "2026-12-31"
+				},
+				{
+					"slug": "intern-control-risks-one-groc-d4dbef58",
+					"company": "Control Risks",
+					"title": "Intern-Control Risks ONE, GROC",
+					"city": "London, England",
+					"country_code": "UK",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-08",
+					"category": "other",
+					"closed_at": "2026-12-31"
+				},
+				{
+					"slug": "job-site-solutions-12-month-placement-scheme-66609de6",
+					"company": "Caterpillar",
+					"title": "Job Site Solutions - 12 Month Placement Scheme",
+					"city": "Solihull, England",
+					"country_code": "UK",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other",
+					"closed_at": "2026-12-31"
+				},
+				{
+					"slug": "commercial-internship-week-2027-north-event-7a28f258",
+					"company": "Gillette U.K. Limited",
+					"title": "Commercial Internship Week 2027 (North) Event",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-05",
+					"category": "other",
+					"closed_at": "2026-12-31"
+				},
+				{
+					"slug": "strategic-pricing-intern-leeds-united-kingdom-b6d2ec0d",
+					"company": "CMA Fortrea Patient Access Inc.",
+					"title": "Strategic Pricing Intern (Leeds, United Kingdom)",
+					"city": null,
+					"country_code": "UK",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-11-03",
+					"category": "other",
+					"closed_at": "2026-12-31"
+				},
 				{
 					"slug": "marketing-intern-a75fe9ff",
 					"company": "SW Logistics",

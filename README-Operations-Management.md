@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-146 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+145 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -20,7 +20,7 @@
 | **Financial Times** | FT Operations Intern (6 month, starting January 2027) | 🇬🇧 United Kingdom | — | On-site | Dec 21 | 🔒 |
 | **Oracle** | Business Operations Analyst Intern | 🇬🇧 Reading, England | — | On-site | Dec 21 | 🔒 |
 | **Carlsberg Group** | Supply Chain Industrial Placement | 🇬🇧 Hemel Hempstead, England | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-industrial-placement-carlsberg-group-ceada3e9?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **620 Intel Israel<br>(74) Limited** | Business Operations Intern | 🇬🇧 United Kingdom | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-operations-intern-620-intel-israel-74-limited-83e5cb6e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **620 Intel Israel<br>(74) Limited** | Business Operations Intern | 🇬🇧 United Kingdom | — | Hybrid | Dec 18 | 🔒 |
 | **Home - Renewable<br>Heat, Home -<br>Community Energy<br>British Gas New<br>Heating Ltd** | Procurement Year in Industry | 🇬🇧 United Kingdom | — | On-site | Dec 18 | 🔒 |
 | **Bosch Group** | Undergraduate Placement Year 2027 – Customer Logistics Internship | 🇬🇧 Worcester, England | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/undergraduate-placement-year-2027-customer-logistics-bosch-group-845e602c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Uber** | Operations Intern, London | 🇬🇧 London, England | — | On-site | Dec 17 | 🔒 |

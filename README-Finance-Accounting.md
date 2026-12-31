@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-195 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+194 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -31,7 +31,7 @@
 | **Marsh McLennan** | Marsh Risk Consulting Academy 1 Year Placement Programme 2027 | 🇬🇧 London, England | — | Hybrid | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marsh-risk-consulting-academy-1-year-placement-programme-marsh-mclennan-815b7f3e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Marsh McLennan** | MMC Internal Audit Program - Summer Internship, Rising Talent in Finance (RTiF) - London, 2027 | 🇬🇧 London, England | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mmc-internal-audit-program-summer-internship-rising-talent-marsh-mclennan-30835fc4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | 🇬🇧 London, England | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-systematic-quant-researcher-internship-6-month-off-man-group-9f5c791e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **Gillette U.K.<br>Limited** | Finance &amp; Accounting Summer Internship 2027 | 🇬🇧 United Kingdom | — | — | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ands-go-finance-accounting-summer-internship-2027-r000160018-12028e6e?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Gillette U.K.<br>Limited** | Finance &amp; Accounting Summer Internship 2027 | 🇬🇧 United Kingdom | — | — | Dec 17 | 🔒 |
 | **Blackstone** | 2027 Blackstone Real Estate Asset Management Summer Analyst (London) | 🇬🇧 London, England | — | On-site | Dec 16 | 🔒 |
 | **Arthur J.<br>Gallagher &amp; Co.** | Actuarial Internship – Summer 2027 - Peterborough | 🇬🇧 Peterborough, England | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/actuarial-internship-summer-2027-peterborough-arthur-j-gallagher-co-0e9a39f4?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Arthur J.<br>Gallagher &amp; Co.** | Actuarial Internship – Summer 2027 - Tonbridge | 🇬🇧 Tonbridge, England | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/actuarial-internship-summer-2027-tonbridge-arthur-j-gallagher-co-9a8fc0c8?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
