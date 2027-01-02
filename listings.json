@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-Europe",
-		"generated_at": "2027-01-01T19:54:42.721Z",
-		"hash": "87db45c62bbbc642512256c2d0e342ebd75f091d45d4451ed2751dfb4a1fe8b3",
-		"open_total": 12225,
+		"generated_at": "2027-01-02T06:23:59.025Z",
+		"hash": "c890966afd31b8fb5e5d0eb6c3f0059eeea12cd20642cc70e45cde34fb6ff3d3",
+		"open_total": 12146,
 		"regions": {
 			"uk": {
 				"feed_count": 620,
@@ -11,14 +11,14 @@
 				"closed": 639
 			},
 			"de": {
-				"feed_count": 4782,
+				"feed_count": 4768,
 				"listed": 1000,
-				"closed": 757
+				"closed": 758
 			},
 			"eu": {
-				"feed_count": 6823,
+				"feed_count": 6758,
 				"listed": 1000,
-				"closed": 828
+				"closed": 832
 			}
 		}
 	},
@@ -16049,17 +16049,6 @@
 					"category": "marketing"
 				},
 				{
-					"slug": "ai-engineering-intern-clera-49b4d461",
-					"company": "Clera",
-					"title": "AI Engineering Intern",
-					"city": "Munich, Bavaria",
-					"country_code": "DE",
-					"work_mode": "On-site",
-					"salary": "€20,000 – €30,000",
-					"posted": "2026-12-25",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "praktikant-im-bereich-social-media-m-w-d-kerckhoff-klinik-908e0188",
 					"company": "Kerckhoff-Klinik",
 					"title": "Praktikant im Bereich Social Media (m/w/d)",
@@ -24970,17 +24959,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "werkstudent-in-projektmanagement-teamunterstutzung-m-w-d-x-deutsche-telekom-a58522f6",
-					"company": "Deutsche Telekom",
-					"title": "Werkstudent*in Projektmanagement & Teamunterstützung (m/w/d/x)",
-					"city": "Darmstadt, Hesse",
-					"country_code": "DE",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "praktikant-produkt-management-m-w-d-klapp-cosmetics-gmbh-6c30277d",
 					"company": "Klapp Cosmetics GmbH",
 					"title": "Praktikant Produkt Management (m/w/d)",
@@ -25518,9 +25496,43 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
+				},
+				{
+					"slug": "werkstudent-w-m-d-innovations-und-branchenkommunikation-drees-sommer-se-da5e8be5",
+					"company": "Drees & Sommer SE",
+					"title": "Werkstudent (w/m/d) Innovations- und Branchenkommunikation",
+					"city": "Stuttgart, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
+				},
+				{
+					"slug": "praktikum-organisationsentwicklung-bosch-ebike-systems-bosch-group-4382f840",
+					"company": "Bosch Group",
+					"title": "Praktikum Organisationsentwicklung Bosch eBike Systems",
+					"city": "Reutlingen, Baden-Wurttemberg",
+					"country_code": "DE",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "ai-engineering-intern-clera-49b4d461",
+					"company": "Clera",
+					"title": "AI Engineering Intern",
+					"city": "Munich, Bavaria",
+					"country_code": "DE",
+					"work_mode": "On-site",
+					"salary": "€20,000 – €30,000",
+					"posted": "2026-12-25",
+					"category": "software-engineering",
+					"closed_at": "2027-01-02"
+				},
 				{
 					"slug": "working-student-inbound-management-all-genders-about-you-se-co-kg-319337b5",
 					"company": "ABOUT YOU SE & Co. KG",
@@ -34610,6 +34622,17 @@
 		"eu": {
 			"open": [
 				{
+					"slug": "pflichtpraktikant-m-w-d-mcdonald-s-osterreich-8c910bf7",
+					"company": "McDonald's Österreich",
+					"title": "Pflichtpraktikant (m/w/d)",
+					"city": "Gratkorn, Styria",
+					"country_code": "AT",
+					"work_mode": "On-site",
+					"salary": "€1,240 – €1,590",
+					"posted": "2027-01-01",
+					"category": "other"
+				},
+				{
 					"slug": "stage-filialen-regio-mechelen-rand-rond-brussel-schwarz-it-kg-fcf265b4",
 					"company": "Schwarz IT KG",
 					"title": "Stage filialen regio Mechelen & Rand rond Brussel",
@@ -34828,39 +34851,6 @@
 					"salary": null,
 					"posted": "2026-12-31",
 					"category": "operations"
-				},
-				{
-					"slug": "avanade-campus-practicas-en-artificial-intelligence-hub-21ba3fbb",
-					"company": "Avanade",
-					"title": "Avanade Campus: Prácticas en Artificial Intelligence HUB Abril 2027",
-					"city": "Barcelona, Catalonia",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-31",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "avanade-campus-practicas-en-ciberseguridad-con-tecnologias-9d715d8f",
-					"company": "Avanade",
-					"title": "Avanade Campus: Prácticas en Ciberseguridad con Tecnologías Microsoft Abril 2027",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-31",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "avanade-campus-practicas-en-innovacion-con-tecnologias-9d4eb561",
-					"company": "Avanade",
-					"title": "Avanade Campus: Prácticas en Innovación con Tecnologías Microsoft - Febrero 2027",
-					"city": "Madrid, Madrid",
-					"country_code": "ES",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-31",
-					"category": "other"
 				},
 				{
 					"slug": "avanade-campus-practicas-en-software-engineering-con-5ae0db30",
@@ -42200,17 +42190,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "it-infrastructure-business-analyst-intern-prada-651e23d0",
-					"company": "Prada",
-					"title": "IT Infrastructure Business Analyst Intern",
-					"city": "Milan, Lombardy",
-					"country_code": "IT",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "stagiair-e-consumer-services-nestle-a6ef4d42",
 					"company": "Nestlé",
 					"title": "Stagiair(e) Consumer Services",
@@ -45608,9 +45587,90 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
+				},
+				{
+					"slug": "werkstudent-in-digital-sales-datenmanagement-m-w-d-uniqa-group-0a120394",
+					"company": "UNIQA Group",
+					"title": "Werkstudent:in Digital Sales & Datenmanagement (m/w/d)",
+					"city": "Vienna, Vienna",
+					"country_code": "AT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "6-month-internship-in-virtual-engineering-syensqo-e3106ab4",
+					"company": "Syensqo",
+					"title": "6 month-internship in Virtual Engineering",
+					"city": "Brussels, Brussels Capital",
+					"country_code": "BE",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "other"
+				},
+				{
+					"slug": "stage-controlling-d-is-opmobility-70df4fbe",
+					"company": "OPmobility",
+					"title": "Stage Controlling D&IS",
+					"city": "Levallois-Perret, Île-de-France",
+					"country_code": "FR",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "avanade-campus-practicas-en-artificial-intelligence-hub-21ba3fbb",
+					"company": "Avanade",
+					"title": "Avanade Campus: Prácticas en Artificial Intelligence HUB Abril 2027",
+					"city": "Barcelona, Catalonia",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-31",
+					"category": "software-engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "avanade-campus-practicas-en-ciberseguridad-con-tecnologias-9d715d8f",
+					"company": "Avanade",
+					"title": "Avanade Campus: Prácticas en Ciberseguridad con Tecnologías Microsoft Abril 2027",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-31",
+					"category": "software-engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "avanade-campus-practicas-en-innovacion-con-tecnologias-9d4eb561",
+					"company": "Avanade",
+					"title": "Avanade Campus: Prácticas en Innovación con Tecnologías Microsoft - Febrero 2027",
+					"city": "Madrid, Madrid",
+					"country_code": "ES",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-31",
+					"category": "other",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "it-infrastructure-business-analyst-intern-prada-651e23d0",
+					"company": "Prada",
+					"title": "IT Infrastructure Business Analyst Intern",
+					"city": "Milan, Lombardy",
+					"country_code": "IT",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "software-engineering",
+					"closed_at": "2027-01-02"
+				},
 				{
 					"slug": "lending-operations-intern-riverbank-ea800220",
 					"company": "RIVERBANK",

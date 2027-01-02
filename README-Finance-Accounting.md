@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-190 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+191 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇬🇧 United Kingdom
 
@@ -240,8 +240,8 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Citco** | 🆕 Citco Vilnius Internship Program Winter 2027 - Accounting Department | 🇱🇹 Vilnius, Vilnius | €1.2k | Hybrid | Dec 31, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/citco-vilnius-internship-program-winter-2027-accounting-0ec44d5b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
-| **ING Financial<br>Services LLC** | 🆕 Stagiaire Marketing ING Private Banking | 🇳🇱 Amsterdam, North Holland | — | Hybrid | Dec 31, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-marketing-ing-private-banking-ing-financial-services-llc-351b53ab?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **Citco** | Citco Vilnius Internship Program Winter 2027 - Accounting Department | 🇱🇹 Vilnius, Vilnius | €1.2k | Hybrid | Dec 31, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/citco-vilnius-internship-program-winter-2027-accounting-0ec44d5b?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **ING Financial<br>Services LLC** | Stagiaire Marketing ING Private Banking | 🇳🇱 Amsterdam, North Holland | — | Hybrid | Dec 31, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stagiaire-marketing-ing-private-banking-ing-financial-services-llc-351b53ab?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **BDO** | Werkstudent Tax - HBO | 🇳🇱 Eindhoven, North Brabant | €30 | On-site | Dec 30, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-tax-hbo-bdo-3c74843d?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **BDO** | Tax Traineeship werkstudent | 🇳🇱 Eindhoven, North Brabant | €30 | On-site | Dec 30, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-traineeship-werkstudent-bdo-34843735?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **BDO** | Werkstudent Tax - WO | 🇳🇱 Eindhoven, North Brabant | €30 | On-site | Dec 30, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/werkstudent-tax-wo-bdo-7693a3c6?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
@@ -331,6 +331,7 @@
 | **Fortive** | Accounts Payable Intern | 🇳🇱 Eindhoven, North Brabant | — | Hybrid | Dec 21, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounts-payable-intern-fortive-3c11c3ed?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Capital Fund<br>Management** | Internship - Quant Platform : Infrastructure visualisation | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 21, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-quant-platform-infrastructure-visualisation-capital-fund-management-f3f6123c?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Capital Fund<br>Management** | Internship - Quant Platform : Modern deployment | 🇫🇷 Paris, Île-de-France | — | On-site | Dec 21, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-quant-platform-modern-deployment-capital-fund-management-f1667d76?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
+| **OPmobility** | Stage Controlling D&amp;IS | 🇫🇷 Levallois-Perret, Île-de-France | — | On-site | Dec 21, 2026 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/stage-controlling-d-is-opmobility-70df4fbe?utm_source=github&utm_medium=readme&utm_campaign=internships-europe) |
 | **Emerson Electric** | Document Controlling Intern | 🇮🇹 Fiorenzuola d'Arda, Emilia-Romagna | €700 | On-site | Dec 21, 2026 | 🔒 |
 | **Société Générale** | M&amp;A Intern | 🇮🇹 Milan, Lombardy | — | Hybrid | Dec 21, 2026 | 🔒 |
 | **NN Životní<br>pojišťovna N.V.** | Asset Finance Internship | 🇳🇱 The Hague, South Holland | — | Hybrid | Dec 21, 2026 | 🔒 |
